@@ -1,0 +1,1333 @@
+GEOID,community_area,total_pop,is_chicago_city,public_action,public_theme
+17031010100,Rogers Park,4284,1,Monitor,Housing and neighborhood stability
+17031010201,Rogers Park,8210,1,Monitor,Housing and economic stability
+17031010202,Rogers Park,2865,1,Monitor,Housing and economic stability
+17031010300,Rogers Park,6237,1,Maintain,Health access and behavioral health
+17031010400,Outside CDPH jurisdiction,4473,0,,
+17031010501,Rogers Park,3913,1,Maintain,Health access and behavioral health
+17031010502,Rogers Park,3407,1,Monitor,Health access and behavioral health
+17031010503,Rogers Park,2417,1,Plan Next,Housing and economic stability
+17031010600,Rogers Park,6379,1,Maintain,Health access and behavioral health
+17031010701,Rogers Park,3590,1,Maintain,Health access and behavioral health
+17031010702,Rogers Park,5148,1,Monitor,Health access and behavioral health
+17031020100,West Ridge,3927,1,Maintain,Housing and economic stability
+17031020200,West Ridge,7203,1,Maintain,Health access and behavioral health
+17031020301,West Ridge,5432,1,Maintain,Health access and behavioral health
+17031020302,West Ridge,5201,1,Maintain,Health access and behavioral health
+17031020400,West Ridge,4256,1,Maintain,Health access and behavioral health
+17031020500,West Ridge,6646,1,Monitor,Housing and economic stability
+17031020601,West Ridge,5868,1,Monitor,Housing and economic stability
+17031020602,West Ridge,5343,1,Maintain,Health access and behavioral health
+17031020701,West Ridge,1728,1,Maintain,Health access and behavioral health
+17031020702,West Ridge,8412,1,Maintain,Housing and economic stability
+17031020801,West Ridge,5990,1,Maintain,Health access and behavioral health
+17031020802,West Ridge,8715,1,Monitor,Housing and economic stability
+17031020901,West Ridge,6179,1,Monitor,Housing and economic stability
+17031020902,West Ridge,4365,1,Monitor,Housing and economic stability
+17031030101,Edgewater,3517,1,Monitor,Health access and behavioral health
+17031030102,Edgewater,3052,1,Monitor,Housing and economic stability
+17031030103,Outside CDPH jurisdiction,2297,0,,
+17031030104,Edgewater,3106,1,Monitor,Health access and behavioral health
+17031030200,Edgewater,5554,1,Maintain,Health access and behavioral health
+17031030300,Edgewater,3642,1,Maintain,Health access and behavioral health
+17031030400,Edgewater,2822,1,Maintain,Health access and behavioral health
+17031030500,Edgewater,6344,1,Maintain,Health access and behavioral health
+17031030601,Edgewater,3771,1,Monitor,Health access and behavioral health
+17031030603,Edgewater,2305,1,Maintain,Health access and behavioral health
+17031030604,Edgewater,2921,1,Monitor,Housing and economic stability
+17031030701,Edgewater,1509,1,Monitor,Housing and economic stability
+17031030702,Edgewater,2266,1,Maintain,Housing and economic stability
+17031030703,Edgewater,3093,1,Monitor,Housing and economic stability
+17031030706,Edgewater,2588,1,Maintain,Housing and economic stability
+17031030800,Edgewater,4236,1,Maintain,Health access and behavioral health
+17031030900,Edgewater,3076,1,Maintain,Health access and behavioral health
+17031031000,Uptown,3652,1,Maintain,Health access and behavioral health
+17031031100,Uptown,4898,1,Maintain,Health access and behavioral health
+17031031200,Uptown,5936,1,Plan Next,Housing and economic stability
+17031031300,Uptown,6853,1,Maintain,Health access and behavioral health
+17031031400,Uptown,4685,1,Maintain,Health access and behavioral health
+17031031501,Uptown,4640,1,Plan Next,Housing and economic stability
+17031031502,Uptown,4622,1,Monitor,Housing and economic stability
+17031031700,Uptown,6119,1,Maintain,Health access and behavioral health
+17031031800,Uptown,2114,1,Maintain,Health access and behavioral health
+17031031900,Uptown,2417,1,Maintain,Health access and behavioral health
+17031032100,Uptown,7279,1,Maintain,Health access and behavioral health
+17031040100,Lincoln Square,4011,1,Maintain,Health access and behavioral health
+17031040201,Lincoln Square,6688,1,Maintain,Health access and behavioral health
+17031040202,Lincoln Square,7965,1,Monitor,Health access and behavioral health
+17031040300,Lincoln Square,3063,1,Maintain,Health access and behavioral health
+17031040401,Lincoln Square,3431,1,Maintain,Health access and behavioral health
+17031040402,Lincoln Square,4581,1,Maintain,Health access and behavioral health
+17031040600,Lincoln Square,2785,1,Maintain,Health access and behavioral health
+17031040700,Lincoln Square,3749,1,Maintain,Health access and behavioral health
+17031040800,Lincoln Square,1577,1,Maintain,Health access and behavioral health
+17031040900,Lincoln Square,2006,1,Maintain,Health access and behavioral health
+17031050100,North Center,2513,1,Maintain,Health access and behavioral health
+17031050200,North Center,5546,1,Maintain,Health access and behavioral health
+17031050300,North Center,2829,1,Maintain,Health access and behavioral health
+17031050500,North Center,5199,1,Maintain,Health access and behavioral health
+17031050600,North Center,2232,1,Maintain,Health access and behavioral health
+17031050700,North Center,1456,1,Maintain,Health access and behavioral health
+17031050800,North Center,1398,1,Maintain,Health access and behavioral health
+17031050900,North Center,1388,1,Maintain,Health access and behavioral health
+17031051000,North Center,1707,1,Maintain,Health access and behavioral health
+17031051100,North Center,1905,1,Maintain,Health access and behavioral health
+17031051200,North Center,1576,1,Maintain,Health access and behavioral health
+17031051300,North Center,3077,1,Maintain,Health access and behavioral health
+17031051400,North Center,2535,1,Maintain,Health access and behavioral health
+17031060100,Lake View,3178,1,Maintain,Health access and behavioral health
+17031060200,Lake View,2147,1,Maintain,Health access and behavioral health
+17031060300,Lake View,2821,1,Maintain,Health access and behavioral health
+17031060400,Lake View,3691,1,Maintain,Health access and behavioral health
+17031060500,Lake View,1287,1,Monitor,Housing and economic stability
+17031060800,Lake View,5319,1,Maintain,Health access and behavioral health
+17031060900,Lake View,6943,1,Maintain,Health access and behavioral health
+17031061000,Lake View,2324,1,Maintain,Health access and behavioral health
+17031061100,Lake View,1436,1,Maintain,Health access and behavioral health
+17031061200,Lake View,2052,1,Maintain,Health access and behavioral health
+17031061500,Lake View,2023,1,Maintain,Health access and behavioral health
+17031061800,Lake View,1204,1,Maintain,Health access and behavioral health
+17031061901,Lake View,3517,1,Maintain,Health access and behavioral health
+17031061902,Outside CDPH jurisdiction,4938,0,,
+17031062000,Lake View,2890,1,Maintain,Health access and behavioral health
+17031062100,Lake View,3646,1,Maintain,Health access and behavioral health
+17031062200,Lake View,3152,1,Maintain,Health access and behavioral health
+17031062300,Lake View,1609,1,Maintain,Health access and behavioral health
+17031062400,Lake View,1799,1,Maintain,Health access and behavioral health
+17031062500,Lake View,1420,1,Maintain,Health access and behavioral health
+17031062600,Lake View,2371,1,Maintain,Health access and behavioral health
+17031062700,Lake View,3046,1,Maintain,Health access and behavioral health
+17031062800,Lake View,3682,1,Maintain,Health access and behavioral health
+17031062900,Lake View,4138,1,Maintain,Health access and behavioral health
+17031063000,Lake View,3280,1,Maintain,Health access and behavioral health
+17031063100,Lake View,2352,1,Maintain,Health access and behavioral health
+17031063200,Outside CDPH jurisdiction,6380,0,,
+17031063301,Lake View,2992,1,Maintain,Health access and behavioral health
+17031063302,Lake View,4102,1,Maintain,Health access and behavioral health
+17031063303,Lake View,1198,1,Maintain,Housing and neighborhood stability
+17031063400,Lake View,2435,1,Maintain,Health access and behavioral health
+17031070101,Lincoln Park,4583,1,Maintain,Health access and behavioral health
+17031070102,Lincoln Park,2980,1,Maintain,Health access and behavioral health
+17031070103,Lincoln Park,1439,1,Maintain,Health access and behavioral health
+17031070200,Lincoln Park,4019,1,Maintain,Health access and behavioral health
+17031070300,Lincoln Park,3818,1,Maintain,Health access and behavioral health
+17031070400,Lincoln Park,3421,1,Maintain,Health access and behavioral health
+17031070500,Lincoln Park,3185,1,Maintain,Health access and behavioral health
+17031070600,Lincoln Park,3194,1,Maintain,Health access and behavioral health
+17031070700,Lincoln Park,3741,1,Maintain,Housing and neighborhood stability
+17031071000,Lincoln Park,4525,1,Maintain,Health access and behavioral health
+17031071100,Lincoln Park,3186,1,Maintain,Health access and behavioral health
+17031071200,Lincoln Park,2386,1,Maintain,Health access and behavioral health
+17031071300,Lincoln Park,4129,1,Maintain,Health access and behavioral health
+17031071400,Lincoln Park,4763,1,Maintain,Health access and behavioral health
+17031071500,Lincoln Park,5991,1,Maintain,Health access and behavioral health
+17031071600,Lincoln Park,1903,1,Maintain,Health access and behavioral health
+17031071700,Lincoln Park,1485,1,Maintain,Health access and behavioral health
+17031071800,Lincoln Park,2726,1,Maintain,Health access and behavioral health
+17031080100,Near North Side,6607,1,Maintain,Health access and behavioral health
+17031080201,Near North Side,3236,1,Maintain,Health access and behavioral health
+17031080202,Near North Side,3800,1,Maintain,Health access and behavioral health
+17031080300,Near North Side,5836,1,Maintain,Health access and behavioral health
+17031080400,Near North Side,4888,1,Monitor,Health access and behavioral health
+17031081000,Near North Side,8150,1,Monitor,Health access and behavioral health
+17031081100,Near North Side,4455,1,Maintain,Health access and behavioral health
+17031081201,Near North Side,4428,1,Maintain,Housing and neighborhood stability
+17031081202,Outside CDPH jurisdiction,3437,0,,
+17031081300,Near North Side,6014,1,Maintain,Health access and behavioral health
+17031081401,Near North Side,2171,1,Monitor,Community stress and safety
+17031081402,Near North Side,5942,1,Maintain,Housing and neighborhood stability
+17031081403,Outside CDPH jurisdiction,8987,0,,
+17031081500,Near North Side,4906,1,Maintain,Housing and neighborhood stability
+17031081600,Near North Side,3725,1,Maintain,Housing and neighborhood stability
+17031081700,Near North Side,5217,1,Maintain,Health access and behavioral health
+17031081800,Near North Side,12213,1,Maintain,Health access and behavioral health
+17031081900,Near North Side,1111,1,Monitor,Housing and neighborhood stability
+17031090100,Edison Park,3526,1,Maintain,Health access and behavioral health
+17031090200,Edison Park,6505,1,Maintain,Health access and behavioral health
+17031090300,Edison Park,1371,1,Maintain,Health access and behavioral health
+17031100100,Norwood Park,5890,1,Maintain,Health access and behavioral health
+17031100200,Norwood Park,7564,1,Maintain,Health access and behavioral health
+17031100300,Norwood Park,6447,1,Monitor,Health access and behavioral health
+17031100400,Norwood Park,3325,1,Maintain,Health access and behavioral health
+17031100500,Norwood Park,5814,1,Maintain,Health access and behavioral health
+17031100600,Norwood Park,4914,1,Maintain,Health access and behavioral health
+17031100700,Norwood Park,5372,1,Maintain,Health access and behavioral health
+17031110100,Jefferson Park,5776,1,Maintain,Health access and behavioral health
+17031110200,Jefferson Park,2821,1,Maintain,Health access and behavioral health
+17031110300,Jefferson Park,5304,1,Maintain,Health access and behavioral health
+17031110400,Jefferson Park,4501,1,Maintain,Health access and behavioral health
+17031110501,Jefferson Park,5097,1,Maintain,Health access and behavioral health
+17031110502,Jefferson Park,3533,1,Maintain,Health access and behavioral health
+17031120100,Forest Glen,4400,1,Maintain,Health access and behavioral health
+17031120200,Forest Glen,4573,1,Maintain,Health access and behavioral health
+17031120300,Forest Glen,7046,1,Maintain,Health access and behavioral health
+17031120400,Forest Glen,3836,1,Maintain,Health access and behavioral health
+17031130100,North Park,4895,1,Monitor,Housing and economic stability
+17031130200,North Park,1545,1,Maintain,Health access and behavioral health
+17031130300,North Park,5040,1,Maintain,Health access and behavioral health
+17031140100,Albany Park,3520,1,Maintain,Health access and behavioral health
+17031140200,Albany Park,6603,1,Monitor,Health access and behavioral health
+17031140301,Albany Park,2908,1,Monitor,Housing and economic stability
+17031140302,Albany Park,3311,1,Maintain,Health access and behavioral health
+17031140400,Albany Park,5911,1,Maintain,Health access and behavioral health
+17031140500,Albany Park,3171,1,Maintain,Health access and behavioral health
+17031140601,Albany Park,2762,1,Maintain,Health access and behavioral health
+17031140602,Albany Park,4703,1,Monitor,Housing and economic stability
+17031140701,Albany Park,2990,1,Maintain,Health access and behavioral health
+17031140702,Albany Park,5572,1,Maintain,Health access and behavioral health
+17031140800,Albany Park,6212,1,Maintain,Health access and behavioral health
+17031150200,Portage Park,7263,1,Monitor,Health access and behavioral health
+17031150300,Portage Park,7272,1,Maintain,Health access and behavioral health
+17031150401,Portage Park,5146,1,Maintain,Health access and behavioral health
+17031150402,Portage Park,3945,1,Maintain,Health access and behavioral health
+17031150501,Portage Park,3854,1,Maintain,Health access and behavioral health
+17031150502,Portage Park,3953,1,Maintain,Health access and behavioral health
+17031150600,Portage Park,4223,1,Maintain,Health access and behavioral health
+17031150700,Portage Park,4453,1,Maintain,Health access and behavioral health
+17031150800,Portage Park,4668,1,Maintain,Health access and behavioral health
+17031151001,Portage Park,2816,1,Maintain,Health access and behavioral health
+17031151002,Portage Park,4892,1,Maintain,Health access and behavioral health
+17031151100,Portage Park,5447,1,Maintain,Health access and behavioral health
+17031151200,Portage Park,4057,1,Maintain,Health access and behavioral health
+17031160100,Irving Park,2757,1,Maintain,Health access and behavioral health
+17031160200,Irving Park,3356,1,Maintain,Health access and behavioral health
+17031160300,Irving Park,3685,1,Maintain,Health access and behavioral health
+17031160400,Irving Park,5171,1,Maintain,Health access and behavioral health
+17031160501,Irving Park,3270,1,Maintain,Health access and behavioral health
+17031160502,Irving Park,4012,1,Maintain,Health access and behavioral health
+17031160601,Irving Park,3003,1,Maintain,Health access and behavioral health
+17031160602,Irving Park,3757,1,Maintain,Health access and behavioral health
+17031160700,Irving Park,6265,1,Maintain,Health access and behavioral health
+17031160800,Irving Park,5236,1,Maintain,Health access and behavioral health
+17031160900,Irving Park,2420,1,Maintain,Health access and behavioral health
+17031161000,Irving Park,1986,1,Maintain,Health access and behavioral health
+17031161100,Irving Park,2024,1,Maintain,Health access and behavioral health
+17031161200,Irving Park,2873,1,Maintain,Health access and behavioral health
+17031161300,Irving Park,3769,1,Maintain,Health access and behavioral health
+17031170100,Dunning,2030,1,Monitor,Health access and behavioral health
+17031170200,Dunning,3752,1,Maintain,Housing and economic stability
+17031170300,Dunning,4981,1,Maintain,Health access and behavioral health
+17031170400,Dunning,3989,1,Maintain,Health access and behavioral health
+17031170500,Dunning,5161,1,Maintain,Health access and behavioral health
+17031170600,Dunning,2490,1,Maintain,Health access and behavioral health
+17031170700,Dunning,3260,1,Maintain,Health access and behavioral health
+17031170800,Dunning,4009,1,Maintain,Health access and behavioral health
+17031170900,Dunning,1970,1,Monitor,Health access and behavioral health
+17031171000,Dunning,6829,1,Maintain,Health access and behavioral health
+17031171100,Dunning,4103,1,Maintain,Health access and behavioral health
+17031180100,Montclare,6544,1,Monitor,Housing and economic stability
+17031190100,Belmont Cragin,2338,1,Maintain,Health access and behavioral health
+17031190200,Belmont Cragin,5858,1,Maintain,Housing and economic stability
+17031190300,Belmont Cragin,5289,1,Maintain,Health access and behavioral health
+17031190401,Belmont Cragin,4119,1,Maintain,Health access and behavioral health
+17031190402,Belmont Cragin,4896,1,Maintain,Health access and behavioral health
+17031190601,Belmont Cragin,3986,1,Maintain,Health access and behavioral health
+17031190602,Belmont Cragin,5554,1,Maintain,Housing and economic stability
+17031190701,Belmont Cragin,2835,1,Maintain,Health access and behavioral health
+17031190702,Belmont Cragin,4707,1,Monitor,Housing and economic stability
+17031190800,Belmont Cragin,6049,1,Monitor,Housing and economic stability
+17031190900,Belmont Cragin,1869,1,Maintain,Housing and economic stability
+17031191000,Belmont Cragin,2556,1,Maintain,Housing and economic stability
+17031191100,Belmont Cragin,6651,1,Monitor,Housing and economic stability
+17031191200,Belmont Cragin,3775,1,Monitor,Health access and behavioral health
+17031191301,Belmont Cragin,5211,1,Maintain,Health access and behavioral health
+17031191302,Belmont Cragin,4439,1,Maintain,Health access and behavioral health
+17031200100,Hermosa,3666,1,Maintain,Health access and behavioral health
+17031200200,Hermosa,4435,1,Maintain,Health access and behavioral health
+17031200300,Hermosa,1866,1,Maintain,Housing and economic stability
+17031200401,Hermosa,3408,1,Monitor,Housing and economic stability
+17031200402,Hermosa,5072,1,Maintain,Health access and behavioral health
+17031210100,Avondale,4194,1,Maintain,Health access and behavioral health
+17031210400,Avondale,2491,1,Plan Next,Housing and economic stability
+17031210501,Avondale,2866,1,Monitor,Health access and behavioral health
+17031210502,Avondale,4412,1,Maintain,Health access and behavioral health
+17031210601,Avondale,2818,1,Maintain,Health access and behavioral health
+17031210602,Avondale,4362,1,Maintain,Health access and behavioral health
+17031210700,Avondale,3724,1,Maintain,Health access and behavioral health
+17031210800,Avondale,1142,1,Maintain,Health access and behavioral health
+17031210900,Avondale,3174,1,Maintain,Health access and behavioral health
+17031220300,Logan Square,1998,1,Maintain,Health access and behavioral health
+17031220400,Logan Square,2670,1,Maintain,Health access and behavioral health
+17031220500,Logan Square,2810,1,Maintain,Health access and behavioral health
+17031220601,Logan Square,1538,1,Maintain,Health access and behavioral health
+17031220602,Logan Square,4316,1,Maintain,Health access and behavioral health
+17031220701,Logan Square,3077,1,Maintain,Health access and behavioral health
+17031220702,Logan Square,3959,1,Maintain,Health access and behavioral health
+17031220901,Logan Square,3090,1,Maintain,Health access and behavioral health
+17031220902,Logan Square,3194,1,Monitor,Health access and behavioral health
+17031221000,Logan Square,2571,1,Maintain,Health access and behavioral health
+17031221100,Logan Square,4542,1,Maintain,Health access and behavioral health
+17031221200,Logan Square,2865,1,Maintain,Health access and behavioral health
+17031221300,Logan Square,3011,1,Monitor,Health access and behavioral health
+17031221400,Logan Square,3083,1,Maintain,Health access and behavioral health
+17031221500,Logan Square,2767,1,Monitor,Health access and behavioral health
+17031221600,Logan Square,3389,1,Maintain,Health access and behavioral health
+17031222200,Logan Square,2243,1,Maintain,Health access and behavioral health
+17031222500,Logan Square,1468,1,Maintain,Health access and behavioral health
+17031222600,Logan Square,1608,1,Maintain,Health access and behavioral health
+17031222700,Logan Square,2202,1,Maintain,Health access and behavioral health
+17031222800,Logan Square,1052,1,Monitor,Health access and behavioral health
+17031222900,Logan Square,986,1,Maintain,Health access and behavioral health
+17031230100,Humboldt Park,1636,1,Monitor,Health access and behavioral health
+17031230200,Humboldt Park,1977,1,Maintain,Health access and behavioral health
+17031230300,Humboldt Park,905,1,Maintain,Health access and behavioral health
+17031230400,Humboldt Park,2116,1,Monitor,Housing and economic stability
+17031230500,Humboldt Park,3080,1,Monitor,Housing and economic stability
+17031230600,Humboldt Park,8977,1,Monitor,Health access and behavioral health
+17031230700,Humboldt Park,5773,1,Plan Next,Housing and economic stability
+17031230800,Humboldt Park,1029,1,Monitor,Housing and economic stability
+17031230900,Humboldt Park,4903,1,Monitor,Health access and behavioral health
+17031231100,Humboldt Park,1362,1,Monitor,Housing and economic stability
+17031231200,Humboldt Park,5957,1,Plan Next,Housing and economic stability
+17031231500,Humboldt Park,5809,1,Plan Next,Housing and economic stability
+17031240200,West Town,1966,1,Maintain,Health access and behavioral health
+17031240300,West Town,1272,1,Maintain,Health access and behavioral health
+17031240500,West Town,2515,1,Maintain,Health access and behavioral health
+17031240600,West Town,1639,1,Maintain,Health access and behavioral health
+17031240700,West Town,1634,1,Maintain,Health access and behavioral health
+17031240800,West Town,1480,1,Maintain,Health access and behavioral health
+17031240900,West Town,1093,1,Maintain,Community stress and safety
+17031241000,West Town,1792,1,Maintain,Health access and behavioral health
+17031241100,West Town,3650,1,Maintain,Health access and behavioral health
+17031241200,West Town,1698,1,Maintain,Health access and behavioral health
+17031241300,West Town,1888,1,Maintain,Health access and behavioral health
+17031241400,West Town,5584,1,Maintain,Health access and behavioral health
+17031241500,West Town,2823,1,Maintain,Health access and behavioral health
+17031241600,West Town,3397,1,Maintain,Health access and behavioral health
+17031242000,West Town,4378,1,Maintain,Health access and behavioral health
+17031242100,West Town,3817,1,Maintain,Health access and behavioral health
+17031242200,West Town,4014,1,Maintain,Health access and behavioral health
+17031242300,West Town,3805,1,Maintain,Health access and behavioral health
+17031242400,West Town,2705,1,Maintain,Health access and behavioral health
+17031242500,West Town,3255,1,Maintain,Health access and behavioral health
+17031242600,West Town,5512,1,Monitor,Health access and behavioral health
+17031242700,West Town,1837,1,Maintain,Health access and behavioral health
+17031242800,West Town,1450,1,Maintain,Health access and behavioral health
+17031242900,West Town,2032,1,Maintain,Health access and behavioral health
+17031243000,West Town,2223,1,Maintain,Health access and behavioral health
+17031243100,West Town,2159,1,Maintain,Health access and behavioral health
+17031243200,West Town,2329,1,Maintain,Health access and behavioral health
+17031243300,West Town,2285,1,Maintain,Health access and behavioral health
+17031243400,West Town,2931,1,Maintain,Health access and behavioral health
+17031243500,West Town,4567,1,Maintain,Health access and behavioral health
+17031250200,Austin,3051,1,Monitor,Health access and behavioral health
+17031250300,Austin,4844,1,Monitor,Housing and economic stability
+17031250400,Austin,5513,1,Monitor,Housing and economic stability
+17031250500,Austin,6903,1,Maintain,Health access and behavioral health
+17031250600,Austin,4542,1,Monitor,Housing and economic stability
+17031250700,Austin,6466,1,Plan Next,Housing and economic stability
+17031250800,Austin,2693,1,Monitor,Housing and economic stability
+17031251000,Austin,1380,1,Plan Next,Housing and economic stability
+17031251100,Austin,4544,1,Monitor,Housing and economic stability
+17031251200,Austin,3840,1,Monitor,Health access and chronic disease
+17031251300,Austin,4915,1,Monitor,Housing and economic stability
+17031251400,Austin,3712,1,Plan Next,Housing and economic stability
+17031251500,Austin,4324,1,Plan Next,Housing and economic stability
+17031251600,Austin,4456,1,Plan Next,Housing and economic stability
+17031251700,Austin,1291,1,Monitor,Housing and economic stability
+17031251800,Austin,5399,1,Act First,Housing and economic stability
+17031251900,Austin,5086,1,Act First,Housing and economic stability
+17031252000,Austin,6308,1,Plan Next,Housing and economic stability
+17031252101,Austin,1492,1,Plan Next,Housing and economic stability
+17031252102,Austin,7020,1,Monitor,Health access and behavioral health
+17031252201,Austin,3258,1,Plan Next,Housing and economic stability
+17031252202,Austin,4945,1,Plan Next,Housing and economic stability
+17031260100,West Garfield Park,1016,1,Act First,Housing and economic stability
+17031260200,West Garfield Park,1232,1,Plan Next,Housing and neighborhood stability
+17031260300,West Garfield Park,1878,1,Act First,Housing and economic stability
+17031260400,West Garfield Park,939,1,Act First,Housing and economic stability
+17031260500,West Garfield Park,1767,1,Act First,Health access and behavioral health
+17031260600,West Garfield Park,2398,1,Act First,Housing and neighborhood stability
+17031260700,West Garfield Park,1524,1,Act First,Community stress and safety
+17031260800,West Garfield Park,2001,1,Act First,Housing and neighborhood stability
+17031260900,West Garfield Park,1351,1,Act First,Housing and economic stability
+17031261000,West Garfield Park,2268,1,Plan Next,Housing and economic stability
+17031270500,East Garfield Park,1380,1,Act First,Housing and economic stability
+17031271200,East Garfield Park,1384,1,Plan Next,Housing and economic stability
+17031271300,East Garfield Park,964,1,Plan Next,Housing and economic stability
+17031271400,East Garfield Park,1359,1,Plan Next,Housing and economic stability
+17031271500,East Garfield Park,1470,1,Monitor,Health access and chronic disease
+17031271800,East Garfield Park,656,1,Monitor,Housing and neighborhood stability
+17031280100,Near West Side,7730,1,Maintain,Health access and behavioral health
+17031280400,Near West Side,1423,1,Monitor,Health access and behavioral health
+17031280800,Near West Side,852,1,Plan Next,Housing and economic stability
+17031280900,Near West Side,1122,1,Monitor,Housing and economic stability
+17031281900,Near West Side,6749,1,Maintain,Health access and behavioral health
+17031282700,Near West Side,2243,1,Monitor,Housing and neighborhood stability
+17031282800,Near West Side,1498,1,Monitor,Housing and neighborhood stability
+17031283100,Near West Side,2729,1,Monitor,Housing and economic stability
+17031283200,Near West Side,1727,1,Maintain,Health access and behavioral health
+17031283800,Near West Side,3504,1,Monitor,Health access and behavioral health
+17031290900,North Lawndale,4241,1,Act First,Housing and economic stability
+17031291200,North Lawndale,1312,1,Act First,Community stress and safety
+17031291600,North Lawndale,1429,1,Monitor,Health access and behavioral health
+17031292200,North Lawndale,2540,1,Plan Next,Housing and economic stability
+17031292400,North Lawndale,1765,1,Act First,Housing and economic stability
+17031292500,North Lawndale,3461,1,Plan Next,Housing and economic stability
+17031300500,South Lawndale,3240,1,Monitor,Housing and economic stability
+17031300600,South Lawndale,2844,1,Monitor,Housing and economic stability
+17031300700,South Lawndale,4791,1,Maintain,Health access and behavioral health
+17031300800,South Lawndale,4192,1,Plan Next,Housing and economic stability
+17031300900,South Lawndale,3937,1,Plan Next,Housing and economic stability
+17031301100,South Lawndale,2409,1,Monitor,Health access and behavioral health
+17031301200,South Lawndale,5209,1,Monitor,Housing and economic stability
+17031301600,South Lawndale,3247,1,Monitor,Housing and economic stability
+17031301701,South Lawndale,4205,1,Maintain,Housing and economic stability
+17031301702,South Lawndale,4086,1,Maintain,Health access and behavioral health
+17031301801,South Lawndale,4086,1,Monitor,Housing and economic stability
+17031301802,South Lawndale,2623,1,Monitor,Health access and behavioral health
+17031301803,South Lawndale,3168,1,Maintain,Health access and behavioral health
+17031310200,Lower West Side,1824,1,Maintain,Health access and behavioral health
+17031310300,Lower West Side,1836,1,Maintain,Health access and behavioral health
+17031310400,Lower West Side,1456,1,Maintain,Health access and behavioral health
+17031310500,Lower West Side,1599,1,Maintain,Health access and behavioral health
+17031310600,Lower West Side,5542,1,Maintain,Health access and behavioral health
+17031310700,Lower West Side,1354,1,Monitor,Health access and behavioral health
+17031310800,Lower West Side,4633,1,Monitor,Housing and economic stability
+17031310900,Lower West Side,4914,1,Monitor,Housing and economic stability
+17031320101,Loop,8705,1,Maintain,Housing and neighborhood stability
+17031320102,Loop,5429,1,Maintain,Health access and behavioral health
+17031320400,Loop,3004,1,Monitor,Health access and behavioral health
+17031320600,Loop,6116,1,Maintain,Health access and behavioral health
+17031330101,Near South Side,5011,1,Maintain,Health access and behavioral health
+17031330102,Near South Side,9617,1,Maintain,Health access and behavioral health
+17031330103,Near South Side,8471,1,Maintain,Health access and behavioral health
+17031330200,Near South Side,3969,1,Maintain,Health access and chronic disease
+17031340300,Armour Square,1698,1,Maintain,Health access and chronic disease
+17031340400,Armour Square,1630,1,Monitor,Housing and economic stability
+17031340500,Armour Square,1558,1,Monitor,Housing and economic stability
+17031340600,Armour Square,1317,1,Act First,Housing and economic stability
+17031350100,Douglas,2439,1,Maintain,Housing and economic stability
+17031350400,Douglas,1777,1,Act First,Housing and economic stability
+17031351000,Douglas,3526,1,Maintain,Housing and economic stability
+17031351100,Douglas,2160,1,Act First,Housing and economic stability
+17031351400,Douglas,1569,1,Plan Next,Housing and economic stability
+17031351500,Douglas,946,1,Monitor,Housing and economic stability
+17031360200,Oakland,1672,1,Plan Next,Housing and economic stability
+17031380100,Grand Boulevard,1928,1,Monitor,Housing and economic stability
+17031380200,Grand Boulevard,1723,1,Plan Next,Housing and economic stability
+17031380600,Grand Boulevard,4025,1,Plan Next,Housing and economic stability
+17031381200,Grand Boulevard,1906,1,Monitor,Housing and neighborhood stability
+17031381400,Grand Boulevard,1615,1,Plan Next,Housing and economic stability
+17031381500,Grand Boulevard,670,1,Plan Next,Housing and economic stability
+17031381700,Chicago - no resident population,0,0,,
+17031381800,Grand Boulevard,1483,1,Monitor,Housing and economic stability
+17031381900,Grand Boulevard,1348,1,Monitor,Housing and economic stability
+17031390100,Kenwood,1854,1,Maintain,Health access and behavioral health
+17031390200,Kenwood,2178,1,Maintain,Health access and behavioral health
+17031390300,Kenwood,2664,1,Plan Next,Housing and economic stability
+17031390400,Kenwood,2289,1,Plan Next,Housing and economic stability
+17031390500,Kenwood,1766,1,Maintain,Health access and behavioral health
+17031390600,Kenwood,1824,1,Monitor,Housing and economic stability
+17031390700,Outside CDPH jurisdiction,6062,0,,
+17031400300,Washington Park,1361,1,Monitor,Housing and neighborhood stability
+17031400400,Washington Park,2204,1,Plan Next,Housing and economic stability
+17031400500,Washington Park,2634,1,Act First,Housing and economic stability
+17031400800,Washington Park,2768,1,Act First,Housing and economic stability
+17031410100,Outside CDPH jurisdiction,2251,0,,
+17031410200,Hyde Park,1281,1,Maintain,Housing and economic stability
+17031410500,Hyde Park,3405,1,Monitor,Housing and economic stability
+17031410600,Hyde Park,2249,1,Monitor,Housing and economic stability
+17031410700,Hyde Park,2541,1,Monitor,Housing and economic stability
+17031410800,Hyde Park,2890,1,Maintain,Housing and economic stability
+17031410900,Outside CDPH jurisdiction,3527,0,,
+17031411000,Outside CDPH jurisdiction,3931,0,,
+17031411100,Hyde Park,2388,1,Maintain,Health access and behavioral health
+17031411200,Hyde Park,1643,1,Maintain,Health access and behavioral health
+17031420100,Woodlawn,1629,1,Plan Next,Housing and economic stability
+17031420200,Woodlawn,1796,1,Plan Next,Housing and economic stability
+17031420300,Woodlawn,2495,1,Monitor,Health access and behavioral health
+17031420400,Woodlawn,1327,1,Plan Next,Housing and economic stability
+17031420500,Woodlawn,2040,1,Act First,Housing and economic stability
+17031420600,Woodlawn,2663,1,Plan Next,Housing and economic stability
+17031420700,Woodlawn,2274,1,Act First,Housing and neighborhood stability
+17031420800,Woodlawn,2322,1,Plan Next,Housing and neighborhood stability
+17031421200,Woodlawn,1986,1,Plan Next,Housing and neighborhood stability
+17031430101,South Shore,3468,1,Plan Next,Housing and economic stability
+17031430102,Outside CDPH jurisdiction,3542,0,,
+17031430200,South Shore,5455,1,Plan Next,Housing and economic stability
+17031430300,South Shore,2611,1,Plan Next,Housing and economic stability
+17031430400,South Shore,2999,1,Plan Next,Housing and economic stability
+17031430500,South Shore,3882,1,Act First,Housing and economic stability
+17031430600,South Shore,2218,1,Monitor,Housing and economic stability
+17031430700,South Shore,2256,1,Act First,Food and basic resource access
+17031430800,South Shore,2016,1,Monitor,Housing and economic stability
+17031430900,South Shore,1681,1,Monitor,Housing and economic stability
+17031431200,South Shore,2399,1,Monitor,Health access and chronic disease
+17031431301,South Shore,3555,1,Act First,Housing and neighborhood stability
+17031431302,South Shore,3788,1,Act First,Housing and economic stability
+17031431400,Outside CDPH jurisdiction,7565,0,,
+17031440101,Chatham,3986,1,Act First,Housing and economic stability
+17031440102,Chatham,3320,1,Plan Next,Housing and economic stability
+17031440201,Chatham,6096,1,Plan Next,Housing and economic stability
+17031440202,Chatham,2763,1,Monitor,Housing and economic stability
+17031440300,Chatham,4650,1,Monitor,Health access and chronic disease
+17031440600,Chatham,1612,1,Monitor,Housing and economic stability
+17031440700,Chatham,1453,1,Plan Next,Housing and neighborhood stability
+17031440800,Chatham,1877,1,Act First,Housing and economic stability
+17031440900,Chatham,2377,1,Act First,Food and basic resource access
+17031450300,Avalon Park,3461,1,Monitor,Health access and chronic disease
+17031460100,South Chicago,2650,1,Act First,Housing and neighborhood stability
+17031460200,South Chicago,1880,1,Plan Next,Housing and economic stability
+17031460301,South Chicago,3189,1,Plan Next,Housing and economic stability
+17031460302,South Chicago,4212,1,Plan Next,Housing and neighborhood stability
+17031460400,South Chicago,3682,1,Plan Next,Housing and neighborhood stability
+17031460500,South Chicago,6284,1,Monitor,Health access and chronic disease
+17031460800,South Chicago,4376,1,Act First,Housing and economic stability
+17031461000,South Chicago,1346,1,Act First,Health access and chronic disease
+17031470100,Burnside,2246,1,Plan Next,Housing and neighborhood stability
+17031480100,Calumet Heights,2161,1,Monitor,Health access and chronic disease
+17031480200,Calumet Heights,1057,1,Monitor,Health access and chronic disease
+17031480300,Calumet Heights,1131,1,Monitor,Health access and chronic disease
+17031480400,Calumet Heights,5013,1,Maintain,Health access and chronic disease
+17031480500,Calumet Heights,2725,1,Monitor,Housing and economic stability
+17031490200,Roseland,2944,1,Monitor,Health access and chronic disease
+17031490500,Roseland,1775,1,Monitor,Health access and chronic disease
+17031490600,Roseland,1446,1,Act First,Food and basic resource access
+17031490700,Roseland,2459,1,Plan Next,Housing and economic stability
+17031490800,Roseland,3705,1,Monitor,Housing and neighborhood stability
+17031490901,Roseland,3084,1,Act First,Housing and economic stability
+17031490902,Roseland,4697,1,Monitor,Health access and chronic disease
+17031491000,Roseland,3417,1,Act First,Housing and economic stability
+17031491100,Roseland,4205,1,Monitor,Health access and chronic disease
+17031491200,Roseland,1932,1,Monitor,Housing and neighborhood stability
+17031491300,Roseland,2131,1,Act First,Housing and neighborhood stability
+17031491400,Roseland,2541,1,Act First,Food and basic resource access
+17031500100,Pullman,3231,1,Monitor,Health access and chronic disease
+17031500200,Pullman,1831,1,Plan Next,Housing and neighborhood stability
+17031500300,Pullman,1794,1,Monitor,Housing and economic stability
+17031510100,South Deering,3639,1,Monitor,Housing and economic stability
+17031510200,South Deering,3714,1,Monitor,Housing and economic stability
+17031510300,South Deering,4640,1,Plan Next,Housing and economic stability
+17031520100,East Side,2062,1,Monitor,Housing and neighborhood stability
+17031520200,East Side,3652,1,Monitor,Housing and economic stability
+17031520300,East Side,5925,1,Maintain,Health access and behavioral health
+17031520400,East Side,4393,1,Maintain,Housing and economic stability
+17031520500,East Side,5171,1,Maintain,Health access and behavioral health
+17031520600,East Side,2739,1,Maintain,Health access and behavioral health
+17031530100,West Pullman,1915,1,Act First,Food and basic resource access
+17031530200,West Pullman,4358,1,Plan Next,Housing and neighborhood stability
+17031530300,West Pullman,3484,1,Monitor,Health access and chronic disease
+17031530400,West Pullman,2356,1,Monitor,Housing and economic stability
+17031530501,West Pullman,5118,1,Act First,Housing and economic stability
+17031530502,West Pullman,1464,1,Plan Next,Food and basic resource access
+17031530503,West Pullman,4369,1,Plan Next,Food and basic resource access
+17031530600,West Pullman,2385,1,Act First,Food and basic resource access
+17031540101,Riverdale,4460,1,Act First,Housing and economic stability
+17031540102,Riverdale,3357,1,Act First,Housing and economic stability
+17031550100,Hegewisch,6201,1,Monitor,Health access and behavioral health
+17031550200,Hegewisch,2824,1,Maintain,Health access and behavioral health
+17031560100,Garfield Ridge,1284,1,Maintain,Health access and chronic disease
+17031560200,Garfield Ridge,1372,1,Monitor,Food and basic resource access
+17031560300,Garfield Ridge,3079,1,Maintain,Health access and behavioral health
+17031560400,Garfield Ridge,1744,1,Monitor,Housing and economic stability
+17031560700,Garfield Ridge,3584,1,Maintain,Health access and behavioral health
+17031560800,Garfield Ridge,6003,1,Maintain,Health access and behavioral health
+17031560900,Garfield Ridge,5131,1,Maintain,Health access and behavioral health
+17031561000,Garfield Ridge,6040,1,Maintain,Health access and behavioral health
+17031561100,Garfield Ridge,5888,1,Maintain,Health access and behavioral health
+17031570100,Archer Heights,1421,1,Monitor,Housing and economic stability
+17031570200,Archer Heights,2084,1,Maintain,Health access and behavioral health
+17031570300,Archer Heights,5951,1,Maintain,Health access and behavioral health
+17031570400,Archer Heights,1712,1,Maintain,Health access and behavioral health
+17031570500,Archer Heights,2699,1,Maintain,Health access and behavioral health
+17031580100,Brighton Park,2662,1,Maintain,Housing and economic stability
+17031580200,Brighton Park,2988,1,Monitor,Housing and economic stability
+17031580300,Brighton Park,2569,1,Maintain,Health access and behavioral health
+17031580400,Brighton Park,4672,1,Maintain,Health access and behavioral health
+17031580501,Brighton Park,4716,1,Maintain,Housing and economic stability
+17031580502,Brighton Park,4932,1,Monitor,Housing and economic stability
+17031580600,Brighton Park,5402,1,Maintain,Health access and behavioral health
+17031580700,Brighton Park,6137,1,Monitor,Housing and economic stability
+17031580800,Brighton Park,2096,1,Maintain,Health access and behavioral health
+17031590500,McKinley Park,1672,1,Maintain,Health access and behavioral health
+17031590600,McKinley Park,3813,1,Maintain,Housing and economic stability
+17031590700,McKinley Park,2914,1,Maintain,Housing and neighborhood stability
+17031600400,Bridgeport,3963,1,Maintain,Housing and economic stability
+17031600600,Bridgeport,2953,1,Maintain,Housing and economic stability
+17031600700,Bridgeport,2870,1,Monitor,Housing and economic stability
+17031600900,Bridgeport,3733,1,Maintain,Health access and behavioral health
+17031610300,New City,5670,1,Plan Next,Housing and economic stability
+17031610400,New City,1888,1,Monitor,Housing and economic stability
+17031610800,New City,1521,1,Monitor,Health access and behavioral health
+17031611200,New City,2072,1,Plan Next,Housing and economic stability
+17031611300,New City,3409,1,Monitor,Housing and economic stability
+17031611400,New City,3587,1,Plan Next,Housing and economic stability
+17031611500,New City,3273,1,Monitor,Housing and economic stability
+17031611600,New City,1995,1,Plan Next,Housing and economic stability
+17031611700,New City,1847,1,Plan Next,Housing and economic stability
+17031611800,New City,2186,1,Monitor,Health access and behavioral health
+17031611900,New City,1559,1,Plan Next,Housing and neighborhood stability
+17031612000,New City,1317,1,Monitor,Housing and neighborhood stability
+17031612100,New City,1018,1,Plan Next,Housing and neighborhood stability
+17031612200,New City,3687,1,Plan Next,Housing and economic stability
+17031620100,West Elsdon,4798,1,Maintain,Health access and behavioral health
+17031620200,West Elsdon,1948,1,Maintain,Housing and economic stability
+17031620300,West Elsdon,7080,1,Maintain,Health access and behavioral health
+17031620400,West Elsdon,4540,1,Monitor,Housing and economic stability
+17031630300,Gage Park,4167,1,Monitor,Health access and behavioral health
+17031630400,Gage Park,6003,1,Maintain,Health access and behavioral health
+17031630500,Gage Park,5989,1,Maintain,Health access and behavioral health
+17031630600,Gage Park,2746,1,Monitor,Housing and economic stability
+17031630800,Gage Park,6361,1,Maintain,Health access and behavioral health
+17031630900,Gage Park,4856,1,Maintain,Housing and economic stability
+17031640100,Clearing,1348,1,Maintain,Health access and behavioral health
+17031640300,Clearing,6897,1,Maintain,Health access and behavioral health
+17031640400,Clearing,3309,1,Maintain,Health access and behavioral health
+17031640500,Clearing,4132,1,Maintain,Health access and behavioral health
+17031640600,Clearing,4427,1,Maintain,Health access and behavioral health
+17031640700,Clearing,3110,1,Monitor,Food and basic resource access
+17031640800,Clearing,1505,1,Maintain,Health access and behavioral health
+17031650100,West Lawn,4622,1,Maintain,Health access and behavioral health
+17031650200,West Lawn,7211,1,Maintain,Housing and economic stability
+17031650301,West Lawn,4863,1,Maintain,Health access and behavioral health
+17031650302,West Lawn,4945,1,Maintain,Health access and behavioral health
+17031650400,West Lawn,6794,1,Monitor,Food and basic resource access
+17031650500,West Lawn,4159,1,Monitor,Housing and economic stability
+17031660301,Chicago Lawn,1761,1,Plan Next,Housing and economic stability
+17031660302,Chicago Lawn,4612,1,Maintain,Health access and behavioral health
+17031660400,Chicago Lawn,4719,1,Maintain,Health access and behavioral health
+17031660500,Chicago Lawn,4284,1,Maintain,Health access and behavioral health
+17031660600,Chicago Lawn,5849,1,Monitor,Housing and economic stability
+17031660700,Chicago Lawn,1617,1,Plan Next,Housing and economic stability
+17031660800,Chicago Lawn,5832,1,Monitor,Housing and economic stability
+17031660900,Chicago Lawn,5631,1,Plan Next,Housing and economic stability
+17031661000,Chicago Lawn,5424,1,Plan Next,Housing and economic stability
+17031661100,Chicago Lawn,7186,1,Monitor,Food and basic resource access
+17031670100,West Englewood,1472,1,Act First,Housing and economic stability
+17031670200,West Englewood,724,1,Act First,Housing and economic stability
+17031670300,West Englewood,1332,1,Plan Next,Housing and economic stability
+17031670400,West Englewood,1616,1,Plan Next,Housing and economic stability
+17031670500,West Englewood,1004,1,Plan Next,Housing and economic stability
+17031670600,West Englewood,1174,1,Act First,Housing and neighborhood stability
+17031670700,West Englewood,1092,1,Act First,Housing and neighborhood stability
+17031670800,West Englewood,1022,1,Act First,Housing and neighborhood stability
+17031670900,West Englewood,1246,1,Plan Next,Housing and economic stability
+17031671100,West Englewood,915,1,Act First,Housing and economic stability
+17031671200,West Englewood,840,1,Plan Next,Housing and neighborhood stability
+17031671300,West Englewood,1657,1,Act First,Housing and economic stability
+17031671400,West Englewood,1299,1,Act First,Housing and economic stability
+17031671500,West Englewood,2308,1,Plan Next,Housing and economic stability
+17031671600,West Englewood,1709,1,Act First,Housing and economic stability
+17031671800,West Englewood,1128,1,Plan Next,Housing and economic stability
+17031671900,West Englewood,1034,1,Plan Next,Housing and economic stability
+17031672000,West Englewood,3295,1,Plan Next,Housing and neighborhood stability
+17031680500,Englewood,1474,1,Plan Next,Housing and economic stability
+17031680600,Englewood,1178,1,Plan Next,Housing and neighborhood stability
+17031680900,Englewood,3560,1,Act First,Housing and economic stability
+17031681000,Englewood,2297,1,Act First,Housing and economic stability
+17031681100,Englewood,1932,1,Act First,Housing and neighborhood stability
+17031681200,Englewood,1883,1,Act First,Housing and economic stability
+17031681300,Englewood,2323,1,Act First,Housing and economic stability
+17031681400,Englewood,1879,1,Plan Next,Housing and neighborhood stability
+17031690300,Greater Grand Crossing,2303,1,Plan Next,Housing and economic stability
+17031690400,Greater Grand Crossing,2908,1,Plan Next,Housing and neighborhood stability
+17031690500,Greater Grand Crossing,742,1,Plan Next,Housing and neighborhood stability
+17031690900,Greater Grand Crossing,3809,1,Plan Next,Housing and neighborhood stability
+17031691000,Greater Grand Crossing,2655,1,Plan Next,Housing and economic stability
+17031691100,Greater Grand Crossing,2883,1,Plan Next,Housing and neighborhood stability
+17031691200,Greater Grand Crossing,1984,1,Act First,Housing and neighborhood stability
+17031691300,Greater Grand Crossing,2332,1,Monitor,Housing and economic stability
+17031691400,Greater Grand Crossing,2701,1,Act First,Housing and economic stability
+17031691500,Greater Grand Crossing,1895,1,Act First,Housing and economic stability
+17031700100,Ashburn,3874,1,Monitor,Housing and economic stability
+17031700200,Ashburn,6888,1,Maintain,Housing and economic stability
+17031700301,Ashburn,6124,1,Maintain,Health access and behavioral health
+17031700302,Ashburn,6003,1,Maintain,Health access and behavioral health
+17031700401,Ashburn,6218,1,Monitor,Housing and economic stability
+17031700402,Ashburn,3417,1,Maintain,Health access and behavioral health
+17031700501,Ashburn,6565,1,Monitor,Health access and chronic disease
+17031700502,Ashburn,3656,1,Maintain,Housing and economic stability
+17031710100,Auburn Gresham,1026,1,Act First,Housing and economic stability
+17031710200,Auburn Gresham,4056,1,Act First,Housing and economic stability
+17031710300,Auburn Gresham,1382,1,Monitor,Health access and chronic disease
+17031710400,Auburn Gresham,5668,1,Plan Next,Housing and economic stability
+17031710500,Auburn Gresham,4087,1,Plan Next,Housing and economic stability
+17031710600,Auburn Gresham,1720,1,Plan Next,Housing and economic stability
+17031710700,Auburn Gresham,3412,1,Plan Next,Housing and economic stability
+17031710800,Auburn Gresham,4536,1,Plan Next,Housing and economic stability
+17031710900,Auburn Gresham,2151,1,Plan Next,Housing and economic stability
+17031711000,Auburn Gresham,3779,1,Plan Next,Housing and economic stability
+17031711100,Auburn Gresham,2808,1,Monitor,Housing and economic stability
+17031711200,Auburn Gresham,4869,1,Monitor,Health access and chronic disease
+17031711300,Auburn Gresham,1618,1,Monitor,Health access and chronic disease
+17031711400,Auburn Gresham,2728,1,Monitor,Housing and economic stability
+17031711500,Auburn Gresham,2628,1,Monitor,Health access and chronic disease
+17031720100,Beverly,3370,1,Maintain,Health access and behavioral health
+17031720200,Beverly,4097,1,Maintain,Health access and behavioral health
+17031720300,Beverly,3614,1,Maintain,Health access and behavioral health
+17031720400,Beverly,1872,1,Maintain,Health access and behavioral health
+17031720500,Beverly,1833,1,Maintain,Health access and behavioral health
+17031720600,Beverly,1860,1,Maintain,Health access and behavioral health
+17031720700,Beverly,3135,1,Monitor,Housing and neighborhood stability
+17031730100,Washington Heights,2669,1,Monitor,Housing and economic stability
+17031730201,Washington Heights,5671,1,Monitor,Health access and chronic disease
+17031730202,Washington Heights,3093,1,Maintain,Health access and chronic disease
+17031730300,Washington Heights,1042,1,Monitor,Health access and chronic disease
+17031730400,Washington Heights,4070,1,Monitor,Health access and chronic disease
+17031730500,Washington Heights,4053,1,Plan Next,Food and basic resource access
+17031730600,Washington Heights,3570,1,Monitor,Housing and neighborhood stability
+17031730700,Washington Heights,2288,1,Monitor,Health access and chronic disease
+17031740100,Mount Greenwood,3075,1,Monitor,Health access and behavioral health
+17031740200,Mount Greenwood,6473,1,Maintain,Health access and behavioral health
+17031740300,Mount Greenwood,5043,1,Maintain,Health access and behavioral health
+17031740400,Mount Greenwood,4530,1,Maintain,Health access and behavioral health
+17031750100,Morgan Park,3636,1,Maintain,Health access and chronic disease
+17031750200,Morgan Park,3141,1,Maintain,Health access and behavioral health
+17031750300,Morgan Park,2546,1,Maintain,Health access and behavioral health
+17031750400,Morgan Park,2790,1,Maintain,Health access and behavioral health
+17031750500,Morgan Park,4761,1,Monitor,Housing and economic stability
+17031750600,Morgan Park,3844,1,Monitor,Housing and economic stability
+17031760801,O'Hare,4718,1,Maintain,Health access and behavioral health
+17031760802,O'Hare,2191,1,Maintain,Health access and behavioral health
+17031760803,O'Hare,6862,1,Maintain,Health access and behavioral health
+17031770201,Outside CDPH jurisdiction,6051,0,,
+17031770202,Outside CDPH jurisdiction,4557,0,,
+17031770300,Outside CDPH jurisdiction,7001,0,,
+17031770400,Outside CDPH jurisdiction,4440,0,,
+17031770500,Outside CDPH jurisdiction,4225,0,,
+17031770601,Outside CDPH jurisdiction,3694,0,,
+17031770602,Outside CDPH jurisdiction,4586,0,,
+17031770700,Outside CDPH jurisdiction,2290,0,,
+17031770800,Outside CDPH jurisdiction,5773,0,,
+17031770901,Outside CDPH jurisdiction,4796,0,,
+17031770902,Outside CDPH jurisdiction,3816,0,,
+17031800100,Outside CDPH jurisdiction,2367,0,,
+17031800200,Outside CDPH jurisdiction,6420,0,,
+17031800300,Outside CDPH jurisdiction,3303,0,,
+17031800400,Outside CDPH jurisdiction,3686,0,,
+17031800500,Outside CDPH jurisdiction,5576,0,,
+17031800600,Outside CDPH jurisdiction,2389,0,,
+17031800700,Outside CDPH jurisdiction,4850,0,,
+17031800800,Outside CDPH jurisdiction,2331,0,,
+17031800900,Outside CDPH jurisdiction,4341,0,,
+17031801000,Outside CDPH jurisdiction,5261,0,,
+17031801100,Outside CDPH jurisdiction,5045,0,,
+17031801200,Outside CDPH jurisdiction,3699,0,,
+17031801300,Outside CDPH jurisdiction,4448,0,,
+17031801400,Outside CDPH jurisdiction,3052,0,,
+17031801500,Outside CDPH jurisdiction,6367,0,,
+17031801601,Outside CDPH jurisdiction,4423,0,,
+17031801603,Outside CDPH jurisdiction,3781,0,,
+17031801605,Outside CDPH jurisdiction,5721,0,,
+17031801606,Outside CDPH jurisdiction,7456,0,,
+17031801607,Outside CDPH jurisdiction,5753,0,,
+17031801608,Outside CDPH jurisdiction,6308,0,,
+17031801701,Outside CDPH jurisdiction,3568,0,,
+17031801702,Outside CDPH jurisdiction,4911,0,,
+17031801800,Outside CDPH jurisdiction,6041,0,,
+17031801901,Outside CDPH jurisdiction,4362,0,,
+17031801902,Outside CDPH jurisdiction,3770,0,,
+17031802002,Outside CDPH jurisdiction,4990,0,,
+17031802003,Outside CDPH jurisdiction,2517,0,,
+17031802004,Outside CDPH jurisdiction,6006,0,,
+17031802100,Outside CDPH jurisdiction,3717,0,,
+17031802200,Outside CDPH jurisdiction,4937,0,,
+17031802300,Outside CDPH jurisdiction,5770,0,,
+17031802402,Outside CDPH jurisdiction,6076,0,,
+17031802403,Outside CDPH jurisdiction,1392,0,,
+17031802404,Outside CDPH jurisdiction,7492,0,,
+17031802503,Outside CDPH jurisdiction,7571,0,,
+17031802504,Outside CDPH jurisdiction,6844,0,,
+17031802505,Outside CDPH jurisdiction,6371,0,,
+17031802506,Outside CDPH jurisdiction,2517,0,,
+17031802605,Outside CDPH jurisdiction,7230,0,,
+17031802607,Outside CDPH jurisdiction,1217,0,,
+17031802608,Outside CDPH jurisdiction,6009,0,,
+17031802609,Outside CDPH jurisdiction,6414,0,,
+17031802610,Outside CDPH jurisdiction,1986,0,,
+17031802701,Outside CDPH jurisdiction,6326,0,,
+17031802702,Outside CDPH jurisdiction,5043,0,,
+17031802801,Outside CDPH jurisdiction,4689,0,,
+17031802802,Outside CDPH jurisdiction,6530,0,,
+17031802900,Outside CDPH jurisdiction,6085,0,,
+17031803005,Outside CDPH jurisdiction,2701,0,,
+17031803007,Outside CDPH jurisdiction,5201,0,,
+17031803008,Outside CDPH jurisdiction,4807,0,,
+17031803010,Outside CDPH jurisdiction,4686,0,,
+17031803012,Outside CDPH jurisdiction,2014,0,,
+17031803013,Outside CDPH jurisdiction,5724,0,,
+17031803014,Outside CDPH jurisdiction,3329,0,,
+17031803015,Outside CDPH jurisdiction,4498,0,,
+17031803016,Outside CDPH jurisdiction,2560,0,,
+17031803017,Outside CDPH jurisdiction,6125,0,,
+17031803100,Outside CDPH jurisdiction,3448,0,,
+17031803200,Outside CDPH jurisdiction,5024,0,,
+17031803300,Outside CDPH jurisdiction,5629,0,,
+17031803400,Outside CDPH jurisdiction,6745,0,,
+17031803500,Outside CDPH jurisdiction,5565,0,,
+17031803603,Outside CDPH jurisdiction,6538,0,,
+17031803604,Outside CDPH jurisdiction,4375,0,,
+17031803605,Outside CDPH jurisdiction,6694,0,,
+17031803607,Outside CDPH jurisdiction,4358,0,,
+17031803608,Outside CDPH jurisdiction,8110,0,,
+17031803611,Outside CDPH jurisdiction,6425,0,,
+17031803612,Outside CDPH jurisdiction,3470,0,,
+17031803613,Outside CDPH jurisdiction,3891,0,,
+17031803614,Outside CDPH jurisdiction,4145,0,,
+17031803615,Outside CDPH jurisdiction,2357,0,,
+17031803616,Outside CDPH jurisdiction,4789,0,,
+17031803701,Outside CDPH jurisdiction,2745,0,,
+17031803702,Outside CDPH jurisdiction,6154,0,,
+17031803800,Outside CDPH jurisdiction,4159,0,,
+17031803901,Outside CDPH jurisdiction,3702,0,,
+17031803902,Outside CDPH jurisdiction,3498,0,,
+17031804000,Outside CDPH jurisdiction,4672,0,,
+17031804102,Outside CDPH jurisdiction,6865,0,,
+17031804104,Outside CDPH jurisdiction,5176,0,,
+17031804105,Outside CDPH jurisdiction,4219,0,,
+17031804106,Outside CDPH jurisdiction,7232,0,,
+17031804108,Outside CDPH jurisdiction,4577,0,,
+17031804109,Outside CDPH jurisdiction,3138,0,,
+17031804202,Outside CDPH jurisdiction,7853,0,,
+17031804203,Outside CDPH jurisdiction,3215,0,,
+17031804204,Outside CDPH jurisdiction,5281,0,,
+17031804305,Outside CDPH jurisdiction,7790,0,,
+17031804306,Outside CDPH jurisdiction,6379,0,,
+17031804308,Outside CDPH jurisdiction,4752,0,,
+17031804309,Outside CDPH jurisdiction,3311,0,,
+17031804312,Outside CDPH jurisdiction,1888,0,,
+17031804313,Outside CDPH jurisdiction,6913,0,,
+17031804314,Outside CDPH jurisdiction,1409,0,,
+17031804315,Outside CDPH jurisdiction,2547,0,,
+17031804316,Outside CDPH jurisdiction,4514,0,,
+17031804403,Outside CDPH jurisdiction,6895,0,,
+17031804404,Outside CDPH jurisdiction,5567,0,,
+17031804405,Outside CDPH jurisdiction,3348,0,,
+17031804406,Outside CDPH jurisdiction,5798,0,,
+17031804505,Outside CDPH jurisdiction,3644,0,,
+17031804506,Outside CDPH jurisdiction,5248,0,,
+17031804508,Outside CDPH jurisdiction,2345,0,,
+17031804509,Outside CDPH jurisdiction,6440,0,,
+17031804510,Outside CDPH jurisdiction,5389,0,,
+17031804511,Outside CDPH jurisdiction,2234,0,,
+17031804512,Outside CDPH jurisdiction,3555,0,,
+17031804513,Outside CDPH jurisdiction,3753,0,,
+17031804514,Outside CDPH jurisdiction,5381,0,,
+17031804603,Outside CDPH jurisdiction,6368,0,,
+17031804606,Outside CDPH jurisdiction,6349,0,,
+17031804607,Outside CDPH jurisdiction,7334,0,,
+17031804608,Outside CDPH jurisdiction,3634,0,,
+17031804609,Outside CDPH jurisdiction,5993,0,,
+17031804610,Outside CDPH jurisdiction,2684,0,,
+17031804611,Outside CDPH jurisdiction,4233,0,,
+17031804701,Outside CDPH jurisdiction,5947,0,,
+17031804705,Outside CDPH jurisdiction,4594,0,,
+17031804706,Outside CDPH jurisdiction,2255,0,,
+17031804709,Outside CDPH jurisdiction,8425,0,,
+17031804710,Outside CDPH jurisdiction,3836,0,,
+17031804711,Outside CDPH jurisdiction,8272,0,,
+17031804712,Outside CDPH jurisdiction,5431,0,,
+17031804713,Outside CDPH jurisdiction,5097,0,,
+17031804714,Outside CDPH jurisdiction,3269,0,,
+17031804715,Outside CDPH jurisdiction,3777,0,,
+17031804716,Outside CDPH jurisdiction,4599,0,,
+17031804803,Outside CDPH jurisdiction,5381,0,,
+17031804804,Outside CDPH jurisdiction,5744,0,,
+17031804805,Outside CDPH jurisdiction,6820,0,,
+17031804806,Outside CDPH jurisdiction,3765,0,,
+17031804807,Outside CDPH jurisdiction,5547,0,,
+17031804808,Outside CDPH jurisdiction,2768,0,,
+17031804809,Outside CDPH jurisdiction,4704,0,,
+17031804810,Outside CDPH jurisdiction,6552,0,,
+17031804901,Outside CDPH jurisdiction,6319,0,,
+17031804902,Outside CDPH jurisdiction,6173,0,,
+17031805001,Outside CDPH jurisdiction,4966,0,,
+17031805002,Outside CDPH jurisdiction,7434,0,,
+17031805105,Outside CDPH jurisdiction,7301,0,,
+17031805106,Outside CDPH jurisdiction,2925,0,,
+17031805107,Outside CDPH jurisdiction,6304,0,,
+17031805108,Outside CDPH jurisdiction,6375,0,,
+17031805109,Outside CDPH jurisdiction,4553,0,,
+17031805110,Outside CDPH jurisdiction,4441,0,,
+17031805111,Outside CDPH jurisdiction,8036,0,,
+17031805112,Outside CDPH jurisdiction,3312,0,,
+17031805201,Outside CDPH jurisdiction,3953,0,,
+17031805202,Outside CDPH jurisdiction,3891,0,,
+17031805301,Outside CDPH jurisdiction,3179,0,,
+17031805302,Outside CDPH jurisdiction,3896,0,,
+17031805401,Outside CDPH jurisdiction,4618,0,,
+17031805402,Outside CDPH jurisdiction,4907,0,,
+17031805501,Outside CDPH jurisdiction,3518,0,,
+17031805502,Outside CDPH jurisdiction,4335,0,,
+17031805600,Outside CDPH jurisdiction,4794,0,,
+17031805701,Outside CDPH jurisdiction,5361,0,,
+17031805702,Outside CDPH jurisdiction,2036,0,,
+17031805801,Outside CDPH jurisdiction,2360,0,,
+17031805802,Outside CDPH jurisdiction,5440,0,,
+17031805901,Outside CDPH jurisdiction,4404,0,,
+17031805902,Outside CDPH jurisdiction,6402,0,,
+17031806001,Outside CDPH jurisdiction,5742,0,,
+17031806002,Outside CDPH jurisdiction,7235,0,,
+17031806004,Outside CDPH jurisdiction,8661,0,,
+17031806005,Outside CDPH jurisdiction,2713,0,,
+17031806006,Outside CDPH jurisdiction,4417,0,,
+17031806102,Outside CDPH jurisdiction,4325,0,,
+17031806103,Outside CDPH jurisdiction,5296,0,,
+17031806104,Outside CDPH jurisdiction,4132,0,,
+17031806201,Outside CDPH jurisdiction,5130,0,,
+17031806202,Outside CDPH jurisdiction,4939,0,,
+17031806300,Outside CDPH jurisdiction,4430,0,,
+17031806400,Outside CDPH jurisdiction,2396,0,,
+17031806501,Outside CDPH jurisdiction,2382,0,,
+17031806502,Outside CDPH jurisdiction,3973,0,,
+17031806600,Outside CDPH jurisdiction,3486,0,,
+17031806700,Outside CDPH jurisdiction,4266,0,,
+17031806801,Outside CDPH jurisdiction,4334,0,,
+17031806802,Outside CDPH jurisdiction,3293,0,,
+17031806900,Outside CDPH jurisdiction,5524,0,,
+17031807000,Outside CDPH jurisdiction,5283,0,,
+17031807100,Outside CDPH jurisdiction,3850,0,,
+17031807200,Outside CDPH jurisdiction,6056,0,,
+17031807300,Outside CDPH jurisdiction,8095,0,,
+17031807400,Outside CDPH jurisdiction,6960,0,,
+17031807500,Outside CDPH jurisdiction,3325,0,,
+17031807600,Outside CDPH jurisdiction,6319,0,,
+17031807700,Outside CDPH jurisdiction,6151,0,,
+17031807800,Outside CDPH jurisdiction,2718,0,,
+17031807900,Outside CDPH jurisdiction,4345,0,,
+17031808001,Outside CDPH jurisdiction,3584,0,,
+17031808002,Outside CDPH jurisdiction,5339,0,,
+17031808100,Outside CDPH jurisdiction,3837,0,,
+17031808200,Outside CDPH jurisdiction,5806,0,,
+17031808301,Outside CDPH jurisdiction,6276,0,,
+17031808302,Outside CDPH jurisdiction,4707,0,,
+17031808400,Outside CDPH jurisdiction,4297,0,,
+17031808500,Outside CDPH jurisdiction,4334,0,,
+17031808600,Outside CDPH jurisdiction,2288,0,,
+17031808702,Outside CDPH jurisdiction,5244,0,,
+17031808800,Outside CDPH jurisdiction,3921,0,,
+17031808900,Outside CDPH jurisdiction,4160,0,,
+17031809000,Outside CDPH jurisdiction,4044,0,,
+17031809100,Outside CDPH jurisdiction,3287,0,,
+17031809200,Outside CDPH jurisdiction,4857,0,,
+17031809300,Outside CDPH jurisdiction,4799,0,,
+17031809401,Outside CDPH jurisdiction,2879,0,,
+17031809402,Outside CDPH jurisdiction,2713,0,,
+17031809500,Outside CDPH jurisdiction,4183,0,,
+17031809600,Outside CDPH jurisdiction,3226,0,,
+17031809700,Outside CDPH jurisdiction,3726,0,,
+17031809800,Outside CDPH jurisdiction,2776,0,,
+17031809900,Outside CDPH jurisdiction,2760,0,,
+17031810000,Outside CDPH jurisdiction,5359,0,,
+17031810100,Outside CDPH jurisdiction,4615,0,,
+17031810200,Outside CDPH jurisdiction,6699,0,,
+17031810301,Outside CDPH jurisdiction,4604,0,,
+17031810302,Outside CDPH jurisdiction,3329,0,,
+17031810400,Outside CDPH jurisdiction,5726,0,,
+17031810501,Outside CDPH jurisdiction,5259,0,,
+17031810502,Outside CDPH jurisdiction,5846,0,,
+17031810600,Outside CDPH jurisdiction,4783,0,,
+17031810701,Outside CDPH jurisdiction,4579,0,,
+17031810702,Outside CDPH jurisdiction,4048,0,,
+17031810800,Outside CDPH jurisdiction,5309,0,,
+17031810900,Outside CDPH jurisdiction,6324,0,,
+17031811000,Outside CDPH jurisdiction,4021,0,,
+17031811100,Outside CDPH jurisdiction,6876,0,,
+17031811200,Outside CDPH jurisdiction,5198,0,,
+17031811301,Outside CDPH jurisdiction,4302,0,,
+17031811302,Outside CDPH jurisdiction,3988,0,,
+17031811401,Outside CDPH jurisdiction,4849,0,,
+17031811402,Outside CDPH jurisdiction,4218,0,,
+17031811500,Outside CDPH jurisdiction,6210,0,,
+17031811600,Outside CDPH jurisdiction,5827,0,,
+17031811701,Outside CDPH jurisdiction,3491,0,,
+17031811702,Outside CDPH jurisdiction,5516,0,,
+17031811800,Outside CDPH jurisdiction,5542,0,,
+17031811900,Outside CDPH jurisdiction,6126,0,,
+17031812000,Outside CDPH jurisdiction,5442,0,,
+17031812100,Outside CDPH jurisdiction,4836,0,,
+17031812200,Outside CDPH jurisdiction,3758,0,,
+17031812301,Outside CDPH jurisdiction,5184,0,,
+17031812302,Outside CDPH jurisdiction,2818,0,,
+17031812400,Outside CDPH jurisdiction,3295,0,,
+17031812500,Outside CDPH jurisdiction,3427,0,,
+17031812600,Outside CDPH jurisdiction,3588,0,,
+17031812700,Outside CDPH jurisdiction,2981,0,,
+17031812801,Outside CDPH jurisdiction,3398,0,,
+17031812802,Outside CDPH jurisdiction,2826,0,,
+17031812900,Outside CDPH jurisdiction,4588,0,,
+17031813000,Outside CDPH jurisdiction,3828,0,,
+17031813100,Outside CDPH jurisdiction,4729,0,,
+17031813200,Outside CDPH jurisdiction,4578,0,,
+17031813301,Outside CDPH jurisdiction,3292,0,,
+17031813302,Outside CDPH jurisdiction,2893,0,,
+17031813400,Outside CDPH jurisdiction,8214,0,,
+17031813500,Outside CDPH jurisdiction,6298,0,,
+17031813600,Outside CDPH jurisdiction,5712,0,,
+17031813701,Outside CDPH jurisdiction,2896,0,,
+17031813702,Outside CDPH jurisdiction,4719,0,,
+17031813801,Outside CDPH jurisdiction,3282,0,,
+17031813802,Outside CDPH jurisdiction,4386,0,,
+17031813900,Outside CDPH jurisdiction,6821,0,,
+17031814000,Outside CDPH jurisdiction,4507,0,,
+17031814100,Outside CDPH jurisdiction,4793,0,,
+17031814200,Outside CDPH jurisdiction,8122,0,,
+17031814300,Outside CDPH jurisdiction,4740,0,,
+17031814400,Outside CDPH jurisdiction,7652,0,,
+17031814500,Outside CDPH jurisdiction,5862,0,,
+17031814600,Outside CDPH jurisdiction,5956,0,,
+17031814700,Outside CDPH jurisdiction,5071,0,,
+17031814800,Outside CDPH jurisdiction,6108,0,,
+17031814900,Outside CDPH jurisdiction,6566,0,,
+17031815000,Outside CDPH jurisdiction,3839,0,,
+17031815100,Outside CDPH jurisdiction,4801,0,,
+17031815200,Outside CDPH jurisdiction,7542,0,,
+17031815300,Outside CDPH jurisdiction,3538,0,,
+17031815400,Outside CDPH jurisdiction,5318,0,,
+17031815500,Outside CDPH jurisdiction,7817,0,,
+17031815600,Outside CDPH jurisdiction,5462,0,,
+17031815701,Outside CDPH jurisdiction,3835,0,,
+17031815702,Outside CDPH jurisdiction,5383,0,,
+17031815800,Outside CDPH jurisdiction,1720,0,,
+17031815900,Outside CDPH jurisdiction,4756,0,,
+17031816000,Outside CDPH jurisdiction,3441,0,,
+17031816100,Outside CDPH jurisdiction,5968,0,,
+17031816200,Outside CDPH jurisdiction,4634,0,,
+17031816300,Outside CDPH jurisdiction,4861,0,,
+17031816401,Outside CDPH jurisdiction,3761,0,,
+17031816402,Outside CDPH jurisdiction,4980,0,,
+17031816500,Outside CDPH jurisdiction,4045,0,,
+17031816600,Outside CDPH jurisdiction,4370,0,,
+17031816700,Outside CDPH jurisdiction,2810,0,,
+17031816800,Outside CDPH jurisdiction,5536,0,,
+17031816900,Outside CDPH jurisdiction,5907,0,,
+17031817000,Outside CDPH jurisdiction,4982,0,,
+17031817101,Outside CDPH jurisdiction,4802,0,,
+17031817102,Outside CDPH jurisdiction,2920,0,,
+17031817200,Outside CDPH jurisdiction,4488,0,,
+17031817300,Outside CDPH jurisdiction,2868,0,,
+17031817400,Outside CDPH jurisdiction,3982,0,,
+17031817500,Outside CDPH jurisdiction,3470,0,,
+17031817600,Outside CDPH jurisdiction,3460,0,,
+17031817700,Outside CDPH jurisdiction,5117,0,,
+17031817900,Outside CDPH jurisdiction,5875,0,,
+17031818000,Outside CDPH jurisdiction,4153,0,,
+17031818100,Outside CDPH jurisdiction,2253,0,,
+17031818200,Outside CDPH jurisdiction,4655,0,,
+17031818300,Outside CDPH jurisdiction,6424,0,,
+17031818401,Outside CDPH jurisdiction,3062,0,,
+17031818402,Outside CDPH jurisdiction,3198,0,,
+17031818500,Outside CDPH jurisdiction,5693,0,,
+17031818600,Outside CDPH jurisdiction,4764,0,,
+17031818700,Outside CDPH jurisdiction,3871,0,,
+17031818800,Outside CDPH jurisdiction,5395,0,,
+17031818900,Outside CDPH jurisdiction,4683,0,,
+17031819000,Outside CDPH jurisdiction,4589,0,,
+17031819100,Outside CDPH jurisdiction,4004,0,,
+17031819200,Outside CDPH jurisdiction,6690,0,,
+17031819300,Outside CDPH jurisdiction,2700,0,,
+17031819400,Outside CDPH jurisdiction,5663,0,,
+17031819500,Outside CDPH jurisdiction,3448,0,,
+17031819600,Outside CDPH jurisdiction,4015,0,,
+17031819700,Outside CDPH jurisdiction,5743,0,,
+17031819801,Outside CDPH jurisdiction,5161,0,,
+17031819802,Outside CDPH jurisdiction,2463,0,,
+17031819900,Outside CDPH jurisdiction,3257,0,,
+17031820000,Outside CDPH jurisdiction,2161,0,,
+17031820101,Outside CDPH jurisdiction,7998,0,,
+17031820103,Outside CDPH jurisdiction,4279,0,,
+17031820104,Outside CDPH jurisdiction,4466,0,,
+17031820202,Outside CDPH jurisdiction,3291,0,,
+17031820203,Outside CDPH jurisdiction,3696,0,,
+17031820204,Outside CDPH jurisdiction,4332,0,,
+17031820300,Outside CDPH jurisdiction,5771,0,,
+17031820400,Outside CDPH jurisdiction,5265,0,,
+17031820501,Outside CDPH jurisdiction,5286,0,,
+17031820502,Outside CDPH jurisdiction,5841,0,,
+17031820603,Outside CDPH jurisdiction,5255,0,,
+17031820604,Outside CDPH jurisdiction,3546,0,,
+17031820605,Outside CDPH jurisdiction,5617,0,,
+17031820606,Outside CDPH jurisdiction,3975,0,,
+17031820700,Outside CDPH jurisdiction,7031,0,,
+17031820800,Outside CDPH jurisdiction,3431,0,,
+17031820901,Outside CDPH jurisdiction,5010,0,,
+17031820902,Outside CDPH jurisdiction,6142,0,,
+17031821001,Outside CDPH jurisdiction,4872,0,,
+17031821002,Outside CDPH jurisdiction,5133,0,,
+17031821101,Outside CDPH jurisdiction,4860,0,,
+17031821102,Outside CDPH jurisdiction,4589,0,,
+17031821200,Outside CDPH jurisdiction,5323,0,,
+17031821300,Outside CDPH jurisdiction,5853,0,,
+17031821401,Outside CDPH jurisdiction,2722,0,,
+17031821402,Outside CDPH jurisdiction,3375,0,,
+17031821500,Outside CDPH jurisdiction,1266,0,,
+17031821600,Outside CDPH jurisdiction,4269,0,,
+17031821700,Outside CDPH jurisdiction,4800,0,,
+17031821800,Outside CDPH jurisdiction,5235,0,,
+17031821900,Outside CDPH jurisdiction,5426,0,,
+17031822000,Outside CDPH jurisdiction,4299,0,,
+17031822101,Outside CDPH jurisdiction,4565,0,,
+17031822102,Outside CDPH jurisdiction,4663,0,,
+17031822200,Outside CDPH jurisdiction,3805,0,,
+17031822301,Outside CDPH jurisdiction,3664,0,,
+17031822302,Outside CDPH jurisdiction,4485,0,,
+17031822400,Outside CDPH jurisdiction,6012,0,,
+17031822500,Outside CDPH jurisdiction,4295,0,,
+17031822601,Outside CDPH jurisdiction,4545,0,,
+17031822602,Outside CDPH jurisdiction,7777,0,,
+17031822701,Outside CDPH jurisdiction,4905,0,,
+17031822702,Outside CDPH jurisdiction,3364,0,,
+17031822801,Outside CDPH jurisdiction,3116,0,,
+17031822802,Outside CDPH jurisdiction,3651,0,,
+17031822900,Outside CDPH jurisdiction,2084,0,,
+17031823001,Outside CDPH jurisdiction,7263,0,,
+17031823002,Outside CDPH jurisdiction,5196,0,,
+17031823101,Outside CDPH jurisdiction,4317,0,,
+17031823102,Outside CDPH jurisdiction,3771,0,,
+17031823200,Outside CDPH jurisdiction,4749,0,,
+17031823302,Outside CDPH jurisdiction,5705,0,,
+17031823303,Outside CDPH jurisdiction,4255,0,,
+17031823304,Outside CDPH jurisdiction,6282,0,,
+17031823400,Outside CDPH jurisdiction,4646,0,,
+17031823500,Outside CDPH jurisdiction,4426,0,,
+17031823602,Outside CDPH jurisdiction,6164,0,,
+17031823603,Outside CDPH jurisdiction,2292,0,,
+17031823604,Outside CDPH jurisdiction,3281,0,,
+17031823605,Outside CDPH jurisdiction,4028,0,,
+17031823702,Outside CDPH jurisdiction,5805,0,,
+17031823703,Outside CDPH jurisdiction,9197,0,,
+17031823704,Outside CDPH jurisdiction,4058,0,,
+17031823705,Outside CDPH jurisdiction,4770,0,,
+17031823801,Outside CDPH jurisdiction,5376,0,,
+17031823803,Outside CDPH jurisdiction,7186,0,,
+17031823805,Outside CDPH jurisdiction,3030,0,,
+17031823806,Outside CDPH jurisdiction,4203,0,,
+17031823901,Outside CDPH jurisdiction,4020,0,,
+17031823903,Outside CDPH jurisdiction,4568,0,,
+17031823904,Outside CDPH jurisdiction,3961,0,,
+17031824003,Outside CDPH jurisdiction,5995,0,,
+17031824004,Outside CDPH jurisdiction,4771,0,,
+17031824005,Outside CDPH jurisdiction,5749,0,,
+17031824006,Outside CDPH jurisdiction,6013,0,,
+17031824105,Outside CDPH jurisdiction,7423,0,,
+17031824106,Outside CDPH jurisdiction,6534,0,,
+17031824107,Outside CDPH jurisdiction,7430,0,,
+17031824113,Outside CDPH jurisdiction,6703,0,,
+17031824114,Outside CDPH jurisdiction,5223,0,,
+17031824115,Outside CDPH jurisdiction,4064,0,,
+17031824116,Outside CDPH jurisdiction,5365,0,,
+17031824119,Outside CDPH jurisdiction,5332,0,,
+17031824121,Outside CDPH jurisdiction,3105,0,,
+17031824122,Outside CDPH jurisdiction,5935,0,,
+17031824123,Outside CDPH jurisdiction,7648,0,,
+17031824124,Outside CDPH jurisdiction,2909,0,,
+17031824125,Outside CDPH jurisdiction,4443,0,,
+17031824126,Outside CDPH jurisdiction,5416,0,,
+17031824127,Outside CDPH jurisdiction,4001,0,,
+17031824128,Outside CDPH jurisdiction,4445,0,,
+17031824129,Outside CDPH jurisdiction,4074,0,,
+17031824300,Outside CDPH jurisdiction,4891,0,,
+17031824400,Outside CDPH jurisdiction,1855,0,,
+17031824503,Outside CDPH jurisdiction,6135,0,,
+17031824505,Outside CDPH jurisdiction,6484,0,,
+17031824507,Outside CDPH jurisdiction,3650,0,,
+17031824508,Outside CDPH jurisdiction,3188,0,,
+17031824509,Outside CDPH jurisdiction,5104,0,,
+17031824601,Outside CDPH jurisdiction,4207,0,,
+17031824602,Outside CDPH jurisdiction,6591,0,,
+17031824701,Outside CDPH jurisdiction,3532,0,,
+17031824702,Outside CDPH jurisdiction,5530,0,,
+17031824800,Outside CDPH jurisdiction,7133,0,,
+17031824900,Outside CDPH jurisdiction,2952,0,,
+17031825000,Outside CDPH jurisdiction,4401,0,,
+17031825200,Outside CDPH jurisdiction,1921,0,,
+17031825302,Outside CDPH jurisdiction,5472,0,,
+17031825303,Outside CDPH jurisdiction,3995,0,,
+17031825304,Outside CDPH jurisdiction,4192,0,,
+17031825400,Outside CDPH jurisdiction,5502,0,,
+17031825501,Outside CDPH jurisdiction,5493,0,,
+17031825503,Outside CDPH jurisdiction,7559,0,,
+17031825504,Outside CDPH jurisdiction,3222,0,,
+17031825505,Outside CDPH jurisdiction,5346,0,,
+17031825600,Outside CDPH jurisdiction,5332,0,,
+17031825700,Outside CDPH jurisdiction,4028,0,,
+17031825801,Outside CDPH jurisdiction,3448,0,,
+17031825802,Outside CDPH jurisdiction,7239,0,,
+17031825803,Outside CDPH jurisdiction,5761,0,,
+17031825900,Outside CDPH jurisdiction,3442,0,,
+17031826000,Outside CDPH jurisdiction,2724,0,,
+17031826100,Outside CDPH jurisdiction,4698,0,,
+17031826201,Outside CDPH jurisdiction,3837,0,,
+17031826202,Outside CDPH jurisdiction,5662,0,,
+17031826301,Outside CDPH jurisdiction,4365,0,,
+17031826303,Outside CDPH jurisdiction,3646,0,,
+17031826304,Outside CDPH jurisdiction,2947,0,,
+17031826401,Outside CDPH jurisdiction,3337,0,,
+17031826402,Outside CDPH jurisdiction,5109,0,,
+17031826500,Outside CDPH jurisdiction,5599,0,,
+17031826600,Outside CDPH jurisdiction,4872,0,,
+17031826700,Outside CDPH jurisdiction,4390,0,,
+17031826800,Outside CDPH jurisdiction,4942,0,,
+17031826901,Outside CDPH jurisdiction,1728,0,,
+17031826902,Outside CDPH jurisdiction,1467,0,,
+17031827000,Outside CDPH jurisdiction,3399,0,,
+17031827100,Outside CDPH jurisdiction,1999,0,,
+17031827200,Outside CDPH jurisdiction,3571,0,,
+17031827300,Outside CDPH jurisdiction,2363,0,,
+17031827400,Outside CDPH jurisdiction,2781,0,,
+17031827500,Outside CDPH jurisdiction,4389,0,,
+17031827600,Outside CDPH jurisdiction,2884,0,,
+17031827700,Outside CDPH jurisdiction,2659,0,,
+17031827801,Outside CDPH jurisdiction,4938,0,,
+17031827802,Outside CDPH jurisdiction,3064,0,,
+17031827804,Outside CDPH jurisdiction,3037,0,,
+17031827805,Outside CDPH jurisdiction,2645,0,,
+17031827901,Outside CDPH jurisdiction,1936,0,,
+17031827902,Outside CDPH jurisdiction,4331,0,,
+17031828000,Outside CDPH jurisdiction,5119,0,,
+17031828100,Outside CDPH jurisdiction,5388,0,,
+17031828201,Outside CDPH jurisdiction,3492,0,,
+17031828202,Outside CDPH jurisdiction,5334,0,,
+17031828300,Outside CDPH jurisdiction,3062,0,,
+17031828401,Outside CDPH jurisdiction,3748,0,,
+17031828402,Outside CDPH jurisdiction,3517,0,,
+17031828503,Outside CDPH jurisdiction,4274,0,,
+17031828504,Outside CDPH jurisdiction,5413,0,,
+17031828505,Outside CDPH jurisdiction,7218,0,,
+17031828507,Outside CDPH jurisdiction,4164,0,,
+17031828508,Outside CDPH jurisdiction,4095,0,,
+17031828601,Outside CDPH jurisdiction,4391,0,,
+17031828602,Outside CDPH jurisdiction,4310,0,,
+17031828701,Outside CDPH jurisdiction,4399,0,,
+17031828702,Outside CDPH jurisdiction,3963,0,,
+17031828801,Outside CDPH jurisdiction,4892,0,,
+17031828802,Outside CDPH jurisdiction,3252,0,,
+17031828900,Outside CDPH jurisdiction,3769,0,,
+17031829000,Outside CDPH jurisdiction,1034,0,,
+17031829100,Outside CDPH jurisdiction,3382,0,,
+17031829200,Outside CDPH jurisdiction,5623,0,,
+17031829301,Outside CDPH jurisdiction,4080,0,,
+17031829302,Outside CDPH jurisdiction,3291,0,,
+17031829401,Outside CDPH jurisdiction,948,0,,
+17031829402,Outside CDPH jurisdiction,3089,0,,
+17031829500,Outside CDPH jurisdiction,3986,0,,
+17031829600,Outside CDPH jurisdiction,3016,0,,
+17031829700,Outside CDPH jurisdiction,2904,0,,
+17031829800,Outside CDPH jurisdiction,6613,0,,
+17031829902,Outside CDPH jurisdiction,7171,0,,
+17031829903,Outside CDPH jurisdiction,4068,0,,
+17031829904,Outside CDPH jurisdiction,4166,0,,
+17031830001,Outside CDPH jurisdiction,2202,0,,
+17031830003,Outside CDPH jurisdiction,8195,0,,
+17031830004,Outside CDPH jurisdiction,6874,0,,
+17031830005,Outside CDPH jurisdiction,3664,0,,
+17031830006,Outside CDPH jurisdiction,2644,0,,
+17031830007,Outside CDPH jurisdiction,4947,0,,
+17031830008,Outside CDPH jurisdiction,4234,0,,
+17031830100,Outside CDPH jurisdiction,3199,0,,
+17031830201,Outside CDPH jurisdiction,4822,0,,
+17031830202,Outside CDPH jurisdiction,3800,0,,
+17031830300,Outside CDPH jurisdiction,5062,0,,
+17031830400,Outside CDPH jurisdiction,3778,0,,
+17031830500,South Lawndale,3948,1,Maintain,Health access and behavioral health
+17031830600,Rogers Park,4788,1,Monitor,Health access and behavioral health
+17031830700,Uptown,4249,1,Monitor,Health access and behavioral health
+17031830800,Lincoln Square,2415,1,Maintain,Health access and behavioral health
+17031830900,Logan Square,2957,1,Maintain,Health access and behavioral health
+17031831000,Logan Square,2224,1,Maintain,Health access and behavioral health
+17031831100,Avondale,7191,1,Maintain,Health access and behavioral health
+17031831200,Hermosa,4710,1,Maintain,Health access and behavioral health
+17031831300,Austin,1176,1,Plan Next,Housing and economic stability
+17031831400,Austin,2962,1,Plan Next,Housing and economic stability
+17031831500,Belmont Cragin,3859,1,Maintain,Health access and behavioral health
+17031831600,Montclare,7221,1,Maintain,Health access and behavioral health
+17031831700,Portage Park,2224,1,Monitor,Health access and behavioral health
+17031831800,North Park,7918,1,Maintain,Health access and behavioral health
+17031831900,Lake View,3074,1,Maintain,Health access and behavioral health
+17031832000,Lake View,1701,1,Maintain,Health access and behavioral health
+17031832100,Lake View,3592,1,Maintain,Health access and behavioral health
+17031832200,Logan Square,3216,1,Maintain,Health access and behavioral health
+17031832300,Logan Square,1938,1,Maintain,Health access and behavioral health
+17031832400,Logan Square,3558,1,Maintain,Health access and behavioral health
+17031832500,Lincoln Park,3277,1,Monitor,Health access and behavioral health
+17031832600,Lincoln Park,4348,1,Maintain,Health access and behavioral health
+17031832900,Near West Side,2092,1,Monitor,Housing and economic stability
+17031833000,Near West Side,4677,1,Maintain,Health access and behavioral health
+17031833100,Near West Side,8469,1,Maintain,Health access and behavioral health
+17031833300,Near West Side,2686,1,Monitor,Housing and economic stability
+17031833900,South Chicago,2696,1,Act First,Housing and economic stability
+17031834000,Roseland,3274,1,Plan Next,Housing and neighborhood stability
+17031834200,South Shore,5689,1,Monitor,Housing and economic stability
+17031834300,Avalon Park,6186,1,Monitor,Housing and economic stability
+17031834400,Woodlawn,4263,1,Monitor,Housing and economic stability
+17031834500,Washington Park,1572,1,Act First,Housing and economic stability
+17031834600,Englewood,1825,1,Act First,Housing and economic stability
+17031834700,Englewood,1344,1,Act First,Housing and neighborhood stability
+17031834800,Englewood,1683,1,Act First,Housing and neighborhood stability
+17031834900,West Englewood,905,1,Act First,Housing and economic stability
+17031835000,Chicago Lawn,5549,1,Monitor,Housing and economic stability
+17031835100,Gage Park,4666,1,Monitor,Housing and economic stability
+17031835200,Garfield Ridge,2276,1,Maintain,Health access and behavioral health
+17031835500,Fuller Park,1393,1,Act First,Housing and economic stability
+17031835600,Fuller Park,749,1,Act First,Housing and economic stability
+17031835800,Grand Boulevard,1852,1,Monitor,Health access and behavioral health
+17031836000,Grand Boulevard,3022,1,Monitor,Housing and economic stability
+17031836100,Washington Park,1827,1,Act First,Housing and economic stability
+17031836200,Hyde Park,1709,1,Monitor,Health access and behavioral health
+17031836300,Hyde Park,1744,1,Monitor,Housing and economic stability
+17031836400,Outside CDPH jurisdiction,3783,0,,
+17031836500,Oakland,1522,1,Plan Next,Housing and economic stability
+17031836600,Humboldt Park,2275,1,Maintain,Health access and behavioral health
+17031836700,Humboldt Park,2507,1,Plan Next,Health access and behavioral health
+17031836800,East Garfield Park,2635,1,Act First,Housing and economic stability
+17031836900,East Garfield Park,1994,1,Act First,Housing and economic stability
+17031837000,East Garfield Park,1843,1,Plan Next,Housing and economic stability
+17031837100,East Garfield Park,1515,1,Plan Next,Housing and economic stability
+17031837300,East Garfield Park,2515,1,Act First,Housing and economic stability
+17031837400,East Garfield Park,2186,1,Plan Next,Housing and economic stability
+17031837800,Near West Side,2875,1,Plan Next,Housing and economic stability
+17031838000,Near West Side,2671,1,Plan Next,Housing and economic stability
+17031838100,Near West Side,1501,1,Plan Next,Housing and economic stability
+17031838200,Near West Side,1834,1,Maintain,Housing and neighborhood stability
+17031838300,Near North Side,2483,1,Maintain,Health access and behavioral health
+17031838600,North Lawndale,1518,1,Plan Next,Housing and economic stability
+17031838700,North Lawndale,3737,1,Act First,Housing and economic stability
+17031838800,South Deering,3225,1,Act First,Food and basic resource access
+17031839000,Loop,10190,1,Maintain,Health access and behavioral health
+17031839100,Loop,8227,1,Maintain,Health access and behavioral health
+17031839200,Douglas,2375,1,Monitor,Housing and economic stability
+17031839500,Douglas,1804,1,Monitor,Health access and chronic disease
+17031839600,Douglas,1965,1,Monitor,Housing and economic stability
+17031839700,Bridgeport,4753,1,Maintain,Health access and behavioral health
+17031839800,Bridgeport,2662,1,Maintain,Housing and economic stability
+17031839900,Bridgeport,4558,1,Maintain,Health access and behavioral health
+17031840000,Bridgeport,2651,1,Maintain,Housing and economic stability
+17031840100,Bridgeport,2880,1,Maintain,Health access and chronic disease
+17031840200,Bridgeport,2198,1,Monitor,Housing and economic stability
+17031840300,McKinley Park,3646,1,Maintain,Health access and chronic disease
+17031840400,McKinley Park,3434,1,Maintain,Health access and chronic disease
+17031840700,South Lawndale,3930,1,Maintain,Health access and behavioral health
+17031840800,South Lawndale,3258,1,Monitor,Housing and economic stability
+17031841000,Near South Side,1148,1,Monitor,Community stress and safety
+17031841100,Armour Square,6990,1,Maintain,Health access and chronic disease
+17031841200,Lower West Side,4414,1,Maintain,Health access and behavioral health
+17031841300,Lower West Side,4317,1,Maintain,Health access and behavioral health
+17031841500,North Lawndale,1909,1,Act First,Housing and economic stability
+17031841700,South Lawndale,1137,1,Plan Next,Housing and neighborhood stability
+17031841800,Greater Grand Crossing,2330,1,Plan Next,Housing and economic stability
+17031841900,Near West Side,5983,1,Maintain,Health access and behavioral health
+17031842000,Douglas,2794,1,Maintain,Housing and economic stability
+17031842100,Humboldt Park,7110,1,Monitor,Housing and economic stability
+17031842200,Near North Side,3602,1,Maintain,Health access and behavioral health
+17031842300,West Town,3672,1,Maintain,Health access and behavioral health
+17031842400,Chatham,3207,1,Monitor,Community stress and safety
+17031842500,Greater Grand Crossing,2449,1,Plan Next,Housing and economic stability
+17031842600,New City,4540,1,Monitor,Health access and behavioral health
+17031842800,Brighton Park,6069,1,Monitor,Housing and economic stability
+17031842900,Near West Side,3216,1,Act First,Housing and economic stability
+17031843000,North Lawndale,2399,1,Act First,Housing and economic stability
+17031843100,North Lawndale,1564,1,Plan Next,Housing and economic stability
+17031843200,Lower West Side,2348,1,Monitor,Housing and economic stability
+17031843300,North Lawndale,1572,1,Plan Next,Housing and economic stability
+17031843400,North Lawndale,1209,1,Plan Next,Community stress and safety
+17031843500,South Lawndale,9398,1,Monitor,Housing and economic stability
+17031843600,Grand Boulevard,2966,1,Monitor,Housing and economic stability
+17031843700,North Center,2453,1,Maintain,Health access and behavioral health
+17031843800,New City,1479,1,Monitor,Housing and neighborhood stability
+17031843900,Woodlawn,3700,1,Act First,Food and basic resource access
+17031844600,Grand Boulevard,2275,1,Monitor,Housing and economic stability
+17031844700,North Lawndale,1753,1,Plan Next,Housing and neighborhood stability
+17031980000,Chicago - no resident population,0,0,,
+17031980100,Chicago - no resident population,0,0,,
+17031990000,Outside CDPH jurisdiction,0,0,,
