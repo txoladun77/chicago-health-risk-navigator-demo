@@ -1,686 +1,686 @@
 GEOID,community_area,total_pop,is_chicago_city,public_action,public_theme
-17031010100,Rogers Park,4284,1,Monitor,Housing and neighborhood stability
-17031010201,Rogers Park,8210,1,Monitor,Housing and economic stability
-17031010202,Rogers Park,2865,1,Monitor,Housing and economic stability
-17031010300,Rogers Park,6237,1,Maintain,Health access and behavioral health
+17031010100,Rogers Park,4198,1,Monitor,Housing and neighborhood stability
+17031010201,Rogers Park,7361,1,Monitor,Health access and behavioral health
+17031010202,Rogers Park,2482,1,Monitor,Housing and economic stability
+17031010300,Rogers Park,6477,1,Maintain,Health access and behavioral health
 17031010400,Outside CDPH jurisdiction,4473,0,,
-17031010501,Rogers Park,3913,1,Maintain,Health access and behavioral health
-17031010502,Rogers Park,3407,1,Monitor,Health access and behavioral health
-17031010503,Rogers Park,2417,1,Plan Next,Housing and economic stability
-17031010600,Rogers Park,6379,1,Maintain,Health access and behavioral health
-17031010701,Rogers Park,3590,1,Maintain,Health access and behavioral health
-17031010702,Rogers Park,5148,1,Monitor,Health access and behavioral health
-17031020100,West Ridge,3927,1,Maintain,Housing and economic stability
-17031020200,West Ridge,7203,1,Maintain,Health access and behavioral health
-17031020301,West Ridge,5432,1,Maintain,Health access and behavioral health
-17031020302,West Ridge,5201,1,Maintain,Health access and behavioral health
-17031020400,West Ridge,4256,1,Maintain,Health access and behavioral health
-17031020500,West Ridge,6646,1,Monitor,Housing and economic stability
-17031020601,West Ridge,5868,1,Monitor,Housing and economic stability
-17031020602,West Ridge,5343,1,Maintain,Health access and behavioral health
-17031020701,West Ridge,1728,1,Maintain,Health access and behavioral health
-17031020702,West Ridge,8412,1,Maintain,Housing and economic stability
-17031020801,West Ridge,5990,1,Maintain,Health access and behavioral health
-17031020802,West Ridge,8715,1,Monitor,Housing and economic stability
-17031020901,West Ridge,6179,1,Monitor,Housing and economic stability
-17031020902,West Ridge,4365,1,Monitor,Housing and economic stability
-17031030101,Edgewater,3517,1,Monitor,Health access and behavioral health
-17031030102,Edgewater,3052,1,Monitor,Housing and economic stability
+17031010501,Rogers Park,3718,1,Maintain,Health access and behavioral health
+17031010502,Rogers Park,3286,1,Monitor,Health access and behavioral health
+17031010503,Rogers Park,2757,1,Plan Next,Housing and economic stability
+17031010600,Rogers Park,6467,1,Maintain,Health access and behavioral health
+17031010701,Rogers Park,3478,1,Maintain,Health access and behavioral health
+17031010702,Rogers Park,4739,1,Monitor,Health access and behavioral health
+17031020100,West Ridge,4159,1,Maintain,Housing and economic stability
+17031020200,West Ridge,7632,1,Maintain,Health access and behavioral health
+17031020301,West Ridge,4978,1,Monitor,Health access and behavioral health
+17031020302,West Ridge,5064,1,Maintain,Health access and behavioral health
+17031020400,West Ridge,4363,1,Maintain,Health access and behavioral health
+17031020500,West Ridge,6625,1,Plan Next,Housing and economic stability
+17031020601,West Ridge,6275,1,Monitor,Housing and economic stability
+17031020602,West Ridge,4790,1,Maintain,Housing and economic stability
+17031020701,West Ridge,1771,1,Maintain,Health access and behavioral health
+17031020702,West Ridge,8057,1,Maintain,Housing and economic stability
+17031020801,West Ridge,5332,1,Maintain,Health access and behavioral health
+17031020802,West Ridge,8964,1,Monitor,Housing and economic stability
+17031020901,West Ridge,6256,1,Monitor,Housing and economic stability
+17031020902,West Ridge,4107,1,Monitor,Housing and economic stability
+17031030101,Edgewater,3515,1,Monitor,Health access and behavioral health
+17031030102,Edgewater,3374,1,Monitor,Housing and economic stability
 17031030103,Outside CDPH jurisdiction,2297,0,,
-17031030104,Edgewater,3106,1,Monitor,Health access and behavioral health
-17031030200,Edgewater,5554,1,Maintain,Health access and behavioral health
-17031030300,Edgewater,3642,1,Maintain,Health access and behavioral health
-17031030400,Edgewater,2822,1,Maintain,Health access and behavioral health
-17031030500,Edgewater,6344,1,Maintain,Health access and behavioral health
-17031030601,Edgewater,3771,1,Monitor,Health access and behavioral health
-17031030603,Edgewater,2305,1,Maintain,Health access and behavioral health
-17031030604,Edgewater,2921,1,Monitor,Housing and economic stability
-17031030701,Edgewater,1509,1,Monitor,Housing and economic stability
-17031030702,Edgewater,2266,1,Maintain,Housing and economic stability
-17031030703,Edgewater,3093,1,Monitor,Housing and economic stability
-17031030706,Edgewater,2588,1,Maintain,Housing and economic stability
-17031030800,Edgewater,4236,1,Maintain,Health access and behavioral health
-17031030900,Edgewater,3076,1,Maintain,Health access and behavioral health
-17031031000,Uptown,3652,1,Maintain,Health access and behavioral health
-17031031100,Uptown,4898,1,Maintain,Health access and behavioral health
-17031031200,Uptown,5936,1,Plan Next,Housing and economic stability
-17031031300,Uptown,6853,1,Maintain,Health access and behavioral health
-17031031400,Uptown,4685,1,Maintain,Health access and behavioral health
-17031031501,Uptown,4640,1,Plan Next,Housing and economic stability
-17031031502,Uptown,4622,1,Monitor,Housing and economic stability
-17031031700,Uptown,6119,1,Maintain,Health access and behavioral health
-17031031800,Uptown,2114,1,Maintain,Health access and behavioral health
-17031031900,Uptown,2417,1,Maintain,Health access and behavioral health
-17031032100,Uptown,7279,1,Maintain,Health access and behavioral health
-17031040100,Lincoln Square,4011,1,Maintain,Health access and behavioral health
-17031040201,Lincoln Square,6688,1,Maintain,Health access and behavioral health
-17031040202,Lincoln Square,7965,1,Monitor,Health access and behavioral health
-17031040300,Lincoln Square,3063,1,Maintain,Health access and behavioral health
-17031040401,Lincoln Square,3431,1,Maintain,Health access and behavioral health
-17031040402,Lincoln Square,4581,1,Maintain,Health access and behavioral health
-17031040600,Lincoln Square,2785,1,Maintain,Health access and behavioral health
-17031040700,Lincoln Square,3749,1,Maintain,Health access and behavioral health
-17031040800,Lincoln Square,1577,1,Maintain,Health access and behavioral health
-17031040900,Lincoln Square,2006,1,Maintain,Health access and behavioral health
-17031050100,North Center,2513,1,Maintain,Health access and behavioral health
-17031050200,North Center,5546,1,Maintain,Health access and behavioral health
-17031050300,North Center,2829,1,Maintain,Health access and behavioral health
-17031050500,North Center,5199,1,Maintain,Health access and behavioral health
-17031050600,North Center,2232,1,Maintain,Health access and behavioral health
-17031050700,North Center,1456,1,Maintain,Health access and behavioral health
-17031050800,North Center,1398,1,Maintain,Health access and behavioral health
-17031050900,North Center,1388,1,Maintain,Health access and behavioral health
-17031051000,North Center,1707,1,Maintain,Health access and behavioral health
-17031051100,North Center,1905,1,Maintain,Health access and behavioral health
-17031051200,North Center,1576,1,Maintain,Health access and behavioral health
-17031051300,North Center,3077,1,Maintain,Health access and behavioral health
-17031051400,North Center,2535,1,Maintain,Health access and behavioral health
-17031060100,Lake View,3178,1,Maintain,Health access and behavioral health
-17031060200,Lake View,2147,1,Maintain,Health access and behavioral health
-17031060300,Lake View,2821,1,Maintain,Health access and behavioral health
-17031060400,Lake View,3691,1,Maintain,Health access and behavioral health
-17031060500,Lake View,1287,1,Monitor,Housing and economic stability
-17031060800,Lake View,5319,1,Maintain,Health access and behavioral health
-17031060900,Lake View,6943,1,Maintain,Health access and behavioral health
-17031061000,Lake View,2324,1,Maintain,Health access and behavioral health
-17031061100,Lake View,1436,1,Maintain,Health access and behavioral health
-17031061200,Lake View,2052,1,Maintain,Health access and behavioral health
-17031061500,Lake View,2023,1,Maintain,Health access and behavioral health
-17031061800,Lake View,1204,1,Maintain,Health access and behavioral health
-17031061901,Lake View,3517,1,Maintain,Health access and behavioral health
+17031030104,Edgewater,3612,1,Monitor,Health access and behavioral health
+17031030200,Edgewater,5791,1,Maintain,Health access and behavioral health
+17031030300,Edgewater,2956,1,Maintain,Health access and behavioral health
+17031030400,Edgewater,2716,1,Maintain,Health access and behavioral health
+17031030500,Edgewater,6518,1,Maintain,Health access and behavioral health
+17031030601,Edgewater,3907,1,Monitor,Health access and behavioral health
+17031030603,Edgewater,1996,1,Monitor,Housing and economic stability
+17031030604,Edgewater,3109,1,Monitor,Housing and economic stability
+17031030701,Edgewater,1516,1,Monitor,Housing and economic stability
+17031030702,Edgewater,2039,1,Maintain,Housing and economic stability
+17031030703,Edgewater,3237,1,Maintain,Health access and behavioral health
+17031030706,Edgewater,2717,1,Maintain,Housing and economic stability
+17031030800,Edgewater,4610,1,Maintain,Health access and behavioral health
+17031030900,Edgewater,2818,1,Maintain,Health access and behavioral health
+17031031000,Uptown,4108,1,Maintain,Health access and behavioral health
+17031031100,Uptown,5018,1,Maintain,Health access and behavioral health
+17031031200,Uptown,5298,1,Plan Next,Housing and economic stability
+17031031300,Uptown,6136,1,Monitor,Housing and economic stability
+17031031400,Uptown,4697,1,Maintain,Health access and behavioral health
+17031031501,Uptown,4792,1,Plan Next,Housing and economic stability
+17031031502,Uptown,4463,1,Monitor,Housing and economic stability
+17031031700,Uptown,5851,1,Maintain,Health access and behavioral health
+17031031800,Uptown,1765,1,Maintain,Health access and behavioral health
+17031031900,Uptown,2489,1,Maintain,Health access and behavioral health
+17031032100,Uptown,7442,1,Maintain,Health access and behavioral health
+17031040100,Lincoln Square,3987,1,Maintain,Health access and behavioral health
+17031040201,Lincoln Square,7083,1,Maintain,Health access and behavioral health
+17031040202,Lincoln Square,7198,1,Monitor,Health access and behavioral health
+17031040300,Lincoln Square,2991,1,Maintain,Health access and behavioral health
+17031040401,Lincoln Square,3441,1,Maintain,Health access and behavioral health
+17031040402,Lincoln Square,4209,1,Maintain,Health access and behavioral health
+17031040600,Lincoln Square,2521,1,Maintain,Health access and behavioral health
+17031040700,Lincoln Square,3681,1,Maintain,Health access and behavioral health
+17031040800,Lincoln Square,1670,1,Maintain,Health access and behavioral health
+17031040900,Lincoln Square,2267,1,Maintain,Health access and behavioral health
+17031050100,North Center,2163,1,Maintain,Health access and behavioral health
+17031050200,North Center,5862,1,Maintain,Health access and behavioral health
+17031050300,North Center,2973,1,Maintain,Health access and behavioral health
+17031050500,North Center,5221,1,Maintain,Health access and behavioral health
+17031050600,North Center,2375,1,Maintain,Health access and behavioral health
+17031050700,North Center,1470,1,Maintain,Health access and behavioral health
+17031050800,North Center,1448,1,Maintain,Health access and behavioral health
+17031050900,North Center,1456,1,Maintain,Health access and behavioral health
+17031051000,North Center,1641,1,Maintain,Health access and behavioral health
+17031051100,North Center,1851,1,Maintain,Health access and behavioral health
+17031051200,North Center,1536,1,Maintain,Health access and behavioral health
+17031051300,North Center,2810,1,Maintain,Health access and behavioral health
+17031051400,North Center,2606,1,Maintain,Health access and behavioral health
+17031060100,Lake View,2895,1,Maintain,Health access and behavioral health
+17031060200,Lake View,2176,1,Maintain,Health access and behavioral health
+17031060300,Lake View,3057,1,Maintain,Health access and behavioral health
+17031060400,Lake View,3533,1,Maintain,Health access and behavioral health
+17031060500,Lake View,1329,1,Monitor,Housing and economic stability
+17031060800,Lake View,5413,1,Maintain,Health access and behavioral health
+17031060900,Lake View,7283,1,Maintain,Health access and behavioral health
+17031061000,Lake View,2284,1,Maintain,Health access and behavioral health
+17031061100,Lake View,1368,1,Maintain,Health access and behavioral health
+17031061200,Lake View,1954,1,Maintain,Health access and behavioral health
+17031061500,Lake View,1811,1,Maintain,Health access and behavioral health
+17031061800,Lake View,1152,1,Maintain,Health access and behavioral health
+17031061901,Lake View,3709,1,Maintain,Health access and behavioral health
 17031061902,Outside CDPH jurisdiction,4938,0,,
-17031062000,Lake View,2890,1,Maintain,Health access and behavioral health
-17031062100,Lake View,3646,1,Maintain,Health access and behavioral health
-17031062200,Lake View,3152,1,Maintain,Health access and behavioral health
-17031062300,Lake View,1609,1,Maintain,Health access and behavioral health
-17031062400,Lake View,1799,1,Maintain,Health access and behavioral health
-17031062500,Lake View,1420,1,Maintain,Health access and behavioral health
-17031062600,Lake View,2371,1,Maintain,Health access and behavioral health
-17031062700,Lake View,3046,1,Maintain,Health access and behavioral health
-17031062800,Lake View,3682,1,Maintain,Health access and behavioral health
-17031062900,Lake View,4138,1,Maintain,Health access and behavioral health
-17031063000,Lake View,3280,1,Maintain,Health access and behavioral health
-17031063100,Lake View,2352,1,Maintain,Health access and behavioral health
+17031062000,Lake View,3021,1,Maintain,Health access and behavioral health
+17031062100,Lake View,3841,1,Maintain,Health access and behavioral health
+17031062200,Lake View,3119,1,Maintain,Health access and behavioral health
+17031062300,Lake View,1596,1,Maintain,Health access and behavioral health
+17031062400,Lake View,1803,1,Maintain,Health access and behavioral health
+17031062500,Lake View,1435,1,Maintain,Health access and behavioral health
+17031062600,Lake View,2317,1,Maintain,Health access and behavioral health
+17031062700,Lake View,3152,1,Maintain,Health access and behavioral health
+17031062800,Lake View,3925,1,Maintain,Health access and behavioral health
+17031062900,Lake View,4232,1,Maintain,Health access and behavioral health
+17031063000,Lake View,3062,1,Maintain,Health access and behavioral health
+17031063100,Lake View,2336,1,Maintain,Health access and behavioral health
 17031063200,Outside CDPH jurisdiction,6380,0,,
-17031063301,Lake View,2992,1,Maintain,Health access and behavioral health
-17031063302,Lake View,4102,1,Maintain,Health access and behavioral health
-17031063303,Lake View,1198,1,Maintain,Housing and neighborhood stability
-17031063400,Lake View,2435,1,Maintain,Health access and behavioral health
-17031070101,Lincoln Park,4583,1,Maintain,Health access and behavioral health
-17031070102,Lincoln Park,2980,1,Maintain,Health access and behavioral health
-17031070103,Lincoln Park,1439,1,Maintain,Health access and behavioral health
-17031070200,Lincoln Park,4019,1,Maintain,Health access and behavioral health
-17031070300,Lincoln Park,3818,1,Maintain,Health access and behavioral health
-17031070400,Lincoln Park,3421,1,Maintain,Health access and behavioral health
-17031070500,Lincoln Park,3185,1,Maintain,Health access and behavioral health
-17031070600,Lincoln Park,3194,1,Maintain,Health access and behavioral health
-17031070700,Lincoln Park,3741,1,Maintain,Housing and neighborhood stability
-17031071000,Lincoln Park,4525,1,Maintain,Health access and behavioral health
-17031071100,Lincoln Park,3186,1,Maintain,Health access and behavioral health
-17031071200,Lincoln Park,2386,1,Maintain,Health access and behavioral health
-17031071300,Lincoln Park,4129,1,Maintain,Health access and behavioral health
-17031071400,Lincoln Park,4763,1,Maintain,Health access and behavioral health
-17031071500,Lincoln Park,5991,1,Maintain,Health access and behavioral health
-17031071600,Lincoln Park,1903,1,Maintain,Health access and behavioral health
-17031071700,Lincoln Park,1485,1,Maintain,Health access and behavioral health
-17031071800,Lincoln Park,2726,1,Maintain,Health access and behavioral health
-17031080100,Near North Side,6607,1,Maintain,Health access and behavioral health
-17031080201,Near North Side,3236,1,Maintain,Health access and behavioral health
-17031080202,Near North Side,3800,1,Maintain,Health access and behavioral health
-17031080300,Near North Side,5836,1,Maintain,Health access and behavioral health
-17031080400,Near North Side,4888,1,Monitor,Health access and behavioral health
-17031081000,Near North Side,8150,1,Monitor,Health access and behavioral health
-17031081100,Near North Side,4455,1,Maintain,Health access and behavioral health
-17031081201,Near North Side,4428,1,Maintain,Housing and neighborhood stability
+17031063301,Lake View,2898,1,Maintain,Health access and behavioral health
+17031063302,Lake View,4358,1,Maintain,Health access and behavioral health
+17031063303,Lake View,1315,1,Maintain,Housing and economic stability
+17031063400,Lake View,2244,1,Maintain,Health access and behavioral health
+17031070101,Lincoln Park,4003,1,Maintain,Health access and behavioral health
+17031070102,Lincoln Park,2960,1,Maintain,Health access and behavioral health
+17031070103,Lincoln Park,1489,1,Maintain,Health access and behavioral health
+17031070200,Lincoln Park,4035,1,Maintain,Health access and behavioral health
+17031070300,Lincoln Park,3711,1,Maintain,Health access and behavioral health
+17031070400,Lincoln Park,3433,1,Maintain,Health access and behavioral health
+17031070500,Lincoln Park,3238,1,Maintain,Health access and behavioral health
+17031070600,Lincoln Park,3477,1,Maintain,Health access and behavioral health
+17031070700,Lincoln Park,3787,1,Maintain,Health access and behavioral health
+17031071000,Lincoln Park,4159,1,Maintain,Health access and behavioral health
+17031071100,Lincoln Park,2979,1,Maintain,Health access and behavioral health
+17031071200,Lincoln Park,2775,1,Maintain,Health access and behavioral health
+17031071300,Lincoln Park,4123,1,Maintain,Health access and behavioral health
+17031071400,Lincoln Park,4448,1,Maintain,Health access and behavioral health
+17031071500,Lincoln Park,5482,1,Maintain,Health access and behavioral health
+17031071600,Lincoln Park,1783,1,Maintain,Health access and behavioral health
+17031071700,Lincoln Park,1656,1,Maintain,Health access and behavioral health
+17031071800,Lincoln Park,2860,1,Maintain,Health access and behavioral health
+17031080100,Near North Side,6387,1,Maintain,Health access and behavioral health
+17031080201,Near North Side,3446,1,Maintain,Health access and behavioral health
+17031080202,Near North Side,3987,1,Maintain,Health access and behavioral health
+17031080300,Near North Side,6101,1,Maintain,Health access and behavioral health
+17031080400,Near North Side,5415,1,Monitor,Health access and behavioral health
+17031081000,Near North Side,8264,1,Maintain,Health access and behavioral health
+17031081100,Near North Side,3984,1,Maintain,Health access and behavioral health
+17031081201,Near North Side,4442,1,Maintain,Housing and neighborhood stability
 17031081202,Outside CDPH jurisdiction,3437,0,,
-17031081300,Near North Side,6014,1,Maintain,Health access and behavioral health
-17031081401,Near North Side,2171,1,Monitor,Community stress and safety
-17031081402,Near North Side,5942,1,Maintain,Housing and neighborhood stability
+17031081300,Near North Side,5704,1,Maintain,Health access and behavioral health
+17031081401,Near North Side,2503,1,Monitor,Community stress and safety
+17031081402,Near North Side,6687,1,Maintain,Health access and behavioral health
 17031081403,Outside CDPH jurisdiction,8987,0,,
-17031081500,Near North Side,4906,1,Maintain,Housing and neighborhood stability
-17031081600,Near North Side,3725,1,Maintain,Housing and neighborhood stability
-17031081700,Near North Side,5217,1,Maintain,Health access and behavioral health
-17031081800,Near North Side,12213,1,Maintain,Health access and behavioral health
-17031081900,Near North Side,1111,1,Monitor,Housing and neighborhood stability
-17031090100,Edison Park,3526,1,Maintain,Health access and behavioral health
-17031090200,Edison Park,6505,1,Maintain,Health access and behavioral health
-17031090300,Edison Park,1371,1,Maintain,Health access and behavioral health
-17031100100,Norwood Park,5890,1,Maintain,Health access and behavioral health
-17031100200,Norwood Park,7564,1,Maintain,Health access and behavioral health
-17031100300,Norwood Park,6447,1,Monitor,Health access and behavioral health
-17031100400,Norwood Park,3325,1,Maintain,Health access and behavioral health
-17031100500,Norwood Park,5814,1,Maintain,Health access and behavioral health
-17031100600,Norwood Park,4914,1,Maintain,Health access and behavioral health
-17031100700,Norwood Park,5372,1,Maintain,Health access and behavioral health
-17031110100,Jefferson Park,5776,1,Maintain,Health access and behavioral health
-17031110200,Jefferson Park,2821,1,Maintain,Health access and behavioral health
-17031110300,Jefferson Park,5304,1,Maintain,Health access and behavioral health
-17031110400,Jefferson Park,4501,1,Maintain,Health access and behavioral health
-17031110501,Jefferson Park,5097,1,Maintain,Health access and behavioral health
-17031110502,Jefferson Park,3533,1,Maintain,Health access and behavioral health
-17031120100,Forest Glen,4400,1,Maintain,Health access and behavioral health
-17031120200,Forest Glen,4573,1,Maintain,Health access and behavioral health
-17031120300,Forest Glen,7046,1,Maintain,Health access and behavioral health
-17031120400,Forest Glen,3836,1,Maintain,Health access and behavioral health
-17031130100,North Park,4895,1,Monitor,Housing and economic stability
-17031130200,North Park,1545,1,Maintain,Health access and behavioral health
-17031130300,North Park,5040,1,Maintain,Health access and behavioral health
-17031140100,Albany Park,3520,1,Maintain,Health access and behavioral health
-17031140200,Albany Park,6603,1,Monitor,Health access and behavioral health
-17031140301,Albany Park,2908,1,Monitor,Housing and economic stability
-17031140302,Albany Park,3311,1,Maintain,Health access and behavioral health
-17031140400,Albany Park,5911,1,Maintain,Health access and behavioral health
-17031140500,Albany Park,3171,1,Maintain,Health access and behavioral health
-17031140601,Albany Park,2762,1,Maintain,Health access and behavioral health
-17031140602,Albany Park,4703,1,Monitor,Housing and economic stability
-17031140701,Albany Park,2990,1,Maintain,Health access and behavioral health
-17031140702,Albany Park,5572,1,Maintain,Health access and behavioral health
-17031140800,Albany Park,6212,1,Maintain,Health access and behavioral health
-17031150200,Portage Park,7263,1,Monitor,Health access and behavioral health
-17031150300,Portage Park,7272,1,Maintain,Health access and behavioral health
-17031150401,Portage Park,5146,1,Maintain,Health access and behavioral health
-17031150402,Portage Park,3945,1,Maintain,Health access and behavioral health
-17031150501,Portage Park,3854,1,Maintain,Health access and behavioral health
-17031150502,Portage Park,3953,1,Maintain,Health access and behavioral health
-17031150600,Portage Park,4223,1,Maintain,Health access and behavioral health
-17031150700,Portage Park,4453,1,Maintain,Health access and behavioral health
-17031150800,Portage Park,4668,1,Maintain,Health access and behavioral health
-17031151001,Portage Park,2816,1,Maintain,Health access and behavioral health
-17031151002,Portage Park,4892,1,Maintain,Health access and behavioral health
-17031151100,Portage Park,5447,1,Maintain,Health access and behavioral health
-17031151200,Portage Park,4057,1,Maintain,Health access and behavioral health
-17031160100,Irving Park,2757,1,Maintain,Health access and behavioral health
-17031160200,Irving Park,3356,1,Maintain,Health access and behavioral health
-17031160300,Irving Park,3685,1,Maintain,Health access and behavioral health
-17031160400,Irving Park,5171,1,Maintain,Health access and behavioral health
-17031160501,Irving Park,3270,1,Maintain,Health access and behavioral health
-17031160502,Irving Park,4012,1,Maintain,Health access and behavioral health
-17031160601,Irving Park,3003,1,Maintain,Health access and behavioral health
-17031160602,Irving Park,3757,1,Maintain,Health access and behavioral health
-17031160700,Irving Park,6265,1,Maintain,Health access and behavioral health
-17031160800,Irving Park,5236,1,Maintain,Health access and behavioral health
-17031160900,Irving Park,2420,1,Maintain,Health access and behavioral health
-17031161000,Irving Park,1986,1,Maintain,Health access and behavioral health
-17031161100,Irving Park,2024,1,Maintain,Health access and behavioral health
-17031161200,Irving Park,2873,1,Maintain,Health access and behavioral health
-17031161300,Irving Park,3769,1,Maintain,Health access and behavioral health
-17031170100,Dunning,2030,1,Monitor,Health access and behavioral health
-17031170200,Dunning,3752,1,Maintain,Housing and economic stability
-17031170300,Dunning,4981,1,Maintain,Health access and behavioral health
-17031170400,Dunning,3989,1,Maintain,Health access and behavioral health
-17031170500,Dunning,5161,1,Maintain,Health access and behavioral health
-17031170600,Dunning,2490,1,Maintain,Health access and behavioral health
-17031170700,Dunning,3260,1,Maintain,Health access and behavioral health
-17031170800,Dunning,4009,1,Maintain,Health access and behavioral health
-17031170900,Dunning,1970,1,Monitor,Health access and behavioral health
-17031171000,Dunning,6829,1,Maintain,Health access and behavioral health
-17031171100,Dunning,4103,1,Maintain,Health access and behavioral health
-17031180100,Montclare,6544,1,Monitor,Housing and economic stability
-17031190100,Belmont Cragin,2338,1,Maintain,Health access and behavioral health
-17031190200,Belmont Cragin,5858,1,Maintain,Housing and economic stability
-17031190300,Belmont Cragin,5289,1,Maintain,Health access and behavioral health
-17031190401,Belmont Cragin,4119,1,Maintain,Health access and behavioral health
-17031190402,Belmont Cragin,4896,1,Maintain,Health access and behavioral health
-17031190601,Belmont Cragin,3986,1,Maintain,Health access and behavioral health
-17031190602,Belmont Cragin,5554,1,Maintain,Housing and economic stability
-17031190701,Belmont Cragin,2835,1,Maintain,Health access and behavioral health
-17031190702,Belmont Cragin,4707,1,Monitor,Housing and economic stability
-17031190800,Belmont Cragin,6049,1,Monitor,Housing and economic stability
-17031190900,Belmont Cragin,1869,1,Maintain,Housing and economic stability
-17031191000,Belmont Cragin,2556,1,Maintain,Housing and economic stability
-17031191100,Belmont Cragin,6651,1,Monitor,Housing and economic stability
-17031191200,Belmont Cragin,3775,1,Monitor,Health access and behavioral health
-17031191301,Belmont Cragin,5211,1,Maintain,Health access and behavioral health
-17031191302,Belmont Cragin,4439,1,Maintain,Health access and behavioral health
-17031200100,Hermosa,3666,1,Maintain,Health access and behavioral health
-17031200200,Hermosa,4435,1,Maintain,Health access and behavioral health
-17031200300,Hermosa,1866,1,Maintain,Housing and economic stability
-17031200401,Hermosa,3408,1,Monitor,Housing and economic stability
-17031200402,Hermosa,5072,1,Maintain,Health access and behavioral health
-17031210100,Avondale,4194,1,Maintain,Health access and behavioral health
-17031210400,Avondale,2491,1,Plan Next,Housing and economic stability
-17031210501,Avondale,2866,1,Monitor,Health access and behavioral health
-17031210502,Avondale,4412,1,Maintain,Health access and behavioral health
-17031210601,Avondale,2818,1,Maintain,Health access and behavioral health
-17031210602,Avondale,4362,1,Maintain,Health access and behavioral health
-17031210700,Avondale,3724,1,Maintain,Health access and behavioral health
-17031210800,Avondale,1142,1,Maintain,Health access and behavioral health
-17031210900,Avondale,3174,1,Maintain,Health access and behavioral health
-17031220300,Logan Square,1998,1,Maintain,Health access and behavioral health
-17031220400,Logan Square,2670,1,Maintain,Health access and behavioral health
-17031220500,Logan Square,2810,1,Maintain,Health access and behavioral health
-17031220601,Logan Square,1538,1,Maintain,Health access and behavioral health
-17031220602,Logan Square,4316,1,Maintain,Health access and behavioral health
-17031220701,Logan Square,3077,1,Maintain,Health access and behavioral health
-17031220702,Logan Square,3959,1,Maintain,Health access and behavioral health
-17031220901,Logan Square,3090,1,Maintain,Health access and behavioral health
-17031220902,Logan Square,3194,1,Monitor,Health access and behavioral health
-17031221000,Logan Square,2571,1,Maintain,Health access and behavioral health
-17031221100,Logan Square,4542,1,Maintain,Health access and behavioral health
-17031221200,Logan Square,2865,1,Maintain,Health access and behavioral health
-17031221300,Logan Square,3011,1,Monitor,Health access and behavioral health
-17031221400,Logan Square,3083,1,Maintain,Health access and behavioral health
-17031221500,Logan Square,2767,1,Monitor,Health access and behavioral health
-17031221600,Logan Square,3389,1,Maintain,Health access and behavioral health
-17031222200,Logan Square,2243,1,Maintain,Health access and behavioral health
-17031222500,Logan Square,1468,1,Maintain,Health access and behavioral health
-17031222600,Logan Square,1608,1,Maintain,Health access and behavioral health
-17031222700,Logan Square,2202,1,Maintain,Health access and behavioral health
-17031222800,Logan Square,1052,1,Monitor,Health access and behavioral health
-17031222900,Logan Square,986,1,Maintain,Health access and behavioral health
-17031230100,Humboldt Park,1636,1,Monitor,Health access and behavioral health
-17031230200,Humboldt Park,1977,1,Maintain,Health access and behavioral health
-17031230300,Humboldt Park,905,1,Maintain,Health access and behavioral health
-17031230400,Humboldt Park,2116,1,Monitor,Housing and economic stability
-17031230500,Humboldt Park,3080,1,Monitor,Housing and economic stability
-17031230600,Humboldt Park,8977,1,Monitor,Health access and behavioral health
-17031230700,Humboldt Park,5773,1,Plan Next,Housing and economic stability
-17031230800,Humboldt Park,1029,1,Monitor,Housing and economic stability
-17031230900,Humboldt Park,4903,1,Monitor,Health access and behavioral health
-17031231100,Humboldt Park,1362,1,Monitor,Housing and economic stability
-17031231200,Humboldt Park,5957,1,Plan Next,Housing and economic stability
-17031231500,Humboldt Park,5809,1,Plan Next,Housing and economic stability
-17031240200,West Town,1966,1,Maintain,Health access and behavioral health
-17031240300,West Town,1272,1,Maintain,Health access and behavioral health
-17031240500,West Town,2515,1,Maintain,Health access and behavioral health
-17031240600,West Town,1639,1,Maintain,Health access and behavioral health
-17031240700,West Town,1634,1,Maintain,Health access and behavioral health
-17031240800,West Town,1480,1,Maintain,Health access and behavioral health
-17031240900,West Town,1093,1,Maintain,Community stress and safety
-17031241000,West Town,1792,1,Maintain,Health access and behavioral health
-17031241100,West Town,3650,1,Maintain,Health access and behavioral health
-17031241200,West Town,1698,1,Maintain,Health access and behavioral health
-17031241300,West Town,1888,1,Maintain,Health access and behavioral health
-17031241400,West Town,5584,1,Maintain,Health access and behavioral health
-17031241500,West Town,2823,1,Maintain,Health access and behavioral health
-17031241600,West Town,3397,1,Maintain,Health access and behavioral health
-17031242000,West Town,4378,1,Maintain,Health access and behavioral health
-17031242100,West Town,3817,1,Maintain,Health access and behavioral health
-17031242200,West Town,4014,1,Maintain,Health access and behavioral health
-17031242300,West Town,3805,1,Maintain,Health access and behavioral health
-17031242400,West Town,2705,1,Maintain,Health access and behavioral health
-17031242500,West Town,3255,1,Maintain,Health access and behavioral health
-17031242600,West Town,5512,1,Monitor,Health access and behavioral health
-17031242700,West Town,1837,1,Maintain,Health access and behavioral health
-17031242800,West Town,1450,1,Maintain,Health access and behavioral health
-17031242900,West Town,2032,1,Maintain,Health access and behavioral health
-17031243000,West Town,2223,1,Maintain,Health access and behavioral health
-17031243100,West Town,2159,1,Maintain,Health access and behavioral health
-17031243200,West Town,2329,1,Maintain,Health access and behavioral health
-17031243300,West Town,2285,1,Maintain,Health access and behavioral health
-17031243400,West Town,2931,1,Maintain,Health access and behavioral health
-17031243500,West Town,4567,1,Maintain,Health access and behavioral health
-17031250200,Austin,3051,1,Monitor,Health access and behavioral health
-17031250300,Austin,4844,1,Monitor,Housing and economic stability
-17031250400,Austin,5513,1,Monitor,Housing and economic stability
-17031250500,Austin,6903,1,Maintain,Health access and behavioral health
-17031250600,Austin,4542,1,Monitor,Housing and economic stability
-17031250700,Austin,6466,1,Plan Next,Housing and economic stability
-17031250800,Austin,2693,1,Monitor,Housing and economic stability
-17031251000,Austin,1380,1,Plan Next,Housing and economic stability
-17031251100,Austin,4544,1,Monitor,Housing and economic stability
-17031251200,Austin,3840,1,Monitor,Health access and chronic disease
-17031251300,Austin,4915,1,Monitor,Housing and economic stability
-17031251400,Austin,3712,1,Plan Next,Housing and economic stability
-17031251500,Austin,4324,1,Plan Next,Housing and economic stability
-17031251600,Austin,4456,1,Plan Next,Housing and economic stability
-17031251700,Austin,1291,1,Monitor,Housing and economic stability
-17031251800,Austin,5399,1,Act First,Housing and economic stability
-17031251900,Austin,5086,1,Act First,Housing and economic stability
-17031252000,Austin,6308,1,Plan Next,Housing and economic stability
-17031252101,Austin,1492,1,Plan Next,Housing and economic stability
-17031252102,Austin,7020,1,Monitor,Health access and behavioral health
-17031252201,Austin,3258,1,Plan Next,Housing and economic stability
-17031252202,Austin,4945,1,Plan Next,Housing and economic stability
-17031260100,West Garfield Park,1016,1,Act First,Housing and economic stability
-17031260200,West Garfield Park,1232,1,Plan Next,Housing and neighborhood stability
-17031260300,West Garfield Park,1878,1,Act First,Housing and economic stability
-17031260400,West Garfield Park,939,1,Act First,Housing and economic stability
-17031260500,West Garfield Park,1767,1,Act First,Health access and behavioral health
-17031260600,West Garfield Park,2398,1,Act First,Housing and neighborhood stability
-17031260700,West Garfield Park,1524,1,Act First,Community stress and safety
-17031260800,West Garfield Park,2001,1,Act First,Housing and neighborhood stability
-17031260900,West Garfield Park,1351,1,Act First,Housing and economic stability
-17031261000,West Garfield Park,2268,1,Plan Next,Housing and economic stability
-17031270500,East Garfield Park,1380,1,Act First,Housing and economic stability
-17031271200,East Garfield Park,1384,1,Plan Next,Housing and economic stability
-17031271300,East Garfield Park,964,1,Plan Next,Housing and economic stability
-17031271400,East Garfield Park,1359,1,Plan Next,Housing and economic stability
-17031271500,East Garfield Park,1470,1,Monitor,Health access and chronic disease
-17031271800,East Garfield Park,656,1,Monitor,Housing and neighborhood stability
-17031280100,Near West Side,7730,1,Maintain,Health access and behavioral health
-17031280400,Near West Side,1423,1,Monitor,Health access and behavioral health
-17031280800,Near West Side,852,1,Plan Next,Housing and economic stability
-17031280900,Near West Side,1122,1,Monitor,Housing and economic stability
-17031281900,Near West Side,6749,1,Maintain,Health access and behavioral health
-17031282700,Near West Side,2243,1,Monitor,Housing and neighborhood stability
-17031282800,Near West Side,1498,1,Monitor,Housing and neighborhood stability
-17031283100,Near West Side,2729,1,Monitor,Housing and economic stability
-17031283200,Near West Side,1727,1,Maintain,Health access and behavioral health
-17031283800,Near West Side,3504,1,Monitor,Health access and behavioral health
-17031290900,North Lawndale,4241,1,Act First,Housing and economic stability
-17031291200,North Lawndale,1312,1,Act First,Community stress and safety
-17031291600,North Lawndale,1429,1,Monitor,Health access and behavioral health
-17031292200,North Lawndale,2540,1,Plan Next,Housing and economic stability
-17031292400,North Lawndale,1765,1,Act First,Housing and economic stability
-17031292500,North Lawndale,3461,1,Plan Next,Housing and economic stability
-17031300500,South Lawndale,3240,1,Monitor,Housing and economic stability
-17031300600,South Lawndale,2844,1,Monitor,Housing and economic stability
-17031300700,South Lawndale,4791,1,Maintain,Health access and behavioral health
-17031300800,South Lawndale,4192,1,Plan Next,Housing and economic stability
-17031300900,South Lawndale,3937,1,Plan Next,Housing and economic stability
-17031301100,South Lawndale,2409,1,Monitor,Health access and behavioral health
-17031301200,South Lawndale,5209,1,Monitor,Housing and economic stability
-17031301600,South Lawndale,3247,1,Monitor,Housing and economic stability
-17031301701,South Lawndale,4205,1,Maintain,Housing and economic stability
-17031301702,South Lawndale,4086,1,Maintain,Health access and behavioral health
-17031301801,South Lawndale,4086,1,Monitor,Housing and economic stability
-17031301802,South Lawndale,2623,1,Monitor,Health access and behavioral health
-17031301803,South Lawndale,3168,1,Maintain,Health access and behavioral health
-17031310200,Lower West Side,1824,1,Maintain,Health access and behavioral health
-17031310300,Lower West Side,1836,1,Maintain,Health access and behavioral health
-17031310400,Lower West Side,1456,1,Maintain,Health access and behavioral health
-17031310500,Lower West Side,1599,1,Maintain,Health access and behavioral health
-17031310600,Lower West Side,5542,1,Maintain,Health access and behavioral health
-17031310700,Lower West Side,1354,1,Monitor,Health access and behavioral health
-17031310800,Lower West Side,4633,1,Monitor,Housing and economic stability
-17031310900,Lower West Side,4914,1,Monitor,Housing and economic stability
-17031320101,Loop,8705,1,Maintain,Housing and neighborhood stability
-17031320102,Loop,5429,1,Maintain,Health access and behavioral health
-17031320400,Loop,3004,1,Monitor,Health access and behavioral health
-17031320600,Loop,6116,1,Maintain,Health access and behavioral health
-17031330101,Near South Side,5011,1,Maintain,Health access and behavioral health
-17031330102,Near South Side,9617,1,Maintain,Health access and behavioral health
-17031330103,Near South Side,8471,1,Maintain,Health access and behavioral health
-17031330200,Near South Side,3969,1,Maintain,Health access and chronic disease
-17031340300,Armour Square,1698,1,Maintain,Health access and chronic disease
-17031340400,Armour Square,1630,1,Monitor,Housing and economic stability
-17031340500,Armour Square,1558,1,Monitor,Housing and economic stability
-17031340600,Armour Square,1317,1,Act First,Housing and economic stability
-17031350100,Douglas,2439,1,Maintain,Housing and economic stability
-17031350400,Douglas,1777,1,Act First,Housing and economic stability
-17031351000,Douglas,3526,1,Maintain,Housing and economic stability
-17031351100,Douglas,2160,1,Act First,Housing and economic stability
-17031351400,Douglas,1569,1,Plan Next,Housing and economic stability
-17031351500,Douglas,946,1,Monitor,Housing and economic stability
-17031360200,Oakland,1672,1,Plan Next,Housing and economic stability
-17031380100,Grand Boulevard,1928,1,Monitor,Housing and economic stability
-17031380200,Grand Boulevard,1723,1,Plan Next,Housing and economic stability
-17031380600,Grand Boulevard,4025,1,Plan Next,Housing and economic stability
-17031381200,Grand Boulevard,1906,1,Monitor,Housing and neighborhood stability
-17031381400,Grand Boulevard,1615,1,Plan Next,Housing and economic stability
-17031381500,Grand Boulevard,670,1,Plan Next,Housing and economic stability
+17031081500,Near North Side,5237,1,Maintain,Housing and neighborhood stability
+17031081600,Near North Side,4553,1,Maintain,Health access and behavioral health
+17031081700,Near North Side,5161,1,Maintain,Health access and behavioral health
+17031081800,Near North Side,13521,1,Maintain,Health access and behavioral health
+17031081900,Near North Side,1326,1,Maintain,Housing and neighborhood stability
+17031090100,Edison Park,3567,1,Maintain,Health access and behavioral health
+17031090200,Edison Park,6618,1,Maintain,Health access and behavioral health
+17031090300,Edison Park,1373,1,Maintain,Health access and behavioral health
+17031100100,Norwood Park,5850,1,Maintain,Health access and behavioral health
+17031100200,Norwood Park,7742,1,Maintain,Health access and behavioral health
+17031100300,Norwood Park,6495,1,Maintain,Health access and behavioral health
+17031100400,Norwood Park,3350,1,Maintain,Health access and behavioral health
+17031100500,Norwood Park,5952,1,Maintain,Health access and behavioral health
+17031100600,Norwood Park,4806,1,Maintain,Health access and behavioral health
+17031100700,Norwood Park,5335,1,Maintain,Health access and behavioral health
+17031110100,Jefferson Park,5401,1,Maintain,Health access and behavioral health
+17031110200,Jefferson Park,2871,1,Maintain,Health access and behavioral health
+17031110300,Jefferson Park,5183,1,Maintain,Health access and behavioral health
+17031110400,Jefferson Park,4658,1,Maintain,Health access and behavioral health
+17031110501,Jefferson Park,5017,1,Maintain,Health access and behavioral health
+17031110502,Jefferson Park,3519,1,Maintain,Health access and behavioral health
+17031120100,Forest Glen,4284,1,Maintain,Health access and behavioral health
+17031120200,Forest Glen,4600,1,Maintain,Health access and behavioral health
+17031120300,Forest Glen,7025,1,Maintain,Health access and behavioral health
+17031120400,Forest Glen,3992,1,Maintain,Health access and behavioral health
+17031130100,North Park,5418,1,Maintain,Housing and economic stability
+17031130200,North Park,1394,1,Maintain,Health access and behavioral health
+17031130300,North Park,4944,1,Maintain,Health access and behavioral health
+17031140100,Albany Park,3610,1,Maintain,Health access and behavioral health
+17031140200,Albany Park,6048,1,Maintain,Health access and behavioral health
+17031140301,Albany Park,2715,1,Monitor,Housing and economic stability
+17031140302,Albany Park,3407,1,Maintain,Health access and behavioral health
+17031140400,Albany Park,5850,1,Maintain,Health access and behavioral health
+17031140500,Albany Park,3315,1,Maintain,Health access and behavioral health
+17031140601,Albany Park,2468,1,Maintain,Health access and behavioral health
+17031140602,Albany Park,4211,1,Monitor,Housing and economic stability
+17031140701,Albany Park,2870,1,Maintain,Health access and behavioral health
+17031140702,Albany Park,5120,1,Maintain,Health access and behavioral health
+17031140800,Albany Park,5924,1,Maintain,Health access and behavioral health
+17031150200,Portage Park,7406,1,Maintain,Health access and behavioral health
+17031150300,Portage Park,7180,1,Maintain,Health access and behavioral health
+17031150401,Portage Park,5310,1,Monitor,Health access and behavioral health
+17031150402,Portage Park,3923,1,Maintain,Health access and behavioral health
+17031150501,Portage Park,3935,1,Maintain,Health access and behavioral health
+17031150502,Portage Park,4460,1,Maintain,Health access and behavioral health
+17031150600,Portage Park,4036,1,Maintain,Health access and behavioral health
+17031150700,Portage Park,3915,1,Maintain,Housing and economic stability
+17031150800,Portage Park,4652,1,Maintain,Health access and behavioral health
+17031151001,Portage Park,2616,1,Maintain,Health access and behavioral health
+17031151002,Portage Park,4473,1,Maintain,Health access and behavioral health
+17031151100,Portage Park,5408,1,Maintain,Health access and behavioral health
+17031151200,Portage Park,3447,1,Maintain,Health access and behavioral health
+17031160100,Irving Park,2614,1,Maintain,Health access and behavioral health
+17031160200,Irving Park,3363,1,Maintain,Health access and behavioral health
+17031160300,Irving Park,3567,1,Maintain,Health access and behavioral health
+17031160400,Irving Park,5419,1,Maintain,Health access and behavioral health
+17031160501,Irving Park,3524,1,Maintain,Health access and behavioral health
+17031160502,Irving Park,4227,1,Maintain,Health access and behavioral health
+17031160601,Irving Park,3049,1,Maintain,Health access and behavioral health
+17031160602,Irving Park,3418,1,Maintain,Health access and behavioral health
+17031160700,Irving Park,6093,1,Maintain,Health access and behavioral health
+17031160800,Irving Park,4677,1,Monitor,Health access and behavioral health
+17031160900,Irving Park,2496,1,Maintain,Health access and behavioral health
+17031161000,Irving Park,2060,1,Maintain,Health access and behavioral health
+17031161100,Irving Park,2098,1,Maintain,Health access and behavioral health
+17031161200,Irving Park,2837,1,Monitor,Housing and economic stability
+17031161300,Irving Park,3890,1,Maintain,Health access and behavioral health
+17031170100,Dunning,2085,1,Monitor,Housing and economic stability
+17031170200,Dunning,3553,1,Maintain,Housing and economic stability
+17031170300,Dunning,4794,1,Maintain,Health access and behavioral health
+17031170400,Dunning,4074,1,Maintain,Health access and behavioral health
+17031170500,Dunning,4899,1,Maintain,Health access and behavioral health
+17031170600,Dunning,2500,1,Maintain,Health access and behavioral health
+17031170700,Dunning,3323,1,Maintain,Health access and behavioral health
+17031170800,Dunning,4097,1,Maintain,Health access and behavioral health
+17031170900,Dunning,1854,1,Monitor,Health access and behavioral health
+17031171000,Dunning,6178,1,Maintain,Health access and behavioral health
+17031171100,Dunning,3876,1,Maintain,Health access and behavioral health
+17031180100,Montclare,7040,1,Maintain,Health access and behavioral health
+17031190100,Belmont Cragin,2423,1,Maintain,Health access and behavioral health
+17031190200,Belmont Cragin,5766,1,Maintain,Health access and behavioral health
+17031190300,Belmont Cragin,5728,1,Maintain,Housing and economic stability
+17031190401,Belmont Cragin,3855,1,Maintain,Health access and behavioral health
+17031190402,Belmont Cragin,4580,1,Maintain,Health access and behavioral health
+17031190601,Belmont Cragin,3788,1,Monitor,Housing and economic stability
+17031190602,Belmont Cragin,5745,1,Maintain,Housing and economic stability
+17031190701,Belmont Cragin,2684,1,Maintain,Health access and behavioral health
+17031190702,Belmont Cragin,4392,1,Monitor,Housing and economic stability
+17031190800,Belmont Cragin,6018,1,Monitor,Health access and behavioral health
+17031190900,Belmont Cragin,1818,1,Maintain,Health access and chronic disease
+17031191000,Belmont Cragin,2315,1,Maintain,Housing and economic stability
+17031191100,Belmont Cragin,6279,1,Monitor,Housing and economic stability
+17031191200,Belmont Cragin,3836,1,Monitor,Housing and economic stability
+17031191301,Belmont Cragin,4856,1,Maintain,Health access and behavioral health
+17031191302,Belmont Cragin,4227,1,Monitor,Health access and behavioral health
+17031200100,Hermosa,4004,1,Maintain,Health access and behavioral health
+17031200200,Hermosa,4601,1,Maintain,Health access and behavioral health
+17031200300,Hermosa,1858,1,Monitor,Housing and economic stability
+17031200401,Hermosa,3138,1,Maintain,Health access and behavioral health
+17031200402,Hermosa,4378,1,Maintain,Health access and behavioral health
+17031210100,Avondale,4206,1,Maintain,Health access and behavioral health
+17031210400,Avondale,3095,1,Monitor,Housing and economic stability
+17031210501,Avondale,2899,1,Monitor,Housing and economic stability
+17031210502,Avondale,4300,1,Maintain,Health access and behavioral health
+17031210601,Avondale,2429,1,Maintain,Health access and behavioral health
+17031210602,Avondale,3942,1,Maintain,Health access and behavioral health
+17031210700,Avondale,3769,1,Maintain,Health access and behavioral health
+17031210800,Avondale,1073,1,Maintain,Health access and behavioral health
+17031210900,Avondale,3060,1,Maintain,Health access and behavioral health
+17031220300,Logan Square,2142,1,Maintain,Health access and behavioral health
+17031220400,Logan Square,2530,1,Maintain,Health access and behavioral health
+17031220500,Logan Square,2897,1,Maintain,Health access and behavioral health
+17031220601,Logan Square,1680,1,Maintain,Health access and behavioral health
+17031220602,Logan Square,4358,1,Maintain,Health access and behavioral health
+17031220701,Logan Square,2851,1,Maintain,Health access and behavioral health
+17031220702,Logan Square,3903,1,Maintain,Health access and behavioral health
+17031220901,Logan Square,2994,1,Monitor,Health access and behavioral health
+17031220902,Logan Square,3020,1,Maintain,Health access and behavioral health
+17031221000,Logan Square,2504,1,Maintain,Health access and behavioral health
+17031221100,Logan Square,4186,1,Maintain,Health access and behavioral health
+17031221200,Logan Square,3096,1,Maintain,Health access and behavioral health
+17031221300,Logan Square,2769,1,Maintain,Health access and behavioral health
+17031221400,Logan Square,2995,1,Maintain,Health access and behavioral health
+17031221500,Logan Square,3237,1,Maintain,Health access and behavioral health
+17031221600,Logan Square,3406,1,Maintain,Health access and behavioral health
+17031222200,Logan Square,2151,1,Maintain,Health access and behavioral health
+17031222500,Logan Square,1241,1,Maintain,Health access and behavioral health
+17031222600,Logan Square,1465,1,Maintain,Health access and behavioral health
+17031222700,Logan Square,2035,1,Monitor,Health access and behavioral health
+17031222800,Logan Square,945,1,Monitor,Health access and behavioral health
+17031222900,Logan Square,1171,1,Maintain,Health access and behavioral health
+17031230100,Humboldt Park,1516,1,Monitor,Housing and economic stability
+17031230200,Humboldt Park,1936,1,Maintain,Health access and behavioral health
+17031230300,Humboldt Park,967,1,Monitor,Housing and neighborhood stability
+17031230400,Humboldt Park,2122,1,Monitor,Housing and economic stability
+17031230500,Humboldt Park,3673,1,Monitor,Housing and economic stability
+17031230600,Humboldt Park,8582,1,Monitor,Health access and behavioral health
+17031230700,Humboldt Park,5345,1,Plan Next,Housing and economic stability
+17031230800,Humboldt Park,993,1,Monitor,Housing and economic stability
+17031230900,Humboldt Park,4792,1,Monitor,Housing and economic stability
+17031231100,Humboldt Park,1248,1,Monitor,Health access and behavioral health
+17031231200,Humboldt Park,6098,1,Plan Next,Housing and economic stability
+17031231500,Humboldt Park,6045,1,Plan Next,Housing and economic stability
+17031240200,West Town,1743,1,Maintain,Health access and behavioral health
+17031240300,West Town,1299,1,Maintain,Health access and behavioral health
+17031240500,West Town,2329,1,Maintain,Health access and behavioral health
+17031240600,West Town,1739,1,Maintain,Health access and behavioral health
+17031240700,West Town,1509,1,Maintain,Health access and behavioral health
+17031240800,West Town,1583,1,Maintain,Health access and behavioral health
+17031240900,West Town,1247,1,Maintain,Community stress and safety
+17031241000,West Town,1948,1,Maintain,Health access and behavioral health
+17031241100,West Town,3498,1,Maintain,Health access and behavioral health
+17031241200,West Town,1692,1,Maintain,Health access and behavioral health
+17031241300,West Town,1844,1,Maintain,Health access and behavioral health
+17031241400,West Town,5693,1,Maintain,Health access and behavioral health
+17031241500,West Town,2769,1,Maintain,Health access and behavioral health
+17031241600,West Town,3779,1,Maintain,Health access and behavioral health
+17031242000,West Town,4575,1,Maintain,Health access and behavioral health
+17031242100,West Town,3792,1,Maintain,Health access and behavioral health
+17031242200,West Town,4182,1,Maintain,Health access and behavioral health
+17031242300,West Town,3208,1,Maintain,Health access and behavioral health
+17031242400,West Town,3084,1,Maintain,Health access and behavioral health
+17031242500,West Town,3394,1,Maintain,Health access and behavioral health
+17031242600,West Town,5888,1,Maintain,Health access and behavioral health
+17031242700,West Town,1880,1,Maintain,Health access and behavioral health
+17031242800,West Town,1575,1,Maintain,Health access and behavioral health
+17031242900,West Town,2242,1,Maintain,Health access and behavioral health
+17031243000,West Town,2364,1,Maintain,Health access and behavioral health
+17031243100,West Town,1912,1,Maintain,Health access and behavioral health
+17031243200,West Town,2587,1,Maintain,Health access and behavioral health
+17031243300,West Town,2340,1,Maintain,Health access and behavioral health
+17031243400,West Town,2972,1,Maintain,Health access and behavioral health
+17031243500,West Town,4824,1,Maintain,Health access and behavioral health
+17031250200,Austin,2610,1,Monitor,Housing and economic stability
+17031250300,Austin,5144,1,Monitor,Housing and economic stability
+17031250400,Austin,5733,1,Monitor,Health access and chronic disease
+17031250500,Austin,7509,1,Maintain,Health access and behavioral health
+17031250600,Austin,3887,1,Monitor,Housing and economic stability
+17031250700,Austin,6676,1,Plan Next,Housing and economic stability
+17031250800,Austin,2742,1,Monitor,Housing and economic stability
+17031251000,Austin,1196,1,Plan Next,Housing and economic stability
+17031251100,Austin,4521,1,Plan Next,Housing and economic stability
+17031251200,Austin,4314,1,Monitor,Health access and chronic disease
+17031251300,Austin,4515,1,Monitor,Housing and economic stability
+17031251400,Austin,3170,1,Plan Next,Housing and economic stability
+17031251500,Austin,4489,1,Plan Next,Housing and economic stability
+17031251600,Austin,3983,1,Plan Next,Health access and behavioral health
+17031251700,Austin,1368,1,Monitor,Housing and economic stability
+17031251800,Austin,4532,1,Act First,Housing and economic stability
+17031251900,Austin,5519,1,Plan Next,Health access and behavioral health
+17031252000,Austin,5643,1,Plan Next,Housing and economic stability
+17031252101,Austin,1801,1,Monitor,Health access and chronic disease
+17031252102,Austin,5766,1,Plan Next,Housing and economic stability
+17031252201,Austin,3128,1,Plan Next,Housing and economic stability
+17031252202,Austin,5129,1,Plan Next,Housing and economic stability
+17031260100,West Garfield Park,1106,1,Act First,Housing and economic stability
+17031260200,West Garfield Park,1209,1,Plan Next,Housing and neighborhood stability
+17031260300,West Garfield Park,1429,1,Act First,Housing and economic stability
+17031260400,West Garfield Park,1511,1,Act First,Housing and economic stability
+17031260500,West Garfield Park,1985,1,Act First,Housing and economic stability
+17031260600,West Garfield Park,1793,1,Act First,Housing and neighborhood stability
+17031260700,West Garfield Park,1198,1,Act First,Housing and neighborhood stability
+17031260800,West Garfield Park,1719,1,Act First,Housing and neighborhood stability
+17031260900,West Garfield Park,1174,1,Act First,Housing and economic stability
+17031261000,West Garfield Park,1972,1,Plan Next,Housing and neighborhood stability
+17031270500,East Garfield Park,1426,1,Act First,Housing and economic stability
+17031271200,East Garfield Park,1299,1,Plan Next,Housing and economic stability
+17031271300,East Garfield Park,953,1,Plan Next,Housing and economic stability
+17031271400,East Garfield Park,1508,1,Plan Next,Housing and economic stability
+17031271500,East Garfield Park,1469,1,Monitor,Housing and economic stability
+17031271800,East Garfield Park,1006,1,Monitor,Housing and neighborhood stability
+17031280100,Near West Side,7742,1,Maintain,Health access and behavioral health
+17031280400,Near West Side,1508,1,Monitor,Housing and economic stability
+17031280800,Near West Side,869,1,Plan Next,Health access and behavioral health
+17031280900,Near West Side,1253,1,Maintain,Health access and behavioral health
+17031281900,Near West Side,6907,1,Maintain,Health access and behavioral health
+17031282700,Near West Side,2239,1,Maintain,Health access and behavioral health
+17031282800,Near West Side,1727,1,Maintain,Health access and behavioral health
+17031283100,Near West Side,2560,1,Monitor,Housing and economic stability
+17031283200,Near West Side,1687,1,Maintain,Health access and behavioral health
+17031283800,Near West Side,3515,1,Monitor,Housing and economic stability
+17031290900,North Lawndale,4870,1,Plan Next,Housing and economic stability
+17031291200,North Lawndale,2225,1,Act First,Housing and economic stability
+17031291600,North Lawndale,1506,1,Monitor,Housing and economic stability
+17031292200,North Lawndale,2658,1,Plan Next,Housing and neighborhood stability
+17031292400,North Lawndale,1916,1,Act First,Housing and neighborhood stability
+17031292500,North Lawndale,3310,1,Monitor,Housing and neighborhood stability
+17031300500,South Lawndale,3355,1,Monitor,Housing and economic stability
+17031300600,South Lawndale,3260,1,Maintain,Health access and behavioral health
+17031300700,South Lawndale,4329,1,Maintain,Housing and economic stability
+17031300800,South Lawndale,3764,1,Plan Next,Housing and economic stability
+17031300900,South Lawndale,4267,1,Plan Next,Housing and economic stability
+17031301100,South Lawndale,2403,1,Monitor,Health access and behavioral health
+17031301200,South Lawndale,4087,1,Monitor,Housing and economic stability
+17031301600,South Lawndale,4228,1,Monitor,Housing and economic stability
+17031301701,South Lawndale,4496,1,Monitor,Housing and economic stability
+17031301702,South Lawndale,3801,1,Maintain,Health access and behavioral health
+17031301801,South Lawndale,4714,1,Maintain,Housing and economic stability
+17031301802,South Lawndale,2513,1,Monitor,Housing and economic stability
+17031301803,South Lawndale,3183,1,Maintain,Health access and behavioral health
+17031310200,Lower West Side,1508,1,Maintain,Health access and behavioral health
+17031310300,Lower West Side,1560,1,Monitor,Health access and behavioral health
+17031310400,Lower West Side,1447,1,Maintain,Health access and behavioral health
+17031310500,Lower West Side,1356,1,Monitor,Health access and behavioral health
+17031310600,Lower West Side,5872,1,Maintain,Health access and behavioral health
+17031310700,Lower West Side,1583,1,Monitor,Housing and economic stability
+17031310800,Lower West Side,4013,1,Monitor,Health access and behavioral health
+17031310900,Lower West Side,4998,1,Monitor,Housing and economic stability
+17031320101,Loop,8972,1,Maintain,Housing and neighborhood stability
+17031320102,Loop,5040,1,Maintain,Health access and behavioral health
+17031320400,Loop,3530,1,Monitor,Health access and behavioral health
+17031320600,Loop,6262,1,Maintain,Health access and behavioral health
+17031330101,Near South Side,4821,1,Maintain,Health access and behavioral health
+17031330102,Near South Side,11992,1,Maintain,Health access and behavioral health
+17031330103,Near South Side,8408,1,Maintain,Health access and behavioral health
+17031330200,Near South Side,3981,1,Maintain,Housing and neighborhood stability
+17031340300,Armour Square,1720,1,Maintain,Health access and chronic disease
+17031340400,Armour Square,1702,1,Monitor,Housing and economic stability
+17031340500,Armour Square,1672,1,Monitor,Housing and economic stability
+17031340600,Armour Square,1430,1,Act First,Housing and economic stability
+17031350100,Douglas,2435,1,Maintain,Housing and economic stability
+17031350400,Douglas,1457,1,Act First,Housing and economic stability
+17031351000,Douglas,4259,1,Maintain,Health access and chronic disease
+17031351100,Douglas,2000,1,Act First,Housing and economic stability
+17031351400,Douglas,1387,1,Plan Next,Housing and economic stability
+17031351500,Douglas,973,1,Monitor,Housing and economic stability
+17031360200,Oakland,1900,1,Act First,Housing and economic stability
+17031380100,Grand Boulevard,1787,1,Monitor,Housing and economic stability
+17031380200,Grand Boulevard,1689,1,Plan Next,Housing and economic stability
+17031380600,Grand Boulevard,4952,1,Monitor,Housing and economic stability
+17031381200,Grand Boulevard,1952,1,Monitor,Housing and economic stability
+17031381400,Grand Boulevard,1579,1,Plan Next,Housing and economic stability
+17031381500,Grand Boulevard,669,1,Plan Next,Housing and economic stability
 17031381700,Chicago - no resident population,0,0,,
-17031381800,Grand Boulevard,1483,1,Monitor,Housing and economic stability
-17031381900,Grand Boulevard,1348,1,Monitor,Housing and economic stability
-17031390100,Kenwood,1854,1,Maintain,Health access and behavioral health
-17031390200,Kenwood,2178,1,Maintain,Health access and behavioral health
-17031390300,Kenwood,2664,1,Plan Next,Housing and economic stability
-17031390400,Kenwood,2289,1,Plan Next,Housing and economic stability
-17031390500,Kenwood,1766,1,Maintain,Health access and behavioral health
-17031390600,Kenwood,1824,1,Monitor,Housing and economic stability
+17031381800,Grand Boulevard,1448,1,Monitor,Housing and economic stability
+17031381900,Grand Boulevard,1324,1,Monitor,Housing and economic stability
+17031390100,Kenwood,1887,1,Maintain,Health access and behavioral health
+17031390200,Kenwood,2012,1,Maintain,Housing and economic stability
+17031390300,Kenwood,2531,1,Plan Next,Housing and economic stability
+17031390400,Kenwood,2499,1,Plan Next,Housing and economic stability
+17031390500,Kenwood,1753,1,Maintain,Health access and behavioral health
+17031390600,Kenwood,1898,1,Monitor,Housing and economic stability
 17031390700,Outside CDPH jurisdiction,6062,0,,
-17031400300,Washington Park,1361,1,Monitor,Housing and neighborhood stability
-17031400400,Washington Park,2204,1,Plan Next,Housing and economic stability
-17031400500,Washington Park,2634,1,Act First,Housing and economic stability
-17031400800,Washington Park,2768,1,Act First,Housing and economic stability
+17031400300,Washington Park,1311,1,Monitor,Housing and neighborhood stability
+17031400400,Washington Park,2059,1,Plan Next,Housing and economic stability
+17031400500,Washington Park,2308,1,Plan Next,Housing and economic stability
+17031400800,Washington Park,2909,1,Act First,Housing and economic stability
 17031410100,Outside CDPH jurisdiction,2251,0,,
-17031410200,Hyde Park,1281,1,Maintain,Housing and economic stability
-17031410500,Hyde Park,3405,1,Monitor,Housing and economic stability
-17031410600,Hyde Park,2249,1,Monitor,Housing and economic stability
-17031410700,Hyde Park,2541,1,Monitor,Housing and economic stability
-17031410800,Hyde Park,2890,1,Maintain,Housing and economic stability
+17031410200,Hyde Park,1133,1,Monitor,Health access and behavioral health
+17031410500,Hyde Park,2887,1,Monitor,Housing and economic stability
+17031410600,Hyde Park,2600,1,Monitor,Housing and economic stability
+17031410700,Hyde Park,2494,1,Monitor,Housing and economic stability
+17031410800,Hyde Park,2770,1,Maintain,Housing and economic stability
 17031410900,Outside CDPH jurisdiction,3527,0,,
 17031411000,Outside CDPH jurisdiction,3931,0,,
-17031411100,Hyde Park,2388,1,Maintain,Health access and behavioral health
-17031411200,Hyde Park,1643,1,Maintain,Health access and behavioral health
-17031420100,Woodlawn,1629,1,Plan Next,Housing and economic stability
-17031420200,Woodlawn,1796,1,Plan Next,Housing and economic stability
-17031420300,Woodlawn,2495,1,Monitor,Health access and behavioral health
-17031420400,Woodlawn,1327,1,Plan Next,Housing and economic stability
-17031420500,Woodlawn,2040,1,Act First,Housing and economic stability
-17031420600,Woodlawn,2663,1,Plan Next,Housing and economic stability
-17031420700,Woodlawn,2274,1,Act First,Housing and neighborhood stability
-17031420800,Woodlawn,2322,1,Plan Next,Housing and neighborhood stability
-17031421200,Woodlawn,1986,1,Plan Next,Housing and neighborhood stability
-17031430101,South Shore,3468,1,Plan Next,Housing and economic stability
+17031411100,Hyde Park,2359,1,Maintain,Health access and behavioral health
+17031411200,Hyde Park,1698,1,Maintain,Health access and behavioral health
+17031420100,Woodlawn,1431,1,Plan Next,Housing and economic stability
+17031420200,Woodlawn,2011,1,Plan Next,Housing and economic stability
+17031420300,Woodlawn,2511,1,Plan Next,Health access and behavioral health
+17031420400,Woodlawn,1463,1,Plan Next,Housing and economic stability
+17031420500,Woodlawn,1751,1,Act First,Housing and economic stability
+17031420600,Woodlawn,2980,1,Plan Next,Housing and economic stability
+17031420700,Woodlawn,2424,1,Act First,Housing and neighborhood stability
+17031420800,Woodlawn,2146,1,Plan Next,Housing and economic stability
+17031421200,Woodlawn,2049,1,Act First,Housing and economic stability
+17031430101,South Shore,3776,1,Plan Next,Housing and economic stability
 17031430102,Outside CDPH jurisdiction,3542,0,,
-17031430200,South Shore,5455,1,Plan Next,Housing and economic stability
-17031430300,South Shore,2611,1,Plan Next,Housing and economic stability
-17031430400,South Shore,2999,1,Plan Next,Housing and economic stability
-17031430500,South Shore,3882,1,Act First,Housing and economic stability
-17031430600,South Shore,2218,1,Monitor,Housing and economic stability
-17031430700,South Shore,2256,1,Act First,Food and basic resource access
-17031430800,South Shore,2016,1,Monitor,Housing and economic stability
-17031430900,South Shore,1681,1,Monitor,Housing and economic stability
-17031431200,South Shore,2399,1,Monitor,Health access and chronic disease
-17031431301,South Shore,3555,1,Act First,Housing and neighborhood stability
-17031431302,South Shore,3788,1,Act First,Housing and economic stability
+17031430200,South Shore,5792,1,Monitor,Housing and economic stability
+17031430300,South Shore,2708,1,Plan Next,Housing and economic stability
+17031430400,South Shore,3014,1,Plan Next,Housing and economic stability
+17031430500,South Shore,3531,1,Plan Next,Housing and economic stability
+17031430600,South Shore,1722,1,Plan Next,Housing and economic stability
+17031430700,South Shore,1983,1,Act First,Food and basic resource access
+17031430800,South Shore,1935,1,Monitor,Health access and chronic disease
+17031430900,South Shore,1541,1,Plan Next,Housing and economic stability
+17031431200,South Shore,2892,1,Maintain,Health access and chronic disease
+17031431301,South Shore,3702,1,Act First,Housing and neighborhood stability
+17031431302,South Shore,3463,1,Act First,Housing and economic stability
 17031431400,Outside CDPH jurisdiction,7565,0,,
-17031440101,Chatham,3986,1,Act First,Housing and economic stability
-17031440102,Chatham,3320,1,Plan Next,Housing and economic stability
-17031440201,Chatham,6096,1,Plan Next,Housing and economic stability
-17031440202,Chatham,2763,1,Monitor,Housing and economic stability
-17031440300,Chatham,4650,1,Monitor,Health access and chronic disease
-17031440600,Chatham,1612,1,Monitor,Housing and economic stability
-17031440700,Chatham,1453,1,Plan Next,Housing and neighborhood stability
-17031440800,Chatham,1877,1,Act First,Housing and economic stability
-17031440900,Chatham,2377,1,Act First,Food and basic resource access
-17031450300,Avalon Park,3461,1,Monitor,Health access and chronic disease
-17031460100,South Chicago,2650,1,Act First,Housing and neighborhood stability
-17031460200,South Chicago,1880,1,Plan Next,Housing and economic stability
-17031460301,South Chicago,3189,1,Plan Next,Housing and economic stability
-17031460302,South Chicago,4212,1,Plan Next,Housing and neighborhood stability
-17031460400,South Chicago,3682,1,Plan Next,Housing and neighborhood stability
-17031460500,South Chicago,6284,1,Monitor,Health access and chronic disease
-17031460800,South Chicago,4376,1,Act First,Housing and economic stability
-17031461000,South Chicago,1346,1,Act First,Health access and chronic disease
-17031470100,Burnside,2246,1,Plan Next,Housing and neighborhood stability
-17031480100,Calumet Heights,2161,1,Monitor,Health access and chronic disease
-17031480200,Calumet Heights,1057,1,Monitor,Health access and chronic disease
-17031480300,Calumet Heights,1131,1,Monitor,Health access and chronic disease
-17031480400,Calumet Heights,5013,1,Maintain,Health access and chronic disease
-17031480500,Calumet Heights,2725,1,Monitor,Housing and economic stability
-17031490200,Roseland,2944,1,Monitor,Health access and chronic disease
-17031490500,Roseland,1775,1,Monitor,Health access and chronic disease
-17031490600,Roseland,1446,1,Act First,Food and basic resource access
-17031490700,Roseland,2459,1,Plan Next,Housing and economic stability
-17031490800,Roseland,3705,1,Monitor,Housing and neighborhood stability
-17031490901,Roseland,3084,1,Act First,Housing and economic stability
-17031490902,Roseland,4697,1,Monitor,Health access and chronic disease
-17031491000,Roseland,3417,1,Act First,Housing and economic stability
-17031491100,Roseland,4205,1,Monitor,Health access and chronic disease
-17031491200,Roseland,1932,1,Monitor,Housing and neighborhood stability
-17031491300,Roseland,2131,1,Act First,Housing and neighborhood stability
-17031491400,Roseland,2541,1,Act First,Food and basic resource access
-17031500100,Pullman,3231,1,Monitor,Health access and chronic disease
-17031500200,Pullman,1831,1,Plan Next,Housing and neighborhood stability
-17031500300,Pullman,1794,1,Monitor,Housing and economic stability
-17031510100,South Deering,3639,1,Monitor,Housing and economic stability
-17031510200,South Deering,3714,1,Monitor,Housing and economic stability
-17031510300,South Deering,4640,1,Plan Next,Housing and economic stability
-17031520100,East Side,2062,1,Monitor,Housing and neighborhood stability
-17031520200,East Side,3652,1,Monitor,Housing and economic stability
-17031520300,East Side,5925,1,Maintain,Health access and behavioral health
-17031520400,East Side,4393,1,Maintain,Housing and economic stability
-17031520500,East Side,5171,1,Maintain,Health access and behavioral health
-17031520600,East Side,2739,1,Maintain,Health access and behavioral health
-17031530100,West Pullman,1915,1,Act First,Food and basic resource access
-17031530200,West Pullman,4358,1,Plan Next,Housing and neighborhood stability
-17031530300,West Pullman,3484,1,Monitor,Health access and chronic disease
-17031530400,West Pullman,2356,1,Monitor,Housing and economic stability
-17031530501,West Pullman,5118,1,Act First,Housing and economic stability
-17031530502,West Pullman,1464,1,Plan Next,Food and basic resource access
-17031530503,West Pullman,4369,1,Plan Next,Food and basic resource access
-17031530600,West Pullman,2385,1,Act First,Food and basic resource access
-17031540101,Riverdale,4460,1,Act First,Housing and economic stability
-17031540102,Riverdale,3357,1,Act First,Housing and economic stability
-17031550100,Hegewisch,6201,1,Monitor,Health access and behavioral health
-17031550200,Hegewisch,2824,1,Maintain,Health access and behavioral health
-17031560100,Garfield Ridge,1284,1,Maintain,Health access and chronic disease
-17031560200,Garfield Ridge,1372,1,Monitor,Food and basic resource access
-17031560300,Garfield Ridge,3079,1,Maintain,Health access and behavioral health
-17031560400,Garfield Ridge,1744,1,Monitor,Housing and economic stability
-17031560700,Garfield Ridge,3584,1,Maintain,Health access and behavioral health
-17031560800,Garfield Ridge,6003,1,Maintain,Health access and behavioral health
-17031560900,Garfield Ridge,5131,1,Maintain,Health access and behavioral health
-17031561000,Garfield Ridge,6040,1,Maintain,Health access and behavioral health
-17031561100,Garfield Ridge,5888,1,Maintain,Health access and behavioral health
-17031570100,Archer Heights,1421,1,Monitor,Housing and economic stability
-17031570200,Archer Heights,2084,1,Maintain,Health access and behavioral health
-17031570300,Archer Heights,5951,1,Maintain,Health access and behavioral health
-17031570400,Archer Heights,1712,1,Maintain,Health access and behavioral health
-17031570500,Archer Heights,2699,1,Maintain,Health access and behavioral health
-17031580100,Brighton Park,2662,1,Maintain,Housing and economic stability
-17031580200,Brighton Park,2988,1,Monitor,Housing and economic stability
-17031580300,Brighton Park,2569,1,Maintain,Health access and behavioral health
-17031580400,Brighton Park,4672,1,Maintain,Health access and behavioral health
-17031580501,Brighton Park,4716,1,Maintain,Housing and economic stability
-17031580502,Brighton Park,4932,1,Monitor,Housing and economic stability
-17031580600,Brighton Park,5402,1,Maintain,Health access and behavioral health
-17031580700,Brighton Park,6137,1,Monitor,Housing and economic stability
-17031580800,Brighton Park,2096,1,Maintain,Health access and behavioral health
-17031590500,McKinley Park,1672,1,Maintain,Health access and behavioral health
-17031590600,McKinley Park,3813,1,Maintain,Housing and economic stability
-17031590700,McKinley Park,2914,1,Maintain,Housing and neighborhood stability
-17031600400,Bridgeport,3963,1,Maintain,Housing and economic stability
-17031600600,Bridgeport,2953,1,Maintain,Housing and economic stability
-17031600700,Bridgeport,2870,1,Monitor,Housing and economic stability
-17031600900,Bridgeport,3733,1,Maintain,Health access and behavioral health
-17031610300,New City,5670,1,Plan Next,Housing and economic stability
-17031610400,New City,1888,1,Monitor,Housing and economic stability
-17031610800,New City,1521,1,Monitor,Health access and behavioral health
-17031611200,New City,2072,1,Plan Next,Housing and economic stability
-17031611300,New City,3409,1,Monitor,Housing and economic stability
-17031611400,New City,3587,1,Plan Next,Housing and economic stability
-17031611500,New City,3273,1,Monitor,Housing and economic stability
-17031611600,New City,1995,1,Plan Next,Housing and economic stability
-17031611700,New City,1847,1,Plan Next,Housing and economic stability
-17031611800,New City,2186,1,Monitor,Health access and behavioral health
-17031611900,New City,1559,1,Plan Next,Housing and neighborhood stability
-17031612000,New City,1317,1,Monitor,Housing and neighborhood stability
-17031612100,New City,1018,1,Plan Next,Housing and neighborhood stability
-17031612200,New City,3687,1,Plan Next,Housing and economic stability
-17031620100,West Elsdon,4798,1,Maintain,Health access and behavioral health
-17031620200,West Elsdon,1948,1,Maintain,Housing and economic stability
-17031620300,West Elsdon,7080,1,Maintain,Health access and behavioral health
-17031620400,West Elsdon,4540,1,Monitor,Housing and economic stability
-17031630300,Gage Park,4167,1,Monitor,Health access and behavioral health
-17031630400,Gage Park,6003,1,Maintain,Health access and behavioral health
-17031630500,Gage Park,5989,1,Maintain,Health access and behavioral health
-17031630600,Gage Park,2746,1,Monitor,Housing and economic stability
-17031630800,Gage Park,6361,1,Maintain,Health access and behavioral health
-17031630900,Gage Park,4856,1,Maintain,Housing and economic stability
-17031640100,Clearing,1348,1,Maintain,Health access and behavioral health
-17031640300,Clearing,6897,1,Maintain,Health access and behavioral health
-17031640400,Clearing,3309,1,Maintain,Health access and behavioral health
-17031640500,Clearing,4132,1,Maintain,Health access and behavioral health
-17031640600,Clearing,4427,1,Maintain,Health access and behavioral health
-17031640700,Clearing,3110,1,Monitor,Food and basic resource access
-17031640800,Clearing,1505,1,Maintain,Health access and behavioral health
-17031650100,West Lawn,4622,1,Maintain,Health access and behavioral health
-17031650200,West Lawn,7211,1,Maintain,Housing and economic stability
-17031650301,West Lawn,4863,1,Maintain,Health access and behavioral health
-17031650302,West Lawn,4945,1,Maintain,Health access and behavioral health
-17031650400,West Lawn,6794,1,Monitor,Food and basic resource access
-17031650500,West Lawn,4159,1,Monitor,Housing and economic stability
-17031660301,Chicago Lawn,1761,1,Plan Next,Housing and economic stability
-17031660302,Chicago Lawn,4612,1,Maintain,Health access and behavioral health
-17031660400,Chicago Lawn,4719,1,Maintain,Health access and behavioral health
-17031660500,Chicago Lawn,4284,1,Maintain,Health access and behavioral health
-17031660600,Chicago Lawn,5849,1,Monitor,Housing and economic stability
-17031660700,Chicago Lawn,1617,1,Plan Next,Housing and economic stability
-17031660800,Chicago Lawn,5832,1,Monitor,Housing and economic stability
-17031660900,Chicago Lawn,5631,1,Plan Next,Housing and economic stability
-17031661000,Chicago Lawn,5424,1,Plan Next,Housing and economic stability
-17031661100,Chicago Lawn,7186,1,Monitor,Food and basic resource access
-17031670100,West Englewood,1472,1,Act First,Housing and economic stability
-17031670200,West Englewood,724,1,Act First,Housing and economic stability
-17031670300,West Englewood,1332,1,Plan Next,Housing and economic stability
-17031670400,West Englewood,1616,1,Plan Next,Housing and economic stability
-17031670500,West Englewood,1004,1,Plan Next,Housing and economic stability
-17031670600,West Englewood,1174,1,Act First,Housing and neighborhood stability
-17031670700,West Englewood,1092,1,Act First,Housing and neighborhood stability
-17031670800,West Englewood,1022,1,Act First,Housing and neighborhood stability
-17031670900,West Englewood,1246,1,Plan Next,Housing and economic stability
-17031671100,West Englewood,915,1,Act First,Housing and economic stability
-17031671200,West Englewood,840,1,Plan Next,Housing and neighborhood stability
-17031671300,West Englewood,1657,1,Act First,Housing and economic stability
-17031671400,West Englewood,1299,1,Act First,Housing and economic stability
-17031671500,West Englewood,2308,1,Plan Next,Housing and economic stability
-17031671600,West Englewood,1709,1,Act First,Housing and economic stability
-17031671800,West Englewood,1128,1,Plan Next,Housing and economic stability
-17031671900,West Englewood,1034,1,Plan Next,Housing and economic stability
-17031672000,West Englewood,3295,1,Plan Next,Housing and neighborhood stability
-17031680500,Englewood,1474,1,Plan Next,Housing and economic stability
-17031680600,Englewood,1178,1,Plan Next,Housing and neighborhood stability
-17031680900,Englewood,3560,1,Act First,Housing and economic stability
-17031681000,Englewood,2297,1,Act First,Housing and economic stability
-17031681100,Englewood,1932,1,Act First,Housing and neighborhood stability
-17031681200,Englewood,1883,1,Act First,Housing and economic stability
-17031681300,Englewood,2323,1,Act First,Housing and economic stability
-17031681400,Englewood,1879,1,Plan Next,Housing and neighborhood stability
-17031690300,Greater Grand Crossing,2303,1,Plan Next,Housing and economic stability
-17031690400,Greater Grand Crossing,2908,1,Plan Next,Housing and neighborhood stability
-17031690500,Greater Grand Crossing,742,1,Plan Next,Housing and neighborhood stability
-17031690900,Greater Grand Crossing,3809,1,Plan Next,Housing and neighborhood stability
-17031691000,Greater Grand Crossing,2655,1,Plan Next,Housing and economic stability
-17031691100,Greater Grand Crossing,2883,1,Plan Next,Housing and neighborhood stability
-17031691200,Greater Grand Crossing,1984,1,Act First,Housing and neighborhood stability
-17031691300,Greater Grand Crossing,2332,1,Monitor,Housing and economic stability
-17031691400,Greater Grand Crossing,2701,1,Act First,Housing and economic stability
-17031691500,Greater Grand Crossing,1895,1,Act First,Housing and economic stability
-17031700100,Ashburn,3874,1,Monitor,Housing and economic stability
-17031700200,Ashburn,6888,1,Maintain,Housing and economic stability
-17031700301,Ashburn,6124,1,Maintain,Health access and behavioral health
-17031700302,Ashburn,6003,1,Maintain,Health access and behavioral health
-17031700401,Ashburn,6218,1,Monitor,Housing and economic stability
-17031700402,Ashburn,3417,1,Maintain,Health access and behavioral health
-17031700501,Ashburn,6565,1,Monitor,Health access and chronic disease
-17031700502,Ashburn,3656,1,Maintain,Housing and economic stability
-17031710100,Auburn Gresham,1026,1,Act First,Housing and economic stability
-17031710200,Auburn Gresham,4056,1,Act First,Housing and economic stability
-17031710300,Auburn Gresham,1382,1,Monitor,Health access and chronic disease
-17031710400,Auburn Gresham,5668,1,Plan Next,Housing and economic stability
-17031710500,Auburn Gresham,4087,1,Plan Next,Housing and economic stability
-17031710600,Auburn Gresham,1720,1,Plan Next,Housing and economic stability
-17031710700,Auburn Gresham,3412,1,Plan Next,Housing and economic stability
-17031710800,Auburn Gresham,4536,1,Plan Next,Housing and economic stability
-17031710900,Auburn Gresham,2151,1,Plan Next,Housing and economic stability
-17031711000,Auburn Gresham,3779,1,Plan Next,Housing and economic stability
-17031711100,Auburn Gresham,2808,1,Monitor,Housing and economic stability
-17031711200,Auburn Gresham,4869,1,Monitor,Health access and chronic disease
-17031711300,Auburn Gresham,1618,1,Monitor,Health access and chronic disease
-17031711400,Auburn Gresham,2728,1,Monitor,Housing and economic stability
-17031711500,Auburn Gresham,2628,1,Monitor,Health access and chronic disease
-17031720100,Beverly,3370,1,Maintain,Health access and behavioral health
-17031720200,Beverly,4097,1,Maintain,Health access and behavioral health
-17031720300,Beverly,3614,1,Maintain,Health access and behavioral health
-17031720400,Beverly,1872,1,Maintain,Health access and behavioral health
-17031720500,Beverly,1833,1,Maintain,Health access and behavioral health
-17031720600,Beverly,1860,1,Maintain,Health access and behavioral health
-17031720700,Beverly,3135,1,Monitor,Housing and neighborhood stability
-17031730100,Washington Heights,2669,1,Monitor,Housing and economic stability
-17031730201,Washington Heights,5671,1,Monitor,Health access and chronic disease
-17031730202,Washington Heights,3093,1,Maintain,Health access and chronic disease
-17031730300,Washington Heights,1042,1,Monitor,Health access and chronic disease
-17031730400,Washington Heights,4070,1,Monitor,Health access and chronic disease
-17031730500,Washington Heights,4053,1,Plan Next,Food and basic resource access
-17031730600,Washington Heights,3570,1,Monitor,Housing and neighborhood stability
-17031730700,Washington Heights,2288,1,Monitor,Health access and chronic disease
-17031740100,Mount Greenwood,3075,1,Monitor,Health access and behavioral health
-17031740200,Mount Greenwood,6473,1,Maintain,Health access and behavioral health
-17031740300,Mount Greenwood,5043,1,Maintain,Health access and behavioral health
-17031740400,Mount Greenwood,4530,1,Maintain,Health access and behavioral health
-17031750100,Morgan Park,3636,1,Maintain,Health access and chronic disease
-17031750200,Morgan Park,3141,1,Maintain,Health access and behavioral health
-17031750300,Morgan Park,2546,1,Maintain,Health access and behavioral health
-17031750400,Morgan Park,2790,1,Maintain,Health access and behavioral health
-17031750500,Morgan Park,4761,1,Monitor,Housing and economic stability
-17031750600,Morgan Park,3844,1,Monitor,Housing and economic stability
-17031760801,O'Hare,4718,1,Maintain,Health access and behavioral health
-17031760802,O'Hare,2191,1,Maintain,Health access and behavioral health
-17031760803,O'Hare,6862,1,Maintain,Health access and behavioral health
+17031440101,Chatham,3582,1,Act First,Housing and economic stability
+17031440102,Chatham,3185,1,Plan Next,Housing and economic stability
+17031440201,Chatham,5310,1,Plan Next,Housing and economic stability
+17031440202,Chatham,2608,1,Monitor,Health access and chronic disease
+17031440300,Chatham,4400,1,Monitor,Health access and chronic disease
+17031440600,Chatham,1957,1,Monitor,Health access and chronic disease
+17031440700,Chatham,1428,1,Monitor,Health access and chronic disease
+17031440800,Chatham,1977,1,Act First,Housing and economic stability
+17031440900,Chatham,2593,1,Plan Next,Food and basic resource access
+17031450300,Avalon Park,2968,1,Monitor,Health access and chronic disease
+17031460100,South Chicago,2351,1,Act First,Housing and neighborhood stability
+17031460200,South Chicago,2196,1,Act First,Housing and economic stability
+17031460301,South Chicago,2721,1,Plan Next,Housing and economic stability
+17031460302,South Chicago,3309,1,Plan Next,Housing and neighborhood stability
+17031460400,South Chicago,3817,1,Plan Next,Housing and economic stability
+17031460500,South Chicago,4954,1,Monitor,Health access and chronic disease
+17031460800,South Chicago,4257,1,Act First,Housing and economic stability
+17031461000,South Chicago,1230,1,Act First,Housing and economic stability
+17031470100,Burnside,2304,1,Monitor,Housing and economic stability
+17031480100,Calumet Heights,1989,1,Monitor,Health access and chronic disease
+17031480200,Calumet Heights,1029,1,Monitor,Health access and chronic disease
+17031480300,Calumet Heights,1296,1,Plan Next,Housing and economic stability
+17031480400,Calumet Heights,4084,1,Maintain,Health access and chronic disease
+17031480500,Calumet Heights,2831,1,Monitor,Housing and economic stability
+17031490200,Roseland,2879,1,Monitor,Health access and chronic disease
+17031490500,Roseland,1971,1,Monitor,Health access and chronic disease
+17031490600,Roseland,1344,1,Act First,Food and basic resource access
+17031490700,Roseland,2494,1,Plan Next,Housing and economic stability
+17031490800,Roseland,3573,1,Monitor,Health access and chronic disease
+17031490901,Roseland,2758,1,Act First,Housing and economic stability
+17031490902,Roseland,4725,1,Monitor,Housing and economic stability
+17031491000,Roseland,3412,1,Act First,Housing and economic stability
+17031491100,Roseland,4062,1,Maintain,Health access and chronic disease
+17031491200,Roseland,1848,1,Plan Next,Housing and neighborhood stability
+17031491300,Roseland,2025,1,Act First,Housing and economic stability
+17031491400,Roseland,2515,1,Act First,Food and basic resource access
+17031500100,Pullman,3283,1,Monitor,Housing and neighborhood stability
+17031500200,Pullman,1769,1,Plan Next,Housing and neighborhood stability
+17031500300,Pullman,1692,1,Monitor,Housing and economic stability
+17031510100,South Deering,3129,1,Monitor,Housing and economic stability
+17031510200,South Deering,2985,1,Monitor,Health access and chronic disease
+17031510300,South Deering,4344,1,Act First,Housing and economic stability
+17031520100,East Side,1816,1,Plan Next,Housing and economic stability
+17031520200,East Side,3485,1,Monitor,Housing and economic stability
+17031520300,East Side,6186,1,Monitor,Health access and behavioral health
+17031520400,East Side,3589,1,Monitor,Housing and economic stability
+17031520500,East Side,4908,1,Maintain,Health access and behavioral health
+17031520600,East Side,2703,1,Maintain,Health access and behavioral health
+17031530100,West Pullman,1678,1,Act First,Food and basic resource access
+17031530200,West Pullman,3779,1,Plan Next,Housing and neighborhood stability
+17031530300,West Pullman,3482,1,Monitor,Health access and chronic disease
+17031530400,West Pullman,2102,1,Monitor,Housing and economic stability
+17031530501,West Pullman,5885,1,Act First,Housing and economic stability
+17031530502,West Pullman,1335,1,Plan Next,Food and basic resource access
+17031530503,West Pullman,3668,1,Plan Next,Food and basic resource access
+17031530600,West Pullman,2620,1,Act First,Food and basic resource access
+17031540101,Riverdale,4115,1,Act First,Housing and economic stability
+17031540102,Riverdale,3403,1,Act First,Housing and economic stability
+17031550100,Hegewisch,6161,1,Monitor,Health access and behavioral health
+17031550200,Hegewisch,2692,1,Maintain,Health access and behavioral health
+17031560100,Garfield Ridge,1197,1,Maintain,Health access and chronic disease
+17031560200,Garfield Ridge,1716,1,Plan Next,Food and basic resource access
+17031560300,Garfield Ridge,3343,1,Maintain,Housing and economic stability
+17031560400,Garfield Ridge,1438,1,Monitor,Housing and economic stability
+17031560700,Garfield Ridge,3923,1,Maintain,Health access and behavioral health
+17031560800,Garfield Ridge,6415,1,Maintain,Health access and behavioral health
+17031560900,Garfield Ridge,5175,1,Maintain,Health access and behavioral health
+17031561000,Garfield Ridge,5904,1,Maintain,Health access and behavioral health
+17031561100,Garfield Ridge,5564,1,Maintain,Housing and economic stability
+17031570100,Archer Heights,1299,1,Maintain,Housing and economic stability
+17031570200,Archer Heights,2111,1,Maintain,Health access and behavioral health
+17031570300,Archer Heights,5801,1,Maintain,Health access and behavioral health
+17031570400,Archer Heights,1668,1,Maintain,Housing and economic stability
+17031570500,Archer Heights,2535,1,Maintain,Health access and behavioral health
+17031580100,Brighton Park,2167,1,Maintain,Housing and economic stability
+17031580200,Brighton Park,3049,1,Monitor,Housing and economic stability
+17031580300,Brighton Park,2311,1,Maintain,Housing and economic stability
+17031580400,Brighton Park,4236,1,Maintain,Housing and economic stability
+17031580501,Brighton Park,4728,1,Maintain,Health access and behavioral health
+17031580502,Brighton Park,5304,1,Monitor,Housing and economic stability
+17031580600,Brighton Park,5948,1,Maintain,Health access and behavioral health
+17031580700,Brighton Park,5822,1,Monitor,Housing and economic stability
+17031580800,Brighton Park,2018,1,Maintain,Health access and behavioral health
+17031590500,McKinley Park,1630,1,Maintain,Housing and economic stability
+17031590600,McKinley Park,3706,1,Maintain,Housing and economic stability
+17031590700,McKinley Park,2544,1,Monitor,Housing and neighborhood stability
+17031600400,Bridgeport,4135,1,Maintain,Housing and economic stability
+17031600600,Bridgeport,2668,1,Maintain,Housing and economic stability
+17031600700,Bridgeport,3171,1,Maintain,Housing and economic stability
+17031600900,Bridgeport,3742,1,Monitor,Housing and economic stability
+17031610300,New City,5067,1,Plan Next,Housing and economic stability
+17031610400,New City,2063,1,Monitor,Health access and behavioral health
+17031610800,New City,1584,1,Maintain,Health access and behavioral health
+17031611200,New City,2586,1,Plan Next,Housing and economic stability
+17031611300,New City,3365,1,Monitor,Housing and economic stability
+17031611400,New City,3536,1,Act First,Housing and economic stability
+17031611500,New City,3226,1,Plan Next,Housing and economic stability
+17031611600,New City,1464,1,Monitor,Health access and behavioral health
+17031611700,New City,1703,1,Plan Next,Housing and economic stability
+17031611800,New City,1353,1,Monitor,Housing and neighborhood stability
+17031611900,New City,1797,1,Act First,Housing and economic stability
+17031612000,New City,1214,1,Monitor,Housing and neighborhood stability
+17031612100,New City,961,1,Plan Next,Housing and economic stability
+17031612200,New City,4038,1,Monitor,Housing and economic stability
+17031620100,West Elsdon,4814,1,Maintain,Housing and economic stability
+17031620200,West Elsdon,1947,1,Maintain,Health access and behavioral health
+17031620300,West Elsdon,6507,1,Maintain,Health access and behavioral health
+17031620400,West Elsdon,4633,1,Maintain,Housing and economic stability
+17031630300,Gage Park,5193,1,Monitor,Health access and behavioral health
+17031630400,Gage Park,7455,1,Maintain,Health access and behavioral health
+17031630500,Gage Park,6026,1,Monitor,Housing and economic stability
+17031630600,Gage Park,2864,1,Monitor,Housing and economic stability
+17031630800,Gage Park,5928,1,Maintain,Health access and behavioral health
+17031630900,Gage Park,3998,1,Maintain,Health access and behavioral health
+17031640100,Clearing,1464,1,Maintain,Health access and behavioral health
+17031640300,Clearing,6158,1,Maintain,Health access and behavioral health
+17031640400,Clearing,3306,1,Monitor,Housing and economic stability
+17031640500,Clearing,4091,1,Maintain,Health access and behavioral health
+17031640600,Clearing,4042,1,Maintain,Health access and behavioral health
+17031640700,Clearing,3080,1,Monitor,Food and basic resource access
+17031640800,Clearing,1488,1,Monitor,Housing and economic stability
+17031650100,West Lawn,4283,1,Maintain,Housing and economic stability
+17031650200,West Lawn,6782,1,Maintain,Health access and behavioral health
+17031650301,West Lawn,4696,1,Monitor,Health access and behavioral health
+17031650302,West Lawn,5242,1,Maintain,Housing and economic stability
+17031650400,West Lawn,6907,1,Plan Next,Food and basic resource access
+17031650500,West Lawn,4032,1,Monitor,Housing and economic stability
+17031660301,Chicago Lawn,1818,1,Plan Next,Housing and economic stability
+17031660302,Chicago Lawn,4661,1,Maintain,Housing and economic stability
+17031660400,Chicago Lawn,4981,1,Monitor,Housing and economic stability
+17031660500,Chicago Lawn,5650,1,Maintain,Health access and behavioral health
+17031660600,Chicago Lawn,6533,1,Monitor,Housing and economic stability
+17031660700,Chicago Lawn,1561,1,Plan Next,Housing and economic stability
+17031660800,Chicago Lawn,5876,1,Plan Next,Housing and economic stability
+17031660900,Chicago Lawn,5855,1,Act First,Housing and economic stability
+17031661000,Chicago Lawn,4954,1,Monitor,Housing and economic stability
+17031661100,Chicago Lawn,7052,1,Monitor,Food and basic resource access
+17031670100,West Englewood,1031,1,Act First,Housing and economic stability
+17031670200,West Englewood,1355,1,Plan Next,Housing and economic stability
+17031670300,West Englewood,1204,1,Act First,Housing and economic stability
+17031670400,West Englewood,1746,1,Monitor,Health access and chronic disease
+17031670500,West Englewood,1294,1,Plan Next,Housing and economic stability
+17031670600,West Englewood,1232,1,Plan Next,Housing and economic stability
+17031670700,West Englewood,720,1,Act First,Housing and neighborhood stability
+17031670800,West Englewood,1270,1,Plan Next,Housing and neighborhood stability
+17031670900,West Englewood,1414,1,Plan Next,Housing and economic stability
+17031671100,West Englewood,1037,1,Act First,Housing and economic stability
+17031671200,West Englewood,664,1,Act First,Housing and neighborhood stability
+17031671300,West Englewood,1714,1,Act First,Housing and economic stability
+17031671400,West Englewood,1516,1,Plan Next,Housing and economic stability
+17031671500,West Englewood,2451,1,Plan Next,Housing and neighborhood stability
+17031671600,West Englewood,1829,1,Act First,Housing and neighborhood stability
+17031671800,West Englewood,1329,1,Plan Next,Housing and economic stability
+17031671900,West Englewood,1541,1,Plan Next,Housing and economic stability
+17031672000,West Englewood,3787,1,Plan Next,Housing and economic stability
+17031680500,Englewood,1636,1,Plan Next,Housing and economic stability
+17031680600,Englewood,1205,1,Plan Next,Housing and neighborhood stability
+17031680900,Englewood,3954,1,Act First,Housing and economic stability
+17031681000,Englewood,2410,1,Act First,Housing and economic stability
+17031681100,Englewood,2367,1,Act First,Housing and economic stability
+17031681200,Englewood,2139,1,Act First,Housing and economic stability
+17031681300,Englewood,2014,1,Act First,Housing and neighborhood stability
+17031681400,Englewood,1811,1,Act First,Housing and neighborhood stability
+17031690300,Greater Grand Crossing,1709,1,Plan Next,Housing and economic stability
+17031690400,Greater Grand Crossing,3319,1,Plan Next,Housing and neighborhood stability
+17031690500,Greater Grand Crossing,704,1,Plan Next,Housing and neighborhood stability
+17031690900,Greater Grand Crossing,3923,1,Plan Next,Housing and economic stability
+17031691000,Greater Grand Crossing,2572,1,Plan Next,Housing and economic stability
+17031691100,Greater Grand Crossing,2627,1,Act First,Housing and economic stability
+17031691200,Greater Grand Crossing,1878,1,Act First,Community stress and safety
+17031691300,Greater Grand Crossing,2106,1,Monitor,Health access and chronic disease
+17031691400,Greater Grand Crossing,3323,1,Plan Next,Housing and economic stability
+17031691500,Greater Grand Crossing,1667,1,Act First,Housing and economic stability
+17031700100,Ashburn,3380,1,Monitor,Housing and economic stability
+17031700200,Ashburn,6981,1,Monitor,Housing and economic stability
+17031700301,Ashburn,6153,1,Maintain,Health access and behavioral health
+17031700302,Ashburn,5587,1,Maintain,Health access and behavioral health
+17031700401,Ashburn,6367,1,Maintain,Housing and economic stability
+17031700402,Ashburn,3297,1,Maintain,Health access and behavioral health
+17031700501,Ashburn,6924,1,Monitor,Housing and economic stability
+17031700502,Ashburn,3318,1,Maintain,Health access and chronic disease
+17031710100,Auburn Gresham,940,1,Plan Next,Housing and economic stability
+17031710200,Auburn Gresham,3676,1,Act First,Housing and economic stability
+17031710300,Auburn Gresham,1180,1,Plan Next,Housing and economic stability
+17031710400,Auburn Gresham,5212,1,Plan Next,Housing and economic stability
+17031710500,Auburn Gresham,4305,1,Plan Next,Housing and economic stability
+17031710600,Auburn Gresham,1658,1,Plan Next,Housing and economic stability
+17031710700,Auburn Gresham,2948,1,Plan Next,Housing and economic stability
+17031710800,Auburn Gresham,4867,1,Plan Next,Housing and economic stability
+17031710900,Auburn Gresham,2078,1,Plan Next,Housing and economic stability
+17031711000,Auburn Gresham,3419,1,Plan Next,Housing and economic stability
+17031711100,Auburn Gresham,2575,1,Monitor,Housing and economic stability
+17031711200,Auburn Gresham,4626,1,Monitor,Health access and chronic disease
+17031711300,Auburn Gresham,1506,1,Monitor,Health access and chronic disease
+17031711400,Auburn Gresham,2672,1,Monitor,Housing and economic stability
+17031711500,Auburn Gresham,2117,1,Monitor,Health access and chronic disease
+17031720100,Beverly,3434,1,Maintain,Health access and behavioral health
+17031720200,Beverly,3868,1,Maintain,Housing and neighborhood stability
+17031720300,Beverly,3448,1,Maintain,Health access and behavioral health
+17031720400,Beverly,1927,1,Monitor,Housing and economic stability
+17031720500,Beverly,1965,1,Maintain,Health access and behavioral health
+17031720600,Beverly,1944,1,Maintain,Health access and behavioral health
+17031720700,Beverly,2935,1,Monitor,Housing and neighborhood stability
+17031730100,Washington Heights,2236,1,Monitor,Housing and economic stability
+17031730201,Washington Heights,5755,1,Monitor,Housing and economic stability
+17031730202,Washington Heights,2895,1,Maintain,Health access and chronic disease
+17031730300,Washington Heights,1079,1,Monitor,Health access and chronic disease
+17031730400,Washington Heights,3547,1,Monitor,Housing and economic stability
+17031730500,Washington Heights,4067,1,Plan Next,Food and basic resource access
+17031730600,Washington Heights,3267,1,Monitor,Health access and chronic disease
+17031730700,Washington Heights,2005,1,Monitor,Housing and economic stability
+17031740100,Mount Greenwood,3003,1,Maintain,Health access and behavioral health
+17031740200,Mount Greenwood,6192,1,Maintain,Health access and behavioral health
+17031740300,Mount Greenwood,5266,1,Maintain,Health access and behavioral health
+17031740400,Mount Greenwood,4598,1,Maintain,Health access and behavioral health
+17031750100,Morgan Park,3246,1,Monitor,Housing and economic stability
+17031750200,Morgan Park,3079,1,Maintain,Health access and behavioral health
+17031750300,Morgan Park,2493,1,Maintain,Health access and behavioral health
+17031750400,Morgan Park,3142,1,Maintain,Health access and behavioral health
+17031750500,Morgan Park,5487,1,Monitor,Housing and economic stability
+17031750600,Morgan Park,3418,1,Plan Next,Housing and economic stability
+17031760801,O'Hare,4804,1,Maintain,Health access and behavioral health
+17031760802,O'Hare,2280,1,Maintain,Health access and behavioral health
+17031760803,O'Hare,7061,1,Maintain,Health access and behavioral health
 17031770201,Outside CDPH jurisdiction,6051,0,,
 17031770202,Outside CDPH jurisdiction,4557,0,,
 17031770300,Outside CDPH jurisdiction,7001,0,,
@@ -1220,114 +1220,114 @@ GEOID,community_area,total_pop,is_chicago_city,public_action,public_theme
 17031830202,Outside CDPH jurisdiction,3800,0,,
 17031830300,Outside CDPH jurisdiction,5062,0,,
 17031830400,Outside CDPH jurisdiction,3778,0,,
-17031830500,South Lawndale,3948,1,Maintain,Health access and behavioral health
-17031830600,Rogers Park,4788,1,Monitor,Health access and behavioral health
-17031830700,Uptown,4249,1,Monitor,Health access and behavioral health
-17031830800,Lincoln Square,2415,1,Maintain,Health access and behavioral health
-17031830900,Logan Square,2957,1,Maintain,Health access and behavioral health
-17031831000,Logan Square,2224,1,Maintain,Health access and behavioral health
-17031831100,Avondale,7191,1,Maintain,Health access and behavioral health
-17031831200,Hermosa,4710,1,Maintain,Health access and behavioral health
-17031831300,Austin,1176,1,Plan Next,Housing and economic stability
-17031831400,Austin,2962,1,Plan Next,Housing and economic stability
-17031831500,Belmont Cragin,3859,1,Maintain,Health access and behavioral health
-17031831600,Montclare,7221,1,Maintain,Health access and behavioral health
-17031831700,Portage Park,2224,1,Monitor,Health access and behavioral health
-17031831800,North Park,7918,1,Maintain,Health access and behavioral health
-17031831900,Lake View,3074,1,Maintain,Health access and behavioral health
-17031832000,Lake View,1701,1,Maintain,Health access and behavioral health
-17031832100,Lake View,3592,1,Maintain,Health access and behavioral health
-17031832200,Logan Square,3216,1,Maintain,Health access and behavioral health
-17031832300,Logan Square,1938,1,Maintain,Health access and behavioral health
-17031832400,Logan Square,3558,1,Maintain,Health access and behavioral health
-17031832500,Lincoln Park,3277,1,Monitor,Health access and behavioral health
-17031832600,Lincoln Park,4348,1,Maintain,Health access and behavioral health
-17031832900,Near West Side,2092,1,Monitor,Housing and economic stability
-17031833000,Near West Side,4677,1,Maintain,Health access and behavioral health
-17031833100,Near West Side,8469,1,Maintain,Health access and behavioral health
-17031833300,Near West Side,2686,1,Monitor,Housing and economic stability
-17031833900,South Chicago,2696,1,Act First,Housing and economic stability
-17031834000,Roseland,3274,1,Plan Next,Housing and neighborhood stability
-17031834200,South Shore,5689,1,Monitor,Housing and economic stability
-17031834300,Avalon Park,6186,1,Monitor,Housing and economic stability
-17031834400,Woodlawn,4263,1,Monitor,Housing and economic stability
-17031834500,Washington Park,1572,1,Act First,Housing and economic stability
-17031834600,Englewood,1825,1,Act First,Housing and economic stability
-17031834700,Englewood,1344,1,Act First,Housing and neighborhood stability
-17031834800,Englewood,1683,1,Act First,Housing and neighborhood stability
-17031834900,West Englewood,905,1,Act First,Housing and economic stability
-17031835000,Chicago Lawn,5549,1,Monitor,Housing and economic stability
-17031835100,Gage Park,4666,1,Monitor,Housing and economic stability
-17031835200,Garfield Ridge,2276,1,Maintain,Health access and behavioral health
-17031835500,Fuller Park,1393,1,Act First,Housing and economic stability
-17031835600,Fuller Park,749,1,Act First,Housing and economic stability
-17031835800,Grand Boulevard,1852,1,Monitor,Health access and behavioral health
-17031836000,Grand Boulevard,3022,1,Monitor,Housing and economic stability
-17031836100,Washington Park,1827,1,Act First,Housing and economic stability
-17031836200,Hyde Park,1709,1,Monitor,Health access and behavioral health
-17031836300,Hyde Park,1744,1,Monitor,Housing and economic stability
+17031830500,South Lawndale,4071,1,Maintain,Health access and behavioral health
+17031830600,Rogers Park,4665,1,Maintain,Health access and behavioral health
+17031830700,Uptown,4285,1,Monitor,Health access and behavioral health
+17031830800,Lincoln Square,2603,1,Maintain,Health access and behavioral health
+17031830900,Logan Square,3359,1,Maintain,Health access and behavioral health
+17031831000,Logan Square,2431,1,Maintain,Health access and behavioral health
+17031831100,Avondale,6760,1,Maintain,Health access and behavioral health
+17031831200,Hermosa,4597,1,Maintain,Health access and behavioral health
+17031831300,Austin,1310,1,Plan Next,Housing and economic stability
+17031831400,Austin,2767,1,Plan Next,Housing and economic stability
+17031831500,Belmont Cragin,3778,1,Monitor,Health access and behavioral health
+17031831600,Montclare,7240,1,Maintain,Health access and behavioral health
+17031831700,Portage Park,2270,1,Monitor,Housing and economic stability
+17031831800,North Park,6600,1,Monitor,Housing and neighborhood stability
+17031831900,Lake View,2991,1,Maintain,Health access and behavioral health
+17031832000,Lake View,1874,1,Maintain,Health access and behavioral health
+17031832100,Lake View,3957,1,Maintain,Health access and behavioral health
+17031832200,Logan Square,3206,1,Maintain,Health access and behavioral health
+17031832300,Logan Square,2316,1,Maintain,Health access and behavioral health
+17031832400,Logan Square,3487,1,Maintain,Health access and behavioral health
+17031832500,Lincoln Park,3439,1,Maintain,Health access and behavioral health
+17031832600,Lincoln Park,4150,1,Maintain,Health access and behavioral health
+17031832900,Near West Side,2162,1,Maintain,Housing and economic stability
+17031833000,Near West Side,6109,1,Maintain,Health access and behavioral health
+17031833100,Near West Side,9022,1,Maintain,Health access and behavioral health
+17031833300,Near West Side,2861,1,Monitor,Housing and economic stability
+17031833900,South Chicago,2716,1,Act First,Housing and economic stability
+17031834000,Roseland,3029,1,Plan Next,Housing and economic stability
+17031834200,South Shore,4687,1,Monitor,Housing and neighborhood stability
+17031834300,Avalon Park,6103,1,Monitor,Housing and neighborhood stability
+17031834400,Woodlawn,3733,1,Monitor,Housing and economic stability
+17031834500,Washington Park,1616,1,Act First,Housing and economic stability
+17031834600,Englewood,2299,1,Act First,Housing and economic stability
+17031834700,Englewood,1580,1,Act First,Housing and economic stability
+17031834800,Englewood,1780,1,Act First,Housing and economic stability
+17031834900,West Englewood,1010,1,Act First,Housing and neighborhood stability
+17031835000,Chicago Lawn,5468,1,Monitor,Health access and behavioral health
+17031835100,Gage Park,4617,1,Maintain,Housing and economic stability
+17031835200,Garfield Ridge,2057,1,Maintain,Health access and behavioral health
+17031835500,Fuller Park,1545,1,Act First,Housing and economic stability
+17031835600,Fuller Park,725,1,Act First,Housing and economic stability
+17031835800,Grand Boulevard,2031,1,Monitor,Housing and economic stability
+17031836000,Grand Boulevard,2695,1,Monitor,Housing and economic stability
+17031836100,Washington Park,2110,1,Plan Next,Housing and economic stability
+17031836200,Hyde Park,2281,1,Maintain,Health access and behavioral health
+17031836300,Hyde Park,1849,1,Monitor,Housing and economic stability
 17031836400,Outside CDPH jurisdiction,3783,0,,
-17031836500,Oakland,1522,1,Plan Next,Housing and economic stability
-17031836600,Humboldt Park,2275,1,Maintain,Health access and behavioral health
-17031836700,Humboldt Park,2507,1,Plan Next,Health access and behavioral health
-17031836800,East Garfield Park,2635,1,Act First,Housing and economic stability
-17031836900,East Garfield Park,1994,1,Act First,Housing and economic stability
-17031837000,East Garfield Park,1843,1,Plan Next,Housing and economic stability
-17031837100,East Garfield Park,1515,1,Plan Next,Housing and economic stability
-17031837300,East Garfield Park,2515,1,Act First,Housing and economic stability
-17031837400,East Garfield Park,2186,1,Plan Next,Housing and economic stability
-17031837800,Near West Side,2875,1,Plan Next,Housing and economic stability
-17031838000,Near West Side,2671,1,Plan Next,Housing and economic stability
-17031838100,Near West Side,1501,1,Plan Next,Housing and economic stability
-17031838200,Near West Side,1834,1,Maintain,Housing and neighborhood stability
-17031838300,Near North Side,2483,1,Maintain,Health access and behavioral health
-17031838600,North Lawndale,1518,1,Plan Next,Housing and economic stability
-17031838700,North Lawndale,3737,1,Act First,Housing and economic stability
-17031838800,South Deering,3225,1,Act First,Food and basic resource access
-17031839000,Loop,10190,1,Maintain,Health access and behavioral health
-17031839100,Loop,8227,1,Maintain,Health access and behavioral health
-17031839200,Douglas,2375,1,Monitor,Housing and economic stability
-17031839500,Douglas,1804,1,Monitor,Health access and chronic disease
-17031839600,Douglas,1965,1,Monitor,Housing and economic stability
-17031839700,Bridgeport,4753,1,Maintain,Health access and behavioral health
-17031839800,Bridgeport,2662,1,Maintain,Housing and economic stability
-17031839900,Bridgeport,4558,1,Maintain,Health access and behavioral health
-17031840000,Bridgeport,2651,1,Maintain,Housing and economic stability
-17031840100,Bridgeport,2880,1,Maintain,Health access and chronic disease
-17031840200,Bridgeport,2198,1,Monitor,Housing and economic stability
-17031840300,McKinley Park,3646,1,Maintain,Health access and chronic disease
-17031840400,McKinley Park,3434,1,Maintain,Health access and chronic disease
-17031840700,South Lawndale,3930,1,Maintain,Health access and behavioral health
-17031840800,South Lawndale,3258,1,Monitor,Housing and economic stability
-17031841000,Near South Side,1148,1,Monitor,Community stress and safety
-17031841100,Armour Square,6990,1,Maintain,Health access and chronic disease
-17031841200,Lower West Side,4414,1,Maintain,Health access and behavioral health
-17031841300,Lower West Side,4317,1,Maintain,Health access and behavioral health
-17031841500,North Lawndale,1909,1,Act First,Housing and economic stability
-17031841700,South Lawndale,1137,1,Plan Next,Housing and neighborhood stability
-17031841800,Greater Grand Crossing,2330,1,Plan Next,Housing and economic stability
-17031841900,Near West Side,5983,1,Maintain,Health access and behavioral health
-17031842000,Douglas,2794,1,Maintain,Housing and economic stability
-17031842100,Humboldt Park,7110,1,Monitor,Housing and economic stability
-17031842200,Near North Side,3602,1,Maintain,Health access and behavioral health
-17031842300,West Town,3672,1,Maintain,Health access and behavioral health
-17031842400,Chatham,3207,1,Monitor,Community stress and safety
-17031842500,Greater Grand Crossing,2449,1,Plan Next,Housing and economic stability
-17031842600,New City,4540,1,Monitor,Health access and behavioral health
-17031842800,Brighton Park,6069,1,Monitor,Housing and economic stability
-17031842900,Near West Side,3216,1,Act First,Housing and economic stability
-17031843000,North Lawndale,2399,1,Act First,Housing and economic stability
-17031843100,North Lawndale,1564,1,Plan Next,Housing and economic stability
-17031843200,Lower West Side,2348,1,Monitor,Housing and economic stability
-17031843300,North Lawndale,1572,1,Plan Next,Housing and economic stability
-17031843400,North Lawndale,1209,1,Plan Next,Community stress and safety
-17031843500,South Lawndale,9398,1,Monitor,Housing and economic stability
-17031843600,Grand Boulevard,2966,1,Monitor,Housing and economic stability
-17031843700,North Center,2453,1,Maintain,Health access and behavioral health
-17031843800,New City,1479,1,Monitor,Housing and neighborhood stability
-17031843900,Woodlawn,3700,1,Act First,Food and basic resource access
-17031844600,Grand Boulevard,2275,1,Monitor,Housing and economic stability
-17031844700,North Lawndale,1753,1,Plan Next,Housing and neighborhood stability
+17031836500,Oakland,1680,1,Plan Next,Housing and economic stability
+17031836600,Humboldt Park,2906,1,Maintain,Health access and behavioral health
+17031836700,Humboldt Park,3150,1,Plan Next,Housing and economic stability
+17031836800,East Garfield Park,2867,1,Act First,Housing and economic stability
+17031836900,East Garfield Park,2181,1,Act First,Housing and economic stability
+17031837000,East Garfield Park,2318,1,Monitor,Housing and economic stability
+17031837100,East Garfield Park,1584,1,Plan Next,Housing and economic stability
+17031837300,East Garfield Park,2164,1,Act First,Housing and economic stability
+17031837400,East Garfield Park,1956,1,Plan Next,Housing and economic stability
+17031837800,Near West Side,2467,1,Monitor,Housing and economic stability
+17031838000,Near West Side,3069,1,Plan Next,Housing and economic stability
+17031838100,Near West Side,1873,1,Plan Next,Housing and economic stability
+17031838200,Near West Side,1606,1,Maintain,Community stress and safety
+17031838300,Near North Side,3014,1,Maintain,Health access and behavioral health
+17031838600,North Lawndale,1642,1,Plan Next,Housing and economic stability
+17031838700,North Lawndale,4136,1,Act First,Housing and economic stability
+17031838800,South Deering,2396,1,Act First,Food and basic resource access
+17031839000,Loop,10391,1,Maintain,Health access and behavioral health
+17031839100,Loop,8355,1,Maintain,Community stress and safety
+17031839200,Douglas,2295,1,Monitor,Housing and economic stability
+17031839500,Douglas,1827,1,Monitor,Health access and chronic disease
+17031839600,Douglas,1687,1,Monitor,Housing and economic stability
+17031839700,Bridgeport,4910,1,Maintain,Health access and behavioral health
+17031839800,Bridgeport,2747,1,Maintain,Housing and economic stability
+17031839900,Bridgeport,4568,1,Maintain,Health access and behavioral health
+17031840000,Bridgeport,2622,1,Maintain,Housing and economic stability
+17031840100,Bridgeport,2879,1,Maintain,Housing and economic stability
+17031840200,Bridgeport,2233,1,Monitor,Housing and economic stability
+17031840300,McKinley Park,3548,1,Monitor,Housing and economic stability
+17031840400,McKinley Park,3426,1,Maintain,Housing and neighborhood stability
+17031840700,South Lawndale,4001,1,Maintain,Health access and behavioral health
+17031840800,South Lawndale,3457,1,Monitor,Health access and behavioral health
+17031841000,Near South Side,1280,1,Monitor,Community stress and safety
+17031841100,Armour Square,7324,1,Maintain,Housing and economic stability
+17031841200,Lower West Side,5004,1,Monitor,Health access and behavioral health
+17031841300,Lower West Side,3970,1,Maintain,Housing and economic stability
+17031841500,North Lawndale,2735,1,Act First,Housing and economic stability
+17031841700,South Lawndale,1249,1,Monitor,Housing and neighborhood stability
+17031841800,Greater Grand Crossing,2249,1,Plan Next,Housing and neighborhood stability
+17031841900,Near West Side,6567,1,Maintain,Health access and behavioral health
+17031842000,Douglas,2768,1,Maintain,Housing and economic stability
+17031842100,Humboldt Park,6780,1,Monitor,Housing and economic stability
+17031842200,Near North Side,3807,1,Maintain,Health access and behavioral health
+17031842300,West Town,3490,1,Maintain,Health access and behavioral health
+17031842400,Chatham,2855,1,Monitor,Community stress and safety
+17031842500,Greater Grand Crossing,3066,1,Monitor,Health access and behavioral health
+17031842600,New City,4223,1,Monitor,Health access and behavioral health
+17031842800,Brighton Park,7411,1,Monitor,Housing and economic stability
+17031842900,Near West Side,2422,1,Act First,Housing and economic stability
+17031843000,North Lawndale,2271,1,Act First,Housing and economic stability
+17031843100,North Lawndale,1381,1,Act First,Housing and economic stability
+17031843200,Lower West Side,2135,1,Monitor,Housing and economic stability
+17031843300,North Lawndale,1718,1,Plan Next,Housing and economic stability
+17031843400,North Lawndale,1279,1,Plan Next,Housing and economic stability
+17031843500,South Lawndale,8706,1,Maintain,Health access and chronic disease
+17031843600,Grand Boulevard,2974,1,Monitor,Housing and neighborhood stability
+17031843700,North Center,2602,1,Maintain,Health access and behavioral health
+17031843800,New City,1960,1,Monitor,Housing and neighborhood stability
+17031843900,Woodlawn,3712,1,Act First,Food and basic resource access
+17031844600,Grand Boulevard,2081,1,Monitor,Housing and economic stability
+17031844700,North Lawndale,2311,1,Plan Next,Housing and economic stability
 17031980000,Chicago - no resident population,0,0,,
 17031980100,Chicago - no resident population,0,0,,
 17031990000,Outside CDPH jurisdiction,0,0,,
