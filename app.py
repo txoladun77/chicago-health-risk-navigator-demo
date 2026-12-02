@@ -28,6 +28,13 @@ DATA_DIR = ROOT / "data"
 LOGO = ROOT / "assets" / "sage-logo.png"
 
 ACTION_ORDER = ["Act First", "Plan Next", "Monitor", "Maintain"]
+PUBLIC_SOURCES = (
+    "- **U.S. Census ACS** - 5-year estimates, 2020-2024\n"
+    "- **CDC PLACES** - 2025 release (2023 survey year); modeled health estimates\n"
+    "- **Chicago Data Portal - Crimes** - 2023-2025\n"
+    "- **Census TIGER/Line** - 2022 tract boundaries; scope = tracts with >= 50% of area in the City of Chicago\n"
+    "- **Chicago community-area birth outcomes** - used to validate the ranking, not to score it"
+)
 ACTION_COLORS = {
     "Act First": "#c44a3d",
     "Plan Next": "#d9822b",
@@ -221,6 +228,8 @@ def main() -> None:
             "This version does not expose exact scores, model weights, feature contributions, "
             "full tract rankings, or proprietary intervention recommendations."
         )
+        with st.expander("Data sources & years"):
+            st.markdown(PUBLIC_SOURCES)
 
     filtered = chicago[chicago["public_action"].isin(action_filter)].copy()
     if theme_filter:

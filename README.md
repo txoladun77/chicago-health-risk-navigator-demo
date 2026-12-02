@@ -15,5 +15,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Data sources: U.S. Census ACS, CDC PLACES, USDA Food Access Research Atlas, City of Chicago
-Data Portal, TIGER/Line 2022 tract boundaries. Generated from the private Sage repository.
+Data sources: U.S. Census ACS 5-year 2020-2024, CDC PLACES 2025 release (2023 survey year),
+City of Chicago Data Portal crimes 2023-2025, TIGER/Line 2022 tract boundaries.
+Generated from the private Sage repository.
