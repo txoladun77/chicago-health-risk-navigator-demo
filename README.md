@@ -1,11 +1,11 @@
-# Chicago Health Risk Navigator - Demo Version
+# Chicago Health Risk Navigator - Lite Version
 
 Public demonstration of the Chicago Health Risk Navigator by Sage Analytics & Insights.
 
 It shows broad prevention action categories (Act First, Plan Next, Monitor, Maintain) and
 broad need themes for City of Chicago census tracts, plus community-level priority areas.
 
-This demo intentionally contains no exact scores, model drivers, feature weights, model
+This Lite Version intentionally contains no exact scores, model drivers, feature weights, model
 explanations, or scoring code. Those are available only in the protected version.
 
 Run locally:

@@ -1,4 +1,4 @@
-"""Chicago Health Risk Navigator - Demo Version (public, standalone).
+"""Chicago Health Risk Navigator - Lite Version (public, standalone).
 
 Template for the public demo repository. `scripts/build_public_demo.py` copies this
 file next to a public-only data bundle:
@@ -40,6 +40,15 @@ ACTION_COLORS = {
     "Plan Next": "#d9822b",
     "Monitor": "#d6a93a",
     "Maintain": "#2f9c8f",
+}
+PRIORITY_ACTIONS = ["Act First", "Plan Next"]
+PLOT_FONT = dict(family="Inter, system-ui, sans-serif", color="#0f2742")
+PLOT_CONFIG = {"displaylogo": False, "displayModeBar": False, "responsive": True}
+QUADRANTS = {
+    "lead": ("Lead site", "Need is concentrated and many residents live in priority tracts."),
+    "targeted": ("Targeted outreach", "Need is concentrated but the affected population is small."),
+    "broad": ("Broad reach", "Many residents affected, spread across a mixed area."),
+    "watch": ("Watch list", "Few priority tracts and a small affected population."),
 }
 POSTURE = {
     "Act First": "Coordinate outreach and partner review.",
@@ -114,9 +123,9 @@ def make_map(df: pd.DataFrame, context_df: pd.DataFrame, geojson: dict, opacity:
                 colorscale=[[0, "#9ca3af"], [1, "#9ca3af"]],
                 zmin=0,
                 zmax=1,
-                marker_opacity=0.18,
+                marker_opacity=0.22,
                 marker_line_width=0.35,
-                marker_line_color="rgba(255,255,255,0.18)",
+                marker_line_color="rgba(255,255,255,0.6)",
                 customdata=context_df[["GEOID", "community_area"]].values,
                 hovertemplate="<b>%{customdata[1]}</b><br>Outside current Chicago public scope<extra></extra>",
                 showscale=False,
@@ -134,7 +143,7 @@ def make_map(df: pd.DataFrame, context_df: pd.DataFrame, geojson: dict, opacity:
             zmax=4,
             marker_opacity=opacity,
             marker_line_width=0.45,
-            marker_line_color="rgba(243,244,246,0.34)",
+            marker_line_color="rgba(255,255,255,0.75)",
             customdata=map_df[["community_area", "public_action", "public_theme", "public_posture", "total_pop"]].values,
             hovertemplate=(
                 "<b>%{customdata[0]}</b><br>"
@@ -144,28 +153,150 @@ def make_map(df: pd.DataFrame, context_df: pd.DataFrame, geojson: dict, opacity:
                 "Population context: %{customdata[4]:,}<extra></extra>"
             ),
             colorbar=dict(
-                title=dict(text="Action", font=dict(color="#f3f4f6", size=12)),
+                title=dict(text="Action", font=dict(color="#0d3f73", size=12)),
                 thickness=12,
                 len=0.50,
                 x=0.985,
-                bgcolor="rgba(17,24,39,0.88)",
-                bordercolor="rgba(255,255,255,0.08)",
+                bgcolor="rgba(255,255,255,0.92)",
+                bordercolor="#cfe0f3",
                 borderwidth=1,
                 tickvals=[1, 2, 3, 4],
                 ticktext=["Maintain", "Monitor", "Plan Next", "Act First"],
-                tickfont=dict(color="#d1d5db", size=11),
+                tickfont=dict(color="#3d5470", size=11),
             ),
         )
     )
     fig.update_layout(
-        map=dict(style="carto-darkmatter", zoom=9.5, center={"lat": 41.84, "lon": -87.68}),
+        map=dict(style="carto-positron", zoom=9.5, center={"lat": 41.84, "lon": -87.68}),
         margin={"r": 0, "t": 0, "l": 0, "b": 0},
         height=700,
-        paper_bgcolor="#07111f",
-        plot_bgcolor="#07111f",
-        font=dict(color="#f3f4f6", family="Inter, sans-serif"),
+        paper_bgcolor="#ffffff",
+        plot_bgcolor="#ffffff",
+        font=PLOT_FONT,
+        hoverlabel=dict(bgcolor="#ffffff", bordercolor="#cfe0f3", font=PLOT_FONT),
         showlegend=False,
         uirevision="chicago-public-demo",
+    )
+    return fig
+
+
+def need_reach_table(df: pd.DataFrame) -> pd.DataFrame:
+    """Per community area: how concentrated priority need is vs. how many residents it touches.
+
+    Built only from public action categories - no scores. Areas with no Act First / Plan Next
+    tracts are dropped.
+    """
+    if df.empty:
+        return pd.DataFrame()
+    flagged = df.assign(
+        is_priority=df["public_action"].isin(PRIORITY_ACTIONS),
+        is_act_first=df["public_action"].eq("Act First"),
+        priority_pop=df["total_pop"].where(df["public_action"].isin(PRIORITY_ACTIONS), 0),
+    )
+    out = (
+        flagged.groupby("community_area", as_index=False)
+        .agg(
+            tracts=("GEOID", "count"),
+            priority_tracts=("is_priority", "sum"),
+            act_first_tracts=("is_act_first", "sum"),
+            priority_pop=("priority_pop", "sum"),
+            theme=("public_theme", lambda s: s.mode().iloc[0] if not s.mode().empty else ""),
+        )
+    )
+    out = out[out["priority_tracts"] > 0].copy()
+    if out.empty:
+        return out
+    out["need_share"] = out["priority_tracts"] / out["tracts"]
+    out["lead_action"] = out["act_first_tracts"].gt(0).map({True: "Act First", False: "Plan Next"})
+    x_cut, y_cut = out["need_share"].median(), out["priority_pop"].median()
+    high_x, high_y = out["need_share"] >= x_cut, out["priority_pop"] >= y_cut
+    out["quadrant"] = "watch"
+    out.loc[high_x & high_y, "quadrant"] = "lead"
+    out.loc[high_x & ~high_y, "quadrant"] = "targeted"
+    out.loc[~high_x & high_y, "quadrant"] = "broad"
+    out.attrs["cuts"] = (x_cut, y_cut)
+    return out.sort_values("priority_pop", ascending=False)
+
+
+def make_need_reach(nr: pd.DataFrame) -> go.Figure:
+    x_cut, y_cut = nr.attrs["cuts"]
+    y_max = nr["priority_pop"].max() * 1.12
+    fig = go.Figure()
+
+    # Quadrant shading: highlight the "lead site" corner only.
+    fig.add_trace(
+        go.Scatter(
+            x=[x_cut, 1.04, 1.04, x_cut, x_cut],
+            y=[y_cut, y_cut, y_max, y_max, y_cut],
+            fill="toself",
+            fillcolor="rgba(196,74,61,0.06)",
+            line=dict(width=0),
+            mode="lines",
+            hoverinfo="skip",
+            showlegend=False,
+        )
+    )
+    median_line = dict(color="#9db8d6", width=1, dash="dot")
+    fig.add_vline(x=x_cut, line=median_line, layer="below")
+    fig.add_hline(y=y_cut, line=median_line, layer="below")
+
+    corners = {
+        "lead": (1.03, y_max, "right", "top"),
+        "targeted": (1.03, 0, "right", "bottom"),
+        "broad": (0.01, y_max, "left", "top"),
+        "watch": (0.01, 0, "left", "bottom"),
+    }
+    for key, (x, y, xa, ya) in corners.items():
+        fig.add_annotation(
+            x=x, y=y, xanchor=xa, yanchor=ya, showarrow=False,
+            text=f"<b>{QUADRANTS[key][0].upper()}</b>",
+            font=dict(size=11, color="#c44a3d" if key == "lead" else "#6b7f96"),
+        )
+
+    labelled = set(nr.nlargest(8, "priority_pop")["community_area"])
+    for action in PRIORITY_ACTIONS:
+        sub = nr[nr["lead_action"] == action]
+        if sub.empty:
+            continue
+        fig.add_trace(
+            go.Scatter(
+                x=sub["need_share"],
+                y=sub["priority_pop"],
+                mode="markers+text",
+                name=f"Has {action} tracts" if action == "Act First" else "Plan Next only",
+                text=[name if name in labelled else "" for name in sub["community_area"]],
+                textposition="top center",
+                textfont=dict(size=11, color="#0f2742"),
+                marker=dict(
+                    size=(sub["priority_tracts"] ** 0.5) * 9 + 6,
+                    color=ACTION_COLORS[action],
+                    opacity=0.82,
+                    line=dict(color="#ffffff", width=1.2),
+                ),
+                customdata=sub[["community_area", "priority_tracts", "tracts", "theme", "quadrant"]]
+                .assign(quadrant=sub["quadrant"].map(lambda q: QUADRANTS[q][0]))
+                .values,
+                hovertemplate=(
+                    "<b>%{customdata[0]}</b><br>"
+                    "Priority tracts: %{customdata[1]} of %{customdata[2]}<br>"
+                    "Residents in priority tracts: %{y:,}<br>"
+                    "Primary need theme: %{customdata[3]}<br>"
+                    "Quadrant: <b>%{customdata[4]}</b><extra></extra>"
+                ),
+            )
+        )
+
+    axis = dict(gridcolor="#eef5fd", zeroline=False, linecolor="#cfe0f3", tickfont=dict(color="#3d5470", size=11))
+    fig.update_layout(
+        height=520,
+        margin=dict(l=10, r=10, t=10, b=10),
+        paper_bgcolor="#ffffff",
+        plot_bgcolor="#ffffff",
+        font=PLOT_FONT,
+        hoverlabel=dict(bgcolor="#ffffff", bordercolor="#cfe0f3", font=PLOT_FONT),
+        legend=dict(orientation="h", yanchor="bottom", y=1.0, x=0, font=dict(size=11, color="#3d5470")),
+        xaxis=dict(axis, title=dict(text="Need concentration: share of the area's tracts in Act First / Plan Next", font=dict(size=12, color="#0d3f73")), tickformat=".0%", range=[0, 1.04]),
+        yaxis=dict(axis, title=dict(text="Reach: residents in priority tracts", font=dict(size=12, color="#0d3f73")), tickformat=",", range=[0, y_max]),
     )
     return fig
 
@@ -198,7 +329,7 @@ def priority_areas(df: pd.DataFrame) -> pd.DataFrame:
 
 def main() -> None:
     st.set_page_config(
-        page_title="Chicago Health Risk Navigator - Demo Version",
+        page_title="Chicago Health Risk Navigator - Lite Version",
         page_icon="PH",
         layout="wide",
         initial_sidebar_state="expanded",
@@ -212,7 +343,7 @@ def main() -> None:
 
     with st.sidebar:
         st.markdown('<div class="eyebrow">Public Version</div>', unsafe_allow_html=True)
-        st.markdown("### Chicago Health Risk Navigator - Demo Version")
+        st.markdown("### Chicago Health Risk Navigator - Lite Version")
         st.caption("A public-facing view that protects model internals and proprietary recommendation logic.")
         action_filter = st.multiselect("Action categories", ACTION_ORDER, default=ACTION_ORDER)
         theme_filter = st.multiselect(
@@ -246,8 +377,8 @@ def main() -> None:
         <div class="hero">
             <div class="sage-mark" aria-label="Sage Analytics & Insights">{brand}</div>
             <div class="hero-content">
-                <div class="eyebrow">Chicago, IL | Public demo</div>
-                <h1 class="title">Chicago Health Risk Navigator&nbsp;- Demo Version</h1>
+                <div class="eyebrow">Chicago, IL | Lite Version</div>
+                <h1 class="title">Chicago Health Risk Navigator&nbsp;- Lite Version</h1>
                 <div class="subtitle">
                     A public, decision-friendly view of where upstream prevention outreach may need attention.
                     Exact scoring logic, model explanations, and proprietary recommendations are reserved for the protected intelligence version.
@@ -288,7 +419,9 @@ def main() -> None:
         decision_card("Best Use", "Open a CDPH conversation", "Use this as a public demonstration; the protected version adds methodology, validation, and pilot planning.")
 
     st.write("")
-    map_col, table_col = st.columns([3.2, 1.2], gap="large")
+    # Map full width; the priority-areas list sits below it (matches the private app).
+    map_col = st.container()
+    table_col = st.container()
     with map_col:
         st.markdown('<div class="section-heading">Public Chicago View</div>', unsafe_allow_html=True)
         st.markdown(
@@ -298,15 +431,31 @@ def main() -> None:
         st.plotly_chart(
             make_map(filtered, context, geojson, opacity),
             width="stretch",
-            config={"displaylogo": False, "responsive": True, "scrollZoom": True},
+            config={**PLOT_CONFIG, "scrollZoom": True},
         )
     with table_col:
+        st.write("")
         st.markdown('<div class="section-heading">Public Priority Areas</div>', unsafe_allow_html=True)
         st.markdown(
             '<div class="section-caption">Community-level summary. Full tract rankings are reserved for the protected version.</div>',
             unsafe_allow_html=True,
         )
-        st.dataframe(priority_areas(filtered), hide_index=True, width="stretch", height=520)
+        st.dataframe(priority_areas(filtered), hide_index=True, width="stretch", height=420)
+
+    # Kept low-key in the Lite Version: a collapsed preview, no quadrant cards.
+    with st.expander("Preview: need vs. reach by community area", expanded=False):
+        st.caption(
+            "Concentrated need is not always where an intervention reaches the most people. "
+            "Each bubble is a community area with Act First or Plan Next tracts. "
+            "The protected version breaks this down by tract with scores."
+        )
+        # All action categories (theme filter only) so concentration is measured against every tract in the area.
+        nr_base = chicago if not theme_filter else chicago[chicago["public_theme"].isin(theme_filter)]
+        nr = need_reach_table(nr_base)
+        if nr.empty:
+            st.info("No community areas with Act First or Plan Next tracts match the current filters.")
+        else:
+            st.plotly_chart(make_need_reach(nr).update_layout(height=380), width="stretch", config=PLOT_CONFIG)
 
     with st.expander("What is available in the protected version?", expanded=False):
         st.markdown(
