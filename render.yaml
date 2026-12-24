@@ -1,0 +1,19 @@
+# Render Blueprint: Chicago Health Risk Navigator - Lite Version (public, Streamlit).
+# Render dashboard -> New -> Blueprint -> pick this repo.
+# Custom domain: add a CNAME for chicago-health-lite -> <service>.onrender.com at the sageani.com DNS host,
+# then click Verify on the service's Settings -> Custom Domains page.
+services:
+  - type: web
+    name: chicago-health-risk-navigator-lite
+    runtime: python
+    plan: starter            # paid instance: no idle sleep
+    branch: main
+    autoDeploy: true
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    healthCheckPath: /_stcore/health
+    domains:
+      - chicago-health-lite.sageani.com
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3

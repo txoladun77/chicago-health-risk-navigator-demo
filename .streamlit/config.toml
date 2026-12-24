@@ -11,3 +11,9 @@ backgroundColor = "#0d3f73"
 secondaryBackgroundColor = "#174a82"
 textColor = "#eaf2fb"
 primaryColor = "#2f73c0"
+
+[client]
+toolbarMode = "viewer"   # hide the Deploy button and developer menu from viewers
+
+[browser]
+gatherUsageStats = false

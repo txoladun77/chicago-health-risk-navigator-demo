@@ -336,10 +336,13 @@ def main() -> None:
     )
     st.markdown(THEME_CSS, unsafe_allow_html=True)
 
+    loading = st.empty()
+    loading.markdown('<div class="section-caption">Loading Chicago Health Risk Navigator…</div>', unsafe_allow_html=True)
     tracts = load_tracts()
     geojson = load_geojson()
     chicago = tracts[tracts["is_chicago_city"] == 1].copy()
     context = tracts[tracts["is_chicago_city"] != 1].copy()
+    loading.empty()
 
     with st.sidebar:
         st.markdown('<div class="eyebrow">Public Version</div>', unsafe_allow_html=True)
@@ -395,6 +398,13 @@ def main() -> None:
     priority_pop = int(filtered.loc[filtered["public_action"].isin(["Act First", "Plan Next"]), "total_pop"].sum())
     leading_theme = filtered["public_theme"].mode().iloc[0] if not filtered.empty else "No active theme"
 
+    st.markdown(
+        f'<div class="section-caption" style="font-size:1.05rem;margin:0.2rem 0 0.9rem;">'
+        f"Prevention resources are limited and need is not spread evenly: <b>{priority_pop:,}</b> residents live in the "
+        f"<b>{act_first + plan_next:,}</b> Chicago tracts marked Act First or Plan Next.</div>",
+        unsafe_allow_html=True,
+    )
+
     k1, k2, k3, k4 = st.columns(4)
     with k1:
         metric_card("Act First", f"{act_first:,}", "Chicago tracts in the highest public action category.", tone="critical")
@@ -408,6 +418,16 @@ def main() -> None:
             f"{html.escape(leading_theme)}</span>"
         )
         metric_card("Leading Need Theme", theme_value, "Broad theme only; detailed drivers are protected.")
+
+    st.write("")
+    st.markdown('<div class="section-heading">How To Use This Preview</div>', unsafe_allow_html=True)
+    s1, s2, s3 = st.columns(3)
+    with s1:
+        decision_card("Step 1", "Read the numbers", "How many tracts and residents fall in the two highest action categories.")
+    with s2:
+        decision_card("Step 2", "Find the areas", "Act First and Plan Next areas on the map, then in the priority-areas list below it.")
+    with s3:
+        decision_card("Step 3", "Go deeper together", "Tract-level detail, the reasons behind each area, and program options come in a working session.")
 
     st.write("")
     c1, c2, c3 = st.columns(3)
@@ -431,7 +451,9 @@ def main() -> None:
         st.plotly_chart(
             make_map(filtered, context, geojson, opacity),
             width="stretch",
-            config={**PLOT_CONFIG, "scrollZoom": True},
+            # Scroll-wheel zoom off so scrolling the page never traps on the map; zoom buttons shown instead.
+            config={**PLOT_CONFIG, "scrollZoom": False, "displayModeBar": True,
+                    "modeBarButtonsToRemove": ["select2d", "lasso2d", "toImage"]},
         )
     with table_col:
         st.write("")
@@ -468,6 +490,13 @@ def main() -> None:
             - Commissioner/pilot briefing artifacts
             """
         )
+
+    st.write("")
+    st.markdown(
+        '<div class="section-caption" style="text-align:center;margin:1rem 0 2rem;">'
+        "<b>Built by Sage Analytics &amp; Insights.</b> The full version is available in a working session.</div>",
+        unsafe_allow_html=True,
+    )
 
 
 if __name__ == "__main__":
